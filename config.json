@@ -1,0 +1,29 @@
+{
+    "symbols": ["AAPL", "MSFT", "GOOGL", "AMZN", "META", "TSLA", "NVDA"],
+    "api": {
+        "provider": "alpaca",
+        "key": "PKNKRW4WH2SB8QDEQ154",
+        "secret": "iqS36Y7xhP5Re8JVoa3NoWNDeteIjbrbgJZqfazB",
+        "paper_trading": true
+    },
+    "risk_parameters": {
+        "max_position_size": 5000,
+        "max_position_per_symbol": 1000,
+        "max_daily_loss": 300,
+        "max_daily_profit": 1000,
+        "max_inventory_skew": 0.4
+    },
+    "market_making": {
+        "spread_factor": 0.15,
+        "order_size": 5,
+        "order_refresh_seconds": 15,
+        "min_spread_bps": 5,
+        "market_bias_threshold": 0.005,
+        "max_bias_adjustment": 0.2
+    },
+    "logging": {
+        "level": "INFO",
+        "file": "logs/market_maker.log",
+        "console": true
+    }
+}
