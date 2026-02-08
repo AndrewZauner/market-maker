@@ -1,0 +1,1503 @@
+2025-03-14 19:17:17,199 - ORDER PLACED: TSLA BUY 15 @ 177.24 [limit] - ID: sim_order_1
+2025-03-14 19:17:17,200 - ORDER PLACED: TSLA SELL 15 @ 177.59 [limit] - ID: sim_order_2
+2025-03-14 19:17:17,261 - POSITION: TSLA = 14 shares @ $177.21 [Value: $2480.31, Realized P&L: $0.00, Unrealized P&L: $-0.63]
+2025-03-14 19:17:17,261 - FILL: TSLA BUY 14 @ 177.21 = $2480.94 [Commission: $1.24]
+2025-03-14 19:17:17,670 - POSITION: TSLA = 15 shares @ $177.21 [Value: $2657.48, Realized P&L: $0.00, Unrealized P&L: $-0.67]
+2025-03-14 19:17:17,670 - FILL: TSLA BUY 1 @ 177.21 = $177.21 [Commission: $0.09]
+2025-03-14 19:17:18,215 - ORDER PLACED: NVDA BUY 12 @ 125.30 [limit] - ID: sim_order_3
+2025-03-14 19:17:18,216 - ORDER PLACED: NVDA SELL 12 @ 125.52 [limit] - ID: sim_order_4
+2025-03-14 19:17:18,498 - POSITION: NVDA = 9 shares @ $125.28 [Value: $1127.25, Realized P&L: $0.00, Unrealized P&L: $-0.27]
+2025-03-14 19:17:18,498 - FILL: NVDA BUY 9 @ 125.28 = $1127.52 [Commission: $0.56]
+2025-03-14 19:17:18,904 - POSITION: NVDA = 1 shares @ $125.28 [Value: $125.58, Realized P&L: $2.16, Unrealized P&L: $0.30]
+2025-03-14 19:17:18,904 - FILL: NVDA SELL 8 @ 125.55 = $1004.40 [Commission: $0.50]
+2025-03-14 19:17:19,120 - POSITION: NVDA = -1 shares @ $125.28 [Value: $-125.57, Realized P&L: $2.42, Unrealized P&L: $-0.29]
+2025-03-14 19:17:19,120 - FILL: NVDA SELL 2 @ 125.54 = $251.08 [Commission: $0.13]
+2025-03-14 19:17:19,244 - ORDER PLACED: AAPL BUY 15 @ 214.70 [limit] - ID: sim_order_5
+2025-03-14 19:17:19,245 - ORDER PLACED: AAPL SELL 15 @ 214.91 [limit] - ID: sim_order_6
+2025-03-14 19:17:19,527 - POSITION: AAPL = 12 shares @ $214.56 [Value: $2574.06, Realized P&L: $0.00, Unrealized P&L: $-0.66]
+2025-03-14 19:17:19,528 - FILL: AAPL BUY 12 @ 214.56 = $2574.72 [Commission: $1.29]
+2025-03-14 19:17:19,730 - POSITION: AAPL = 14 shares @ $214.57 [Value: $3003.63, Realized P&L: $0.00, Unrealized P&L: $-0.29]
+2025-03-14 19:17:19,730 - FILL: AAPL BUY 2 @ 214.60 = $429.20 [Commission: $0.21]
+2025-03-14 19:17:19,935 - POSITION: AAPL = 15 shares @ $214.56 [Value: $3216.82, Realized P&L: $0.00, Unrealized P&L: $-1.61]
+2025-03-14 19:17:19,936 - FILL: AAPL BUY 1 @ 214.51 = $214.51 [Commission: $0.11]
+2025-03-14 19:17:20,250 - ORDER PLACED: MSFT BUY 10 @ 424.15 [limit] - ID: sim_order_7
+2025-03-14 19:17:20,250 - ORDER PLACED: MSFT SELL 10 @ 424.66 [limit] - ID: sim_order_8
+2025-03-14 19:17:20,549 - POSITION: NVDA = 1 shares @ $250.34 [Value: $125.14, Realized P&L: $2.42, Unrealized P&L: $-125.20]
+2025-03-14 19:17:20,549 - FILL: NVDA BUY 2 @ 125.17 = $250.34 [Commission: $0.13]
+2025-03-14 19:17:20,550 - POSITION: MSFT = -9 shares @ $424.88 [Value: $-3824.87, Realized P&L: $0.00, Unrealized P&L: $-0.95]
+2025-03-14 19:17:20,550 - FILL: MSFT SELL 9 @ 424.88 = $3823.92 [Commission: $1.91]
+2025-03-14 19:17:20,754 - POSITION: NVDA = 2 shares @ $187.75 [Value: $250.28, Realized P&L: $2.42, Unrealized P&L: $-125.23]
+2025-03-14 19:17:20,754 - FILL: NVDA BUY 1 @ 125.17 = $125.17 [Commission: $0.06]
+2025-03-14 19:17:20,754 - POSITION: MSFT = -10 shares @ $531.17 [Value: $-4255.15, Realized P&L: $0.00, Unrealized P&L: $1056.51]
+2025-03-14 19:17:20,754 - FILL: MSFT SELL 1 @ 425.41 = $425.41 [Commission: $0.21]
+2025-03-14 19:17:21,257 - ORDER PLACED: AMZN BUY 7 @ 194.73 [limit] - ID: sim_order_9
+2025-03-14 19:17:21,257 - ORDER PLACED: AMZN SELL 7 @ 194.97 [limit] - ID: sim_order_10
+2025-03-14 19:17:21,572 - POSITION: AMZN = 4 shares @ $194.69 [Value: $778.56, Realized P&L: $0.00, Unrealized P&L: $-0.20]
+2025-03-14 19:17:21,572 - FILL: AMZN BUY 4 @ 194.69 = $778.76 [Commission: $0.39]
+2025-03-14 19:17:21,777 - POSITION: AMZN = 6 shares @ $194.68 [Value: $1167.66, Realized P&L: $0.00, Unrealized P&L: $-0.42]
+2025-03-14 19:17:21,777 - FILL: AMZN BUY 2 @ 194.66 = $389.32 [Commission: $0.19]
+2025-03-14 19:17:21,980 - POSITION: AMZN = 7 shares @ $194.68 [Value: $1362.55, Realized P&L: $0.00, Unrealized P&L: $-0.23]
+2025-03-14 19:17:21,980 - FILL: AMZN BUY 1 @ 194.70 = $194.70 [Commission: $0.10]
+2025-03-14 19:17:22,276 - ORDER PLACED: GOOGL BUY 8 @ 176.98 [limit] - ID: sim_order_11
+2025-03-14 19:17:22,276 - ORDER PLACED: GOOGL SELL 8 @ 177.25 [limit] - ID: sim_order_12
+2025-03-14 19:17:22,277 - CANCEL: Order sim_order_2 for TSLA SELL cancelled
+2025-03-14 19:17:22,277 - ORDER PLACED: TSLA BUY 13 @ 177.15 [limit] - ID: sim_order_13
+2025-03-14 19:17:22,277 - ORDER PLACED: TSLA SELL 22 @ 177.50 [limit] - ID: sim_order_14
+2025-03-14 19:17:22,590 - POSITION: NVDA = 1 shares @ $187.75 [Value: $125.64, Realized P&L: $-59.73, Unrealized P&L: $-62.11]
+2025-03-14 19:17:22,590 - FILL: NVDA SELL 1 @ 125.61 = $125.61 [Commission: $0.06]
+2025-03-14 19:17:22,794 - POSITION: NVDA = 0 shares @ $0.00 [Value: $0.00, Realized P&L: $-121.89, Unrealized P&L: $0.00]
+2025-03-14 19:17:22,794 - FILL: NVDA SELL 1 @ 125.59 = $125.59 [Commission: $0.06]
+2025-03-14 19:17:22,794 - POSITION: GOOGL = 7 shares @ $176.95 [Value: $1238.34, Realized P&L: $0.00, Unrealized P&L: $-0.31]
+2025-03-14 19:17:22,795 - FILL: GOOGL BUY 7 @ 176.95 = $1238.65 [Commission: $0.62]
+2025-03-14 19:17:23,201 - POSITION: TSLA = 4 shares @ $177.21 [Value: $710.86, Realized P&L: $5.06, Unrealized P&L: $2.02]
+2025-03-14 19:17:23,201 - FILL: TSLA SELL 11 @ 177.67 = $1954.37 [Commission: $0.98]
+2025-03-14 19:17:23,408 - POSITION: TSLA = -1 shares @ $177.21 [Value: $-177.88, Realized P&L: $7.58, Unrealized P&L: $-0.67]
+2025-03-14 19:17:23,408 - FILL: TSLA SELL 5 @ 177.84 = $889.20 [Commission: $0.44]
+2025-03-14 19:17:23,612 - POSITION: TSLA = -4 shares @ $177.21 [Value: $-712.22, Realized P&L: $6.78, Unrealized P&L: $-3.38]
+2025-03-14 19:17:23,612 - FILL: TSLA SELL 3 @ 178.01 = $534.03 [Commission: $0.27]
+2025-03-14 19:17:23,816 - POSITION: GOOGL = 2 shares @ $176.95 [Value: $354.71, Realized P&L: $1.80, Unrealized P&L: $0.81]
+2025-03-14 19:17:23,817 - FILL: GOOGL SELL 5 @ 177.31 = $886.55 [Commission: $0.44]
+2025-03-14 19:17:23,817 - POSITION: TSLA = -5 shares @ $59.30 [Value: $-889.77, Realized P&L: $6.78, Unrealized P&L: $-593.26]
+2025-03-14 19:17:23,817 - FILL: TSLA SELL 1 @ 177.91 = $177.91 [Commission: $0.09]
+2025-03-14 19:17:24,021 - POSITION: GOOGL = 1 shares @ $176.95 [Value: $177.31, Realized P&L: $2.12, Unrealized P&L: $0.37]
+2025-03-14 19:17:24,021 - FILL: GOOGL SELL 1 @ 177.27 = $177.27 [Commission: $0.09]
+2025-03-14 19:17:24,021 - POSITION: TSLA = -6 shares @ $88.96 [Value: $-1067.79, Realized P&L: $6.78, Unrealized P&L: $-534.04]
+2025-03-14 19:17:24,021 - FILL: TSLA SELL 1 @ 177.92 = $177.92 [Commission: $0.09]
+2025-03-14 19:17:24,225 - POSITION: GOOGL = 0 shares @ $0.00 [Value: $0.00, Realized P&L: $2.48, Unrealized P&L: $0.00]
+2025-03-14 19:17:24,226 - FILL: GOOGL SELL 1 @ 177.31 = $177.31 [Commission: $0.09]
+2025-03-14 19:17:24,226 - POSITION: TSLA = -7 shares @ $106.77 [Value: $-1246.52, Realized P&L: $6.78, Unrealized P&L: $-499.12]
+2025-03-14 19:17:24,226 - FILL: TSLA SELL 1 @ 178.03 = $178.03 [Commission: $0.09]
+2025-03-14 19:17:24,287 - ORDER PLACED: META BUY 6 @ 510.05 [limit] - ID: sim_order_15
+2025-03-14 19:17:24,288 - ORDER PLACED: META SELL 6 @ 510.81 [limit] - ID: sim_order_16
+2025-03-14 19:17:24,288 - ORDER PLACED: NVDA BUY 12 @ 126.11 [limit] - ID: sim_order_17
+2025-03-14 19:17:24,288 - ORDER PLACED: NVDA SELL 12 @ 126.33 [limit] - ID: sim_order_18
+2025-03-14 19:17:24,429 - POSITION: GOOGL = -1 shares @ $177.52 [Value: $-177.56, Realized P&L: $2.48, Unrealized P&L: $-0.04]
+2025-03-14 19:17:24,429 - FILL: GOOGL SELL 1 @ 177.52 = $177.52 [Commission: $0.09]
+2025-03-14 19:17:24,429 - POSITION: NVDA = -8 shares @ $126.33 [Value: $-1010.88, Realized P&L: $-121.89, Unrealized P&L: $-0.24]
+2025-03-14 19:17:24,429 - FILL: NVDA SELL 8 @ 126.33 = $1010.64 [Commission: $0.51]
+2025-03-14 19:17:24,837 - POSITION: TSLA = 3 shares @ $590.50 [Value: $531.32, Realized P&L: $6.78, Unrealized P&L: $-1240.18]
+2025-03-14 19:17:24,837 - FILL: TSLA BUY 10 @ 177.15 = $1771.50 [Commission: $0.89]
+2025-03-14 19:17:25,040 - POSITION: META = -4 shares @ $511.41 [Value: $-2046.16, Realized P&L: $0.00, Unrealized P&L: $-0.52]
+2025-03-14 19:17:25,041 - FILL: META SELL 4 @ 511.41 = $2045.64 [Commission: $1.02]
+2025-03-14 19:17:25,041 - POSITION: NVDA = 0 shares @ $0.00 [Value: $0.00, Realized P&L: $-121.89, Unrealized P&L: $0.00]
+2025-03-14 19:17:25,041 - FILL: NVDA BUY 8 @ 126.05 = $1008.40 [Commission: $0.50]
+2025-03-14 19:17:25,137 - ================================================================================
+2025-03-14 19:17:25,137 - PERIODIC TRADING REPORT - 2025-03-14 19:17:25
+2025-03-14 19:17:25,137 - ================================================================================
+2025-03-14 19:17:25,137 - Portfolio Value: $999953.58 (Cash: $1001368.01)
+2025-03-14 19:17:25,137 - P&L: $-2447.94 (Realized: $-112.63, Unrealized: $-2335.31)
+2025-03-14 19:17:25,138 - Total Commission: $13.45
+2025-03-14 19:17:25,138 - ================================================================================
+2025-03-14 19:17:25,138 - SECURITY DETAILS:
+2025-03-14 19:17:25,138 - Symbol   Position   Avg Price    Mkt Price    Value          R-PnL          U-PnL          Trades  
+2025-03-14 19:17:25,138 - --------------------------------------------------------------------------------
+2025-03-14 19:17:25,138 - MSFT     -10        $531.17     $425.96     $-4259.55     $0.00         $-1052.11     2       
+2025-03-14 19:17:25,138 - AAPL     15         $214.56     $211.53     $3172.88      $0.00         $-45.56       3       
+2025-03-14 19:17:25,138 - META     -4         $511.41     $511.54     $-2046.16     $0.00         $0.52         1       
+2025-03-14 19:17:25,138 - AMZN     7          $194.68     $194.95     $1364.65      $0.00         $1.87         3       
+2025-03-14 19:17:25,138 - TSLA     3          $590.50     $177.12     $531.38       $6.78         $-1240.12     9       
+2025-03-14 19:17:25,138 - GOOGL    -1         $177.52     $177.62     $-177.62      $2.48         $0.09         5       
+2025-03-14 19:17:25,139 - NVDA     0          $0.00       $126.02     $0.00         $-121.89      $0.00         9       
+2025-03-14 19:17:25,139 - ================================================================================
+2025-03-14 19:17:25,244 - POSITION: TSLA = 4 shares @ $487.13 [Value: $707.98, Realized P&L: $6.78, Unrealized P&L: $-1240.56]
+2025-03-14 19:17:25,244 - FILL: TSLA BUY 1 @ 177.04 = $177.04 [Commission: $0.09]
+2025-03-14 19:17:25,244 - POSITION: META = -5 shares @ $852.17 [Value: $-2554.95, Realized P&L: $0.00, Unrealized P&L: $1705.88]
+2025-03-14 19:17:25,244 - FILL: META SELL 1 @ 510.86 = $510.86 [Commission: $0.26]
+2025-03-14 19:17:25,446 - POSITION: TSLA = 5 shares @ $425.14 [Value: $885.48, Realized P&L: $6.78, Unrealized P&L: $-1240.20]
+2025-03-14 19:17:25,447 - FILL: TSLA BUY 1 @ 177.14 = $177.14 [Commission: $0.09]
+2025-03-14 19:17:25,447 - POSITION: NVDA = 3 shares @ $126.06 [Value: $378.09, Realized P&L: $-121.89, Unrealized P&L: $-0.09]
+2025-03-14 19:17:25,447 - FILL: NVDA BUY 3 @ 126.06 = $378.18 [Commission: $0.19]
+2025-03-14 19:17:26,057 - POSITION: META = -1 shares @ $852.17 [Value: $-509.25, Realized P&L: $0.00, Unrealized P&L: $342.92]
+2025-03-14 19:17:26,057 - FILL: META BUY 4 @ 509.38 = $2037.52 [Commission: $1.02]
+2025-03-14 19:17:26,263 - POSITION: NVDA = 0 shares @ $0.00 [Value: $0.00, Realized P&L: $-120.33, Unrealized P&L: $0.00]
+2025-03-14 19:17:26,263 - FILL: NVDA SELL 3 @ 126.58 = $379.74 [Commission: $0.19]
+2025-03-14 19:17:26,294 - CANCEL: Order sim_order_6 for AAPL SELL cancelled
+2025-03-14 19:17:26,294 - ORDER PLACED: AAPL BUY 13 @ 212.57 [limit] - ID: sim_order_19
+2025-03-14 19:17:26,295 - ORDER PLACED: AAPL SELL 22 @ 212.78 [limit] - ID: sim_order_20
+2025-03-14 19:17:26,468 - POSITION: NVDA = -1 shares @ $126.58 [Value: $-126.61, Realized P&L: $-120.33, Unrealized P&L: $-0.03]
+2025-03-14 19:17:26,468 - FILL: NVDA SELL 1 @ 126.58 = $126.58 [Commission: $0.06]
+2025-03-14 19:17:26,671 - POSITION: AAPL = 25 shares @ $213.72 [Value: $5309.88, Realized P&L: $0.00, Unrealized P&L: $-33.06]
+2025-03-14 19:17:26,671 - FILL: AAPL BUY 10 @ 212.45 = $2124.50 [Commission: $1.06]
+2025-03-14 19:17:26,876 - POSITION: AAPL = 9 shares @ $213.72 [Value: $1916.50, Realized P&L: $-13.24, Unrealized P&L: $-6.95]
+2025-03-14 19:17:26,876 - FILL: AAPL SELL 16 @ 212.89 = $3406.24 [Commission: $1.70]
+2025-03-14 19:17:27,079 - POSITION: META = -2 shares @ $852.17 [Value: $-1022.28, Realized P&L: $341.16, Unrealized P&L: $682.05]
+2025-03-14 19:17:27,080 - FILL: META SELL 1 @ 511.01 = $511.01 [Commission: $0.26]
+2025-03-14 19:17:27,080 - POSITION: AAPL = 4 shares @ $213.72 [Value: $853.70, Realized P&L: $-14.97, Unrealized P&L: $-1.17]
+2025-03-14 19:17:27,080 - FILL: AAPL SELL 5 @ 213.37 = $1066.85 [Commission: $0.53]
+2025-03-14 19:17:27,281 - POSITION: AAPL = 3 shares @ $213.72 [Value: $642.19, Realized P&L: $-14.68, Unrealized P&L: $1.04]
+2025-03-14 19:17:27,281 - FILL: AAPL SELL 1 @ 214.01 = $214.01 [Commission: $0.11]
+2025-03-14 19:17:27,313 - CANCEL: Order sim_order_13 for TSLA BUY cancelled
+2025-03-14 19:17:27,313 - ORDER PLACED: TSLA BUY 14 @ 177.70 [limit] - ID: sim_order_21
+2025-03-14 19:17:27,313 - ORDER PLACED: TSLA SELL 22 @ 178.05 [limit] - ID: sim_order_22
+2025-03-14 19:17:27,313 - ORDER PLACED: SPY BUY 20 @ 142.27 [limit] - ID: sim_order_23
+2025-03-14 19:17:27,313 - ORDER PLACED: SPY SELL 20 @ 142.34 [limit] - ID: sim_order_24
+2025-03-14 19:17:27,690 - POSITION: SPY = 10 shares @ $142.22 [Value: $1421.85, Realized P&L: $0.00, Unrealized P&L: $-0.35]
+2025-03-14 19:17:27,690 - FILL: SPY BUY 10 @ 142.22 = $1422.20 [Commission: $0.71]
+2025-03-14 19:17:27,893 - POSITION: AAPL = 5 shares @ $213.16 [Value: $1061.32, Realized P&L: $-14.68, Unrealized P&L: $-4.47]
+2025-03-14 19:17:27,893 - FILL: AAPL BUY 2 @ 212.32 = $424.64 [Commission: $0.21]
+2025-03-14 19:17:27,893 - POSITION: TSLA = 12 shares @ $280.47 [Value: $2125.02, Realized P&L: $6.78, Unrealized P&L: $-1240.57]
+2025-03-14 19:17:27,893 - FILL: TSLA BUY 7 @ 177.13 = $1239.91 [Commission: $0.62]
+2025-03-14 19:17:27,893 - POSITION: SPY = 17 shares @ $142.22 [Value: $2417.32, Realized P&L: $0.00, Unrealized P&L: $-0.50]
+2025-03-14 19:17:27,894 - FILL: SPY BUY 7 @ 142.23 = $995.61 [Commission: $0.50]
+2025-03-14 19:17:28,096 - POSITION: TSLA = 17 shares @ $250.02 [Value: $3007.56, Realized P&L: $6.78, Unrealized P&L: $-1242.83]
+2025-03-14 19:17:28,097 - FILL: TSLA BUY 5 @ 176.96 = $884.80 [Commission: $0.44]
+2025-03-14 19:17:28,097 - POSITION: SPY = 19 shares @ $142.23 [Value: $2702.47, Realized P&L: $0.00, Unrealized P&L: $0.12]
+2025-03-14 19:17:28,097 - FILL: SPY BUY 2 @ 142.27 = $284.54 [Commission: $0.14]
+2025-03-14 19:17:28,301 - POSITION: AMZN = 3 shares @ $194.68 [Value: $585.36, Realized P&L: $1.55, Unrealized P&L: $1.31]
+2025-03-14 19:17:28,301 - FILL: AMZN SELL 4 @ 195.07 = $780.28 [Commission: $0.39]
+2025-03-14 19:17:28,302 - POSITION: TSLA = 18 shares @ $245.96 [Value: $3183.03, Realized P&L: $6.78, Unrealized P&L: $-1244.24]
+2025-03-14 19:17:28,302 - FILL: TSLA BUY 1 @ 176.88 = $176.88 [Commission: $0.09]
+2025-03-14 19:17:28,317 - CANCEL: Order sim_order_7 for MSFT BUY cancelled
+2025-03-14 19:17:28,317 - ORDER PLACED: MSFT BUY 15 @ 425.87 [limit] - ID: sim_order_25
+2025-03-14 19:17:28,317 - ORDER PLACED: MSFT SELL 9 @ 426.38 [limit] - ID: sim_order_26
+2025-03-14 19:17:28,504 - POSITION: AAPL = 6 shares @ $212.99 [Value: $1272.51, Realized P&L: $-14.68, Unrealized P&L: $-5.42]
+2025-03-14 19:17:28,504 - FILL: AAPL BUY 1 @ 212.14 = $212.14 [Commission: $0.11]
+2025-03-14 19:17:28,504 - POSITION: TSLA = 19 shares @ $242.34 [Value: $3365.56, Realized P&L: $6.78, Unrealized P&L: $-1238.88]
+2025-03-14 19:17:28,504 - FILL: TSLA BUY 1 @ 177.18 = $177.18 [Commission: $0.09]
+2025-03-14 19:17:28,504 - POSITION: SPY = 4 shares @ $142.23 [Value: $570.18, Realized P&L: $4.22, Unrealized P&L: $1.26]
+2025-03-14 19:17:28,505 - FILL: SPY SELL 15 @ 142.51 = $2137.65 [Commission: $1.07]
+2025-03-14 19:17:28,720 - POSITION: AMZN = 1 shares @ $194.68 [Value: $195.15, Realized P&L: $2.38, Unrealized P&L: $0.47]
+2025-03-14 19:17:28,720 - FILL: AMZN SELL 2 @ 195.10 = $390.20 [Commission: $0.20]
+2025-03-14 19:17:28,721 - POSITION: SPY = 0 shares @ $0.00 [Value: $0.00, Realized P&L: $6.02, Unrealized P&L: $0.00]
+2025-03-14 19:17:28,721 - FILL: SPY SELL 4 @ 142.68 = $570.72 [Commission: $0.29]
+2025-03-14 19:17:28,721 - POSITION: MSFT = -16 shares @ $1702.05 [Value: $-6825.36, Realized P&L: $0.00, Unrealized P&L: $20407.48]
+2025-03-14 19:17:28,721 - FILL: MSFT SELL 6 @ 426.48 = $2558.88 [Commission: $1.28]
+2025-03-14 19:17:28,923 - POSITION: AMZN = 0 shares @ $0.00 [Value: $0.00, Realized P&L: $2.78, Unrealized P&L: $0.00]
+2025-03-14 19:17:28,923 - FILL: AMZN SELL 1 @ 195.08 = $195.08 [Commission: $0.10]
+2025-03-14 19:17:28,923 - POSITION: SPY = -1 shares @ $142.62 [Value: $-142.66, Realized P&L: $6.02, Unrealized P&L: $-0.03]
+2025-03-14 19:17:28,923 - FILL: SPY SELL 1 @ 142.62 = $142.62 [Commission: $0.07]
+2025-03-14 19:17:28,924 - POSITION: MSFT = -18 shares @ $547.24 [Value: $-7679.61, Realized P&L: $0.00, Unrealized P&L: $2170.62]
+2025-03-14 19:17:28,924 - FILL: MSFT SELL 2 @ 426.54 = $853.08 [Commission: $0.43]
+2025-03-14 19:17:29,139 - POSITION: NVDA = 0 shares @ $0.00 [Value: $0.00, Realized P&L: $-120.33, Unrealized P&L: $0.00]
+2025-03-14 19:17:29,140 - FILL: NVDA BUY 1 @ 126.05 = $126.05 [Commission: $0.06]
+2025-03-14 19:17:29,343 - POSITION: MSFT = -19 shares @ $475.75 [Value: $-8105.31, Realized P&L: $0.00, Unrealized P&L: $933.98]
+2025-03-14 19:17:29,343 - FILL: MSFT SELL 1 @ 426.49 = $426.49 [Commission: $0.21]
+2025-03-14 19:17:30,349 - ORDER PLACED: AMZN BUY 7 @ 194.40 [limit] - ID: sim_order_27
+2025-03-14 19:17:30,349 - ORDER PLACED: AMZN SELL 7 @ 194.64 [limit] - ID: sim_order_28
+2025-03-14 19:17:30,349 - ORDER PLACED: NVDA BUY 12 @ 125.47 [limit] - ID: sim_order_29
+2025-03-14 19:17:30,350 - ORDER PLACED: NVDA SELL 12 @ 125.69 [limit] - ID: sim_order_30
+2025-03-14 19:17:30,571 - POSITION: AMZN = -5 shares @ $194.99 [Value: $-975.20, Realized P&L: $2.78, Unrealized P&L: $-0.25]
+2025-03-14 19:17:30,572 - FILL: AMZN SELL 5 @ 194.99 = $974.95 [Commission: $0.49]
+2025-03-14 19:17:30,776 - POSITION: AMZN = -6 shares @ $292.55 [Value: $-1171.68, Realized P&L: $2.78, Unrealized P&L: $583.59]
+2025-03-14 19:17:30,776 - FILL: AMZN SELL 1 @ 195.23 = $195.23 [Commission: $0.10]
+2025-03-14 19:17:30,979 - POSITION: AMZN = -7 shares @ $273.07 [Value: $-1366.40, Realized P&L: $2.78, Unrealized P&L: $545.06]
+2025-03-14 19:17:30,980 - FILL: AMZN SELL 1 @ 195.15 = $195.15 [Commission: $0.10]
+2025-03-14 19:17:30,980 - POSITION: NVDA = -6 shares @ $125.76 [Value: $-754.74, Realized P&L: $-120.33, Unrealized P&L: $-0.18]
+2025-03-14 19:17:30,980 - FILL: NVDA SELL 6 @ 125.76 = $754.56 [Commission: $0.38]
+2025-03-14 19:17:31,794 - POSITION: NVDA = -9 shares @ $377.21 [Value: $-1131.48, Realized P&L: $-120.33, Unrealized P&L: $2263.41]
+2025-03-14 19:17:31,794 - FILL: NVDA SELL 3 @ 125.69 = $377.07 [Commission: $0.19]
+2025-03-14 19:17:32,373 - CANCEL: Order sim_order_11 for GOOGL BUY cancelled
+2025-03-14 19:17:32,373 - ORDER PLACED: GOOGL BUY 12 @ 178.91 [limit] - ID: sim_order_31
+2025-03-14 19:17:32,373 - ORDER PLACED: GOOGL SELL 7 @ 179.18 [limit] - ID: sim_order_32
+2025-03-14 19:17:32,373 - CANCEL: Order sim_order_22 for TSLA SELL cancelled
+2025-03-14 19:17:32,373 - ORDER PLACED: TSLA BUY 13 @ 176.59 [limit] - ID: sim_order_33
+2025-03-14 19:17:32,374 - ORDER PLACED: TSLA SELL 22 @ 176.94 [limit] - ID: sim_order_34
+2025-03-14 19:17:32,404 - POSITION: NVDA = -3 shares @ $377.21 [Value: $-376.20, Realized P&L: $-120.33, Unrealized P&L: $755.43]
+2025-03-14 19:17:32,404 - FILL: NVDA BUY 6 @ 125.43 = $752.58 [Commission: $0.38]
+2025-03-14 19:17:32,811 - POSITION: TSLA = 1 shares @ $242.34 [Value: $177.32, Realized P&L: $-1164.29, Unrealized P&L: $-65.01]
+2025-03-14 19:17:32,811 - FILL: TSLA SELL 18 @ 177.28 = $3191.04 [Commission: $1.60]
+2025-03-14 19:17:33,015 - POSITION: TSLA = -2 shares @ $242.34 [Value: $-354.71, Realized P&L: $-1229.32, Unrealized P&L: $129.97]
+2025-03-14 19:17:33,015 - FILL: TSLA SELL 3 @ 177.31 = $531.93 [Commission: $0.27]
+2025-03-14 19:17:33,218 - POSITION: GOOGL = -6 shares @ $177.52 [Value: $-1075.41, Realized P&L: $0.81, Unrealized P&L: $-10.29]
+2025-03-14 19:17:33,219 - FILL: GOOGL SELL 5 @ 179.19 = $895.95 [Commission: $0.45]
+2025-03-14 19:17:33,219 - POSITION: TSLA = -3 shares @ $177.26 [Value: $-531.91, Realized P&L: $-1229.32, Unrealized P&L: $-0.14]
+2025-03-14 19:17:33,219 - FILL: TSLA SELL 1 @ 177.26 = $177.26 [Commission: $0.09]
+2025-03-14 19:17:33,392 - ORDER PLACED: AAPL BUY 14 @ 215.61 [limit] - ID: sim_order_35
+2025-03-14 19:17:33,392 - ORDER PLACED: AAPL SELL 22 @ 215.82 [limit] - ID: sim_order_36
+2025-03-14 19:17:33,424 - POSITION: SPY = 0 shares @ $0.00 [Value: $0.00, Realized P&L: $6.02, Unrealized P&L: $0.00]
+2025-03-14 19:17:33,424 - FILL: SPY BUY 1 @ 142.17 = $142.17 [Commission: $0.07]
+2025-03-14 19:17:33,424 - POSITION: NVDA = -5 shares @ $1383.25 [Value: $-629.20, Realized P&L: $-120.33, Unrealized P&L: $6287.05]
+2025-03-14 19:17:33,425 - FILL: NVDA SELL 2 @ 125.81 = $251.62 [Commission: $0.13]
+2025-03-14 19:17:33,630 - POSITION: NVDA = -6 shares @ $377.29 [Value: $-755.58, Realized P&L: $-120.33, Unrealized P&L: $1508.14]
+2025-03-14 19:17:33,630 - FILL: NVDA SELL 1 @ 125.90 = $125.90 [Commission: $0.06]
+2025-03-14 19:17:33,631 - POSITION: GOOGL = -7 shares @ $35.85 [Value: $-1255.07, Realized P&L: $0.81, Unrealized P&L: $-1004.12]
+2025-03-14 19:17:33,631 - FILL: GOOGL SELL 1 @ 179.25 = $179.25 [Commission: $0.09]
+2025-03-14 19:17:33,832 - POSITION: GOOGL = -8 shares @ $59.76 [Value: $-1434.76, Realized P&L: $0.81, Unrealized P&L: $-956.69]
+2025-03-14 19:17:33,833 - FILL: GOOGL SELL 1 @ 179.30 = $179.30 [Commission: $0.09]
+2025-03-14 19:17:34,648 - POSITION: TSLA = 4 shares @ $308.61 [Value: $705.22, Realized P&L: $-1229.32, Unrealized P&L: $-529.23]
+2025-03-14 19:17:34,648 - FILL: TSLA BUY 7 @ 176.35 = $1234.45 [Commission: $0.62]
+2025-03-14 19:17:34,850 - POSITION: AAPL = -14 shares @ $212.99 [Value: $-3022.39, Realized P&L: $2.37, Unrealized P&L: $-40.55]
+2025-03-14 19:17:34,850 - FILL: AAPL SELL 20 @ 215.83 = $4316.60 [Commission: $2.16]
+2025-03-14 19:17:35,257 - POSITION: AAPL = -15 shares @ $16.61 [Value: $-3240.38, Realized P&L: $2.37, Unrealized P&L: $-2991.18]
+2025-03-14 19:17:35,257 - FILL: AAPL SELL 1 @ 215.97 = $215.97 [Commission: $0.11]
+2025-03-14 19:17:35,462 - POSITION: AAPL = -16 shares @ $30.87 [Value: $-3460.88, Realized P&L: $2.37, Unrealized P&L: $-2966.91]
+2025-03-14 19:17:35,462 - FILL: AAPL SELL 1 @ 216.25 = $216.25 [Commission: $0.11]
+2025-03-14 19:17:36,402 - CANCEL: Order sim_order_25 for MSFT BUY cancelled
+2025-03-14 19:17:36,403 - ORDER PLACED: MSFT BUY 15 @ 428.48 [limit] - ID: sim_order_37
+2025-03-14 19:17:36,403 - ORDER PLACED: MSFT SELL 8 @ 428.99 [limit] - ID: sim_order_38
+2025-03-14 19:17:36,403 - CANCEL: Order sim_order_15 for META BUY cancelled
+2025-03-14 19:17:36,403 - ORDER PLACED: META BUY 9 @ 514.12 [limit] - ID: sim_order_39
+2025-03-14 19:17:36,403 - ORDER PLACED: META SELL 5 @ 514.90 [limit] - ID: sim_order_40
+2025-03-14 19:17:36,403 - CANCEL: Order sim_order_29 for NVDA BUY cancelled
+2025-03-14 19:17:36,403 - ORDER PLACED: NVDA BUY 18 @ 126.29 [limit] - ID: sim_order_41
+2025-03-14 19:17:36,403 - ORDER PLACED: NVDA SELL 11 @ 126.51 [limit] - ID: sim_order_42
+2025-03-14 19:17:36,481 - POSITION: TSLA = 9 shares @ $235.26 [Value: $1588.72, Realized P&L: $-1229.32, Unrealized P&L: $-528.58]
+2025-03-14 19:17:36,481 - FILL: TSLA BUY 5 @ 176.57 = $882.85 [Commission: $0.44]
+2025-03-14 19:17:36,686 - POSITION: TSLA = 10 shares @ $229.34 [Value: $1760.75, Realized P&L: $-1229.32, Unrealized P&L: $-532.67]
+2025-03-14 19:17:36,686 - FILL: TSLA BUY 1 @ 176.12 = $176.12 [Commission: $0.09]
+2025-03-14 19:17:36,686 - POSITION: META = -4 shares @ $852.17 [Value: $-2062.16, Realized P&L: $1014.67, Unrealized P&L: $1346.51]
+2025-03-14 19:17:36,687 - FILL: META SELL 2 @ 515.41 = $1030.82 [Commission: $0.52]
+2025-03-14 19:17:36,687 - POSITION: NVDA = -16 shares @ $377.29 [Value: $-2027.04, Realized P&L: $1383.44, Unrealized P&L: $4009.56]
+2025-03-14 19:17:36,687 - FILL: NVDA SELL 10 @ 126.66 = $1266.60 [Commission: $0.63]
+2025-03-14 19:17:36,889 - POSITION: MSFT = -26 shares @ $924.27 [Value: $-11158.29, Realized P&L: $0.00, Unrealized P&L: $12872.64]
+2025-03-14 19:17:36,890 - FILL: MSFT SELL 7 @ 429.06 = $3003.42 [Commission: $1.50]
+2025-03-14 19:17:36,890 - POSITION: META = -6 shares @ $515.58 [Value: $-3094.26, Realized P&L: $1014.67, Unrealized P&L: $-0.78]
+2025-03-14 19:17:36,890 - FILL: META SELL 2 @ 515.58 = $1031.16 [Commission: $0.52]
+2025-03-14 19:17:36,890 - POSITION: NVDA = -17 shares @ $8.45 [Value: $-2156.45, Realized P&L: $1383.44, Unrealized P&L: $-2012.72]
+2025-03-14 19:17:36,890 - FILL: NVDA SELL 1 @ 126.82 = $126.82 [Commission: $0.06]
+2025-03-14 19:17:37,095 - POSITION: MSFT = -27 shares @ $460.82 [Value: $-11591.50, Realized P&L: $0.00, Unrealized P&L: $850.54]
+2025-03-14 19:17:37,095 - FILL: MSFT SELL 1 @ 429.21 = $429.21 [Commission: $0.21]
+2025-03-14 19:17:37,096 - POSITION: META = -7 shares @ $309.26 [Value: $-3606.89, Realized P&L: $1014.67, Unrealized P&L: $-1442.07]
+2025-03-14 19:17:37,096 - FILL: META SELL 1 @ 515.14 = $515.14 [Commission: $0.26]
+2025-03-14 19:17:37,411 - ORDER PLACED: TSLA BUY 14 @ 175.93 [limit] - ID: sim_order_43
+2025-03-14 19:17:37,411 - ORDER PLACED: TSLA SELL 22 @ 176.28 [limit] - ID: sim_order_44
+2025-03-14 19:17:37,711 - POSITION: AAPL = -8 shares @ $30.87 [Value: $-1723.72, Realized P&L: $2.37, Unrealized P&L: $-1476.74]
+2025-03-14 19:17:37,711 - FILL: AAPL BUY 8 @ 215.52 = $1724.16 [Commission: $0.86]
+2025-03-14 19:17:37,711 - POSITION: TSLA = 21 shares @ $201.19 [Value: $3686.45, Realized P&L: $-1229.32, Unrealized P&L: $-538.46]
+2025-03-14 19:17:37,711 - FILL: TSLA BUY 11 @ 175.59 = $1931.49 [Commission: $0.97]
+2025-03-14 19:17:37,913 - POSITION: AAPL = -3 shares @ $30.87 [Value: $-645.62, Realized P&L: $2.37, Unrealized P&L: $-553.00]
+2025-03-14 19:17:37,913 - FILL: AAPL BUY 5 @ 215.26 = $1076.30 [Commission: $0.54]
+2025-03-14 19:17:37,914 - POSITION: TSLA = 22 shares @ $200.03 [Value: $3866.39, Realized P&L: $-1229.32, Unrealized P&L: $-534.31]
+2025-03-14 19:17:37,914 - FILL: TSLA BUY 1 @ 175.79 = $175.79 [Commission: $0.09]
+2025-03-14 19:17:38,116 - POSITION: AAPL = -2 shares @ $30.87 [Value: $-430.81, Realized P&L: $2.37, Unrealized P&L: $-369.06]
+2025-03-14 19:17:38,116 - FILL: AAPL BUY 1 @ 215.46 = $215.46 [Commission: $0.11]
+2025-03-14 19:17:38,116 - POSITION: TSLA = 23 shares @ $198.97 [Value: $4040.53, Realized P&L: $-1229.32, Unrealized P&L: $-535.89]
+2025-03-14 19:17:38,116 - FILL: TSLA BUY 1 @ 175.72 = $175.72 [Commission: $0.09]
+2025-03-14 19:17:38,332 - POSITION: TSLA = 24 shares @ $197.99 [Value: $4204.20, Realized P&L: $-1229.32, Unrealized P&L: $-547.44]
+2025-03-14 19:17:38,332 - FILL: TSLA BUY 1 @ 175.22 = $175.22 [Commission: $0.09]
+2025-03-14 19:17:39,456 - CANCEL: Order sim_order_27 for AMZN BUY cancelled
+2025-03-14 19:17:39,457 - ORDER PLACED: AMZN BUY 10 @ 198.55 [limit] - ID: sim_order_45
+2025-03-14 19:17:39,457 - ORDER PLACED: AMZN SELL 6 @ 198.79 [limit] - ID: sim_order_46
+2025-03-14 19:17:39,757 - POSITION: AMZN = -1 shares @ $273.07 [Value: $-198.50, Realized P&L: $2.78, Unrealized P&L: $74.57]
+2025-03-14 19:17:39,757 - FILL: AMZN BUY 6 @ 198.55 = $1191.30 [Commission: $0.60]
+2025-03-14 19:17:39,961 - POSITION: AMZN = 2 shares @ $297.67 [Value: $396.80, Realized P&L: $2.78, Unrealized P&L: $-198.55]
+2025-03-14 19:17:39,961 - FILL: AMZN BUY 3 @ 198.45 = $595.35 [Commission: $0.30]
+2025-03-14 19:17:40,150 - ================================================================================
+2025-03-14 19:17:40,150 - PERIODIC TRADING REPORT - 2025-03-14 19:17:40
+2025-03-14 19:17:40,151 - ================================================================================
+2025-03-14 19:17:40,151 - Portfolio Value: $999840.10 (Cash: $1014504.34)
+2025-03-14 19:17:40,151 - P&L: $4418.77 (Realized: $1180.77, Unrealized: $3238.01)
+2025-03-14 19:17:40,151 - Total Commission: $41.32
+2025-03-14 19:17:40,151 - ================================================================================
+2025-03-14 19:17:40,151 - SECURITY DETAILS:
+2025-03-14 19:17:40,151 - Symbol   Position   Avg Price    Mkt Price    Value          R-PnL          U-PnL          Trades  
+2025-03-14 19:17:40,151 - --------------------------------------------------------------------------------
+2025-03-14 19:17:40,151 - MSFT     -27        $460.82     $430.24     $-11616.48    $0.00         $-825.56      7       
+2025-03-14 19:17:40,151 - TSLA     24         $197.99     $175.37     $4208.76      $-1229.32     $-542.88      25      
+2025-03-14 19:17:40,152 - META     -7         $309.26     $519.12     $-3633.84     $1014.67      $1469.02      7       
+2025-03-14 19:17:40,152 - NVDA     -17        $8.45       $126.65     $-2153.05     $1383.44      $2009.32      20      
+2025-03-14 19:17:40,152 - GOOGL    -8         $59.76      $179.46     $-1435.72     $0.81         $957.65       8       
+2025-03-14 19:17:40,152 - AAPL     -2         $30.87      $215.37     $-430.73      $2.37         $368.98       15      
+2025-03-14 19:17:40,152 - AMZN     2          $297.67     $198.41     $396.82       $2.78         $-198.53      11      
+2025-03-14 19:17:40,152 - SPY      0          $0.00       $142.38     $0.00         $6.02         $0.00         7       
+2025-03-14 19:17:40,152 - ================================================================================
+2025-03-14 19:17:40,164 - POSITION: AMZN = 3 shares @ $264.60 [Value: $595.23, Realized P&L: $2.78, Unrealized P&L: $-198.58]
+2025-03-14 19:17:40,164 - FILL: AMZN BUY 1 @ 198.46 = $198.46 [Commission: $0.10]
+2025-03-14 19:17:40,464 - ORDER PLACED: AAPL BUY 22 @ 215.31 [limit] - ID: sim_order_47
+2025-03-14 19:17:40,465 - ORDER PLACED: AAPL SELL 14 @ 215.52 [limit] - ID: sim_order_48
+2025-03-14 19:17:40,779 - POSITION: AMZN = -2 shares @ $264.60 [Value: $-397.78, Realized P&L: $-194.51, Unrealized P&L: $131.43]
+2025-03-14 19:17:40,779 - FILL: AMZN SELL 5 @ 198.84 = $994.20 [Commission: $0.50]
+2025-03-14 19:17:40,780 - POSITION: AAPL = -12 shares @ $30.87 [Value: $-2596.38, Realized P&L: $-368.50, Unrealized P&L: $-2225.91]
+2025-03-14 19:17:40,780 - FILL: AAPL SELL 10 @ 216.31 = $2163.10 [Commission: $1.08]
+2025-03-14 19:17:40,980 - POSITION: AMZN = -3 shares @ $198.89 [Value: $-596.82, Realized P&L: $-194.51, Unrealized P&L: $-0.15]
+2025-03-14 19:17:40,981 - FILL: AMZN SELL 1 @ 198.89 = $198.89 [Commission: $0.10]
+2025-03-14 19:17:40,981 - POSITION: AAPL = -15 shares @ $72.07 [Value: $-3243.82, Realized P&L: $-368.50, Unrealized P&L: $-2162.82]
+2025-03-14 19:17:40,981 - FILL: AAPL SELL 3 @ 216.20 = $648.60 [Commission: $0.32]
+2025-03-14 19:17:41,197 - POSITION: AAPL = -16 shares @ $61.76 [Value: $-3457.84, Realized P&L: $-368.50, Unrealized P&L: $-2469.66]
+2025-03-14 19:17:41,197 - FILL: AAPL SELL 1 @ 216.06 = $216.06 [Commission: $0.11]
+2025-03-14 19:17:41,400 - POSITION: NVDA = -8 shares @ $8.45 [Value: $-1009.28, Realized P&L: $1383.44, Unrealized P&L: $-941.64]
+2025-03-14 19:17:41,400 - FILL: NVDA BUY 9 @ 126.19 = $1135.71 [Commission: $0.57]
+2025-03-14 19:17:41,605 - POSITION: NVDA = -4 shares @ $8.45 [Value: $-503.48, Realized P&L: $1383.44, Unrealized P&L: $-469.66]
+2025-03-14 19:17:41,605 - FILL: NVDA BUY 4 @ 125.90 = $503.60 [Commission: $0.25]
+2025-03-14 19:17:41,808 - POSITION: NVDA = -1 shares @ $8.45 [Value: $-125.73, Realized P&L: $1383.44, Unrealized P&L: $-117.28]
+2025-03-14 19:17:41,808 - FILL: NVDA BUY 3 @ 125.76 = $377.28 [Commission: $0.19]
+2025-03-14 19:17:42,012 - POSITION: NVDA = 0 shares @ $0.00 [Value: $0.00, Realized P&L: $1383.44, Unrealized P&L: $0.00]
+2025-03-14 19:17:42,012 - FILL: NVDA BUY 1 @ 125.73 = $125.73 [Commission: $0.06]
+2025-03-14 19:17:42,216 - POSITION: NVDA = 1 shares @ $125.53 [Value: $125.50, Realized P&L: $1383.44, Unrealized P&L: $-0.03]
+2025-03-14 19:17:42,216 - FILL: NVDA BUY 1 @ 125.53 = $125.53 [Commission: $0.06]
+2025-03-14 19:17:42,482 - CANCEL: Order sim_order_31 for GOOGL BUY cancelled
+2025-03-14 19:17:42,483 - ORDER PLACED: GOOGL BUY 12 @ 179.42 [limit] - ID: sim_order_49
+2025-03-14 19:17:42,483 - ORDER PLACED: GOOGL SELL 7 @ 179.69 [limit] - ID: sim_order_50
+2025-03-14 19:17:42,483 - CANCEL: Order sim_order_44 for TSLA SELL cancelled
+2025-03-14 19:17:42,483 - ORDER PLACED: TSLA BUY 12 @ 175.98 [limit] - ID: sim_order_51
+2025-03-14 19:17:42,483 - ORDER PLACED: TSLA SELL 22 @ 176.33 [limit] - ID: sim_order_52
+2025-03-14 19:17:42,483 - ORDER PLACED: NVDA BUY 11 @ 125.32 [limit] - ID: sim_order_53
+2025-03-14 19:17:42,484 - ORDER PLACED: NVDA SELL 18 @ 125.54 [limit] - ID: sim_order_54
+2025-03-14 19:17:42,484 - ORDER PLACED: SPY BUY 20 @ 142.47 [limit] - ID: sim_order_55
+2025-03-14 19:17:42,484 - ORDER PLACED: SPY SELL 20 @ 142.54 [limit] - ID: sim_order_56
+2025-03-14 19:17:42,624 - POSITION: NVDA = -16 shares @ $125.53 [Value: $-2011.20, Realized P&L: $1383.58, Unrealized P&L: $-2.72]
+2025-03-14 19:17:42,624 - FILL: NVDA SELL 17 @ 125.67 = $2136.39 [Commission: $1.07]
+2025-03-14 19:17:42,827 - POSITION: TSLA = 33 shares @ $191.93 [Value: $5799.59, Realized P&L: $-1229.32, Unrealized P&L: $-534.16]
+2025-03-14 19:17:42,827 - FILL: TSLA BUY 9 @ 175.79 = $1582.11 [Commission: $0.79]
+2025-03-14 19:17:42,827 - POSITION: NVDA = -17 shares @ $8.39 [Value: $-2139.11, Realized P&L: $1383.58, Unrealized P&L: $-1996.54]
+2025-03-14 19:17:42,827 - FILL: NVDA SELL 1 @ 125.80 = $125.80 [Commission: $0.06]
+2025-03-14 19:17:43,029 - POSITION: TSLA = 35 shares @ $190.99 [Value: $6140.57, Realized P&L: $-1229.32, Unrealized P&L: $-544.16]
+2025-03-14 19:17:43,029 - FILL: TSLA BUY 2 @ 175.49 = $350.98 [Commission: $0.18]
+2025-03-14 19:17:43,244 - POSITION: TSLA = 36 shares @ $190.56 [Value: $6308.82, Realized P&L: $-1229.32, Unrealized P&L: $-551.20]
+2025-03-14 19:17:43,244 - FILL: TSLA BUY 1 @ 175.29 = $175.29 [Commission: $0.09]
+2025-03-14 19:17:43,449 - POSITION: SPY = 13 shares @ $142.41 [Value: $1850.88, Realized P&L: $6.02, Unrealized P&L: $-0.45]
+2025-03-14 19:17:43,449 - FILL: SPY BUY 13 @ 142.41 = $1851.33 [Commission: $0.93]
+2025-03-14 19:17:43,656 - POSITION: GOOGL = -12 shares @ $269.37 [Value: $-2157.30, Realized P&L: $0.81, Unrealized P&L: $1075.11]
+2025-03-14 19:17:43,657 - FILL: GOOGL SELL 4 @ 179.73 = $718.92 [Commission: $0.36]
+2025-03-14 19:17:43,657 - POSITION: SPY = 18 shares @ $142.41 [Value: $2562.75, Realized P&L: $6.02, Unrealized P&L: $-0.63]
+2025-03-14 19:17:43,657 - FILL: SPY BUY 5 @ 142.41 = $712.05 [Commission: $0.36]
+2025-03-14 19:17:43,859 - POSITION: SPY = 19 shares @ $142.41 [Value: $2705.51, Realized P&L: $6.02, Unrealized P&L: $-0.30]
+2025-03-14 19:17:43,859 - FILL: SPY BUY 1 @ 142.43 = $142.43 [Commission: $0.07]
+2025-03-14 19:17:44,063 - POSITION: SPY = 20 shares @ $142.41 [Value: $2846.50, Realized P&L: $6.02, Unrealized P&L: $-1.67]
+2025-03-14 19:17:44,064 - FILL: SPY BUY 1 @ 142.36 = $142.36 [Commission: $0.07]
+2025-03-14 19:17:44,531 - CANCEL: Order sim_order_37 for MSFT BUY cancelled
+2025-03-14 19:17:44,531 - ORDER PLACED: MSFT BUY 15 @ 431.76 [limit] - ID: sim_order_57
+2025-03-14 19:17:44,532 - ORDER PLACED: MSFT SELL 7 @ 432.28 [limit] - ID: sim_order_58
+2025-03-14 19:17:45,890 - POSITION: GOOGL = -1 shares @ $269.37 [Value: $-179.36, Realized P&L: $0.81, Unrealized P&L: $90.01]
+2025-03-14 19:17:45,890 - FILL: GOOGL BUY 11 @ 179.40 = $1973.40 [Commission: $0.99]
+2025-03-14 19:17:46,296 - POSITION: MSFT = -30 shares @ $534.06 [Value: $-12973.80, Realized P&L: $0.00, Unrealized P&L: $3048.02]
+2025-03-14 19:17:46,297 - FILL: MSFT SELL 3 @ 432.35 = $1297.05 [Commission: $0.65]
+2025-03-14 19:17:46,499 - POSITION: MSFT = -33 shares @ $522.76 [Value: $-14269.86, Realized P&L: $0.00, Unrealized P&L: $2981.06]
+2025-03-14 19:17:46,499 - FILL: MSFT SELL 3 @ 432.31 = $1296.93 [Commission: $0.65]
+2025-03-14 19:17:46,701 - POSITION: MSFT = -34 shares @ $454.58 [Value: $-14702.96, Realized P&L: $0.00, Unrealized P&L: $752.93]
+2025-03-14 19:17:46,701 - FILL: MSFT SELL 1 @ 432.33 = $432.33 [Commission: $0.22]
+2025-03-14 19:17:47,576 - CANCEL: Order sim_order_47 for AAPL BUY cancelled
+2025-03-14 19:17:47,576 - ORDER PLACED: AAPL BUY 22 @ 217.68 [limit] - ID: sim_order_59
+2025-03-14 19:17:47,576 - ORDER PLACED: AAPL SELL 13 @ 217.89 [limit] - ID: sim_order_60
+2025-03-14 19:17:47,576 - CANCEL: Order sim_order_52 for TSLA SELL cancelled
+2025-03-14 19:17:47,576 - ORDER PLACED: TSLA BUY 11 @ 173.94 [limit] - ID: sim_order_61
+2025-03-14 19:17:47,577 - ORDER PLACED: TSLA SELL 22 @ 174.29 [limit] - ID: sim_order_62
+2025-03-14 19:17:47,730 - POSITION: TSLA = 21 shares @ $190.56 [Value: $3667.12, Realized P&L: $-1468.96, Unrealized P&L: $-334.55]
+2025-03-14 19:17:47,731 - FILL: TSLA SELL 15 @ 174.58 = $2618.70 [Commission: $1.31]
+2025-03-14 19:17:47,932 - POSITION: AAPL = -27 shares @ $652.66 [Value: $-5889.11, Realized P&L: $-368.50, Unrealized P&L: $11732.82]
+2025-03-14 19:17:47,932 - FILL: AAPL SELL 11 @ 218.06 = $2398.66 [Commission: $1.20]
+2025-03-14 19:17:47,932 - POSITION: TSLA = 18 shares @ $190.56 [Value: $3138.93, Realized P&L: $-1517.61, Unrealized P&L: $-291.08]
+2025-03-14 19:17:47,933 - FILL: TSLA SELL 3 @ 174.34 = $523.02 [Commission: $0.26]
+2025-03-14 19:17:48,149 - POSITION: TSLA = 26 shares @ $185.37 [Value: $4514.77, Realized P&L: $-1517.61, Unrealized P&L: $-304.76]
+2025-03-14 19:17:48,149 - FILL: TSLA BUY 8 @ 173.69 = $1389.52 [Commission: $0.69]
+2025-03-14 19:17:48,353 - POSITION: TSLA = 27 shares @ $184.93 [Value: $4687.61, Realized P&L: $-1517.61, Unrealized P&L: $-305.58]
+2025-03-14 19:17:48,353 - FILL: TSLA BUY 1 @ 173.66 = $173.66 [Commission: $0.09]
+2025-03-14 19:17:48,556 - POSITION: TSLA = 28 shares @ $184.51 [Value: $4845.26, Realized P&L: $-1517.61, Unrealized P&L: $-321.02]
+2025-03-14 19:17:48,557 - FILL: TSLA BUY 1 @ 173.09 = $173.09 [Commission: $0.09]
+2025-03-14 19:17:48,588 - ORDER PLACED: AMZN BUY 10 @ 198.71 [limit] - ID: sim_order_63
+2025-03-14 19:17:48,588 - ORDER PLACED: AMZN SELL 6 @ 198.95 [limit] - ID: sim_order_64
+2025-03-14 19:17:48,588 - CANCEL: Order sim_order_39 for META BUY cancelled
+2025-03-14 19:17:48,588 - ORDER PLACED: META BUY 9 @ 527.30 [limit] - ID: sim_order_65
+2025-03-14 19:17:48,589 - ORDER PLACED: META SELL 5 @ 528.10 [limit] - ID: sim_order_66
+2025-03-14 19:17:48,589 - CANCEL: Order sim_order_53 for NVDA BUY cancelled
+2025-03-14 19:17:48,589 - ORDER PLACED: NVDA BUY 18 @ 126.76 [limit] - ID: sim_order_67
+2025-03-14 19:17:48,589 - ORDER PLACED: NVDA SELL 10 @ 126.98 [limit] - ID: sim_order_68
+2025-03-14 19:17:48,758 - POSITION: TSLA = 29 shares @ $184.12 [Value: $5020.91, Realized P&L: $-1517.61, Unrealized P&L: $-318.54]
+2025-03-14 19:17:48,759 - FILL: TSLA BUY 1 @ 173.18 = $173.18 [Commission: $0.09]
+2025-03-14 19:17:48,759 - POSITION: NVDA = -4 shares @ $8.39 [Value: $-506.68, Realized P&L: $1383.58, Unrealized P&L: $-473.13]
+2025-03-14 19:17:48,759 - FILL: NVDA BUY 13 @ 126.70 = $1647.10 [Commission: $0.82]
+2025-03-14 19:17:48,962 - POSITION: NVDA = -2 shares @ $8.39 [Value: $-253.08, Realized P&L: $1383.58, Unrealized P&L: $-236.31]
+2025-03-14 19:17:48,962 - FILL: NVDA BUY 2 @ 126.57 = $253.14 [Commission: $0.13]
+2025-03-14 19:17:49,167 - POSITION: AAPL = -12 shares @ $652.66 [Value: $-2610.06, Realized P&L: $-368.50, Unrealized P&L: $5221.91]
+2025-03-14 19:17:49,167 - FILL: AAPL BUY 15 @ 217.56 = $3263.40 [Commission: $1.63]
+2025-03-14 19:17:49,168 - POSITION: META = -10 shares @ $783.24 [Value: $-5290.15, Realized P&L: $1014.67, Unrealized P&L: $2542.20]
+2025-03-14 19:17:49,168 - FILL: META SELL 3 @ 528.88 = $1586.64 [Commission: $0.79]
+2025-03-14 19:17:49,168 - POSITION: NVDA = 0 shares @ $0.00 [Value: $0.00, Realized P&L: $1383.58, Unrealized P&L: $0.00]
+2025-03-14 19:17:49,168 - FILL: NVDA BUY 2 @ 126.62 = $253.24 [Commission: $0.13]
+2025-03-14 19:17:49,369 - POSITION: AAPL = -7 shares @ $652.66 [Value: $-1517.84, Realized P&L: $-368.50, Unrealized P&L: $3050.80]
+2025-03-14 19:17:49,369 - FILL: AAPL BUY 5 @ 216.89 = $1084.45 [Commission: $0.54]
+2025-03-14 19:17:49,369 - POSITION: AMZN = 2 shares @ $496.75 [Value: $397.30, Realized P&L: $-194.51, Unrealized P&L: $-596.20]
+2025-03-14 19:17:49,369 - FILL: AMZN BUY 5 @ 198.70 = $993.50 [Commission: $0.50]
+2025-03-14 19:17:49,370 - POSITION: META = -11 shares @ $406.90 [Value: $-5822.08, Realized P&L: $1014.67, Unrealized P&L: $-1346.19]
+2025-03-14 19:17:49,370 - FILL: META SELL 1 @ 529.15 = $529.15 [Commission: $0.26]
+2025-03-14 19:17:49,370 - POSITION: NVDA = 1 shares @ $126.69 [Value: $126.66, Realized P&L: $1383.58, Unrealized P&L: $-0.03]
+2025-03-14 19:17:49,370 - FILL: NVDA BUY 1 @ 126.69 = $126.69 [Commission: $0.06]
+2025-03-14 19:17:49,572 - POSITION: AAPL = -6 shares @ $652.66 [Value: $-1298.73, Realized P&L: $-368.50, Unrealized P&L: $2617.25]
+2025-03-14 19:17:49,572 - FILL: AAPL BUY 1 @ 216.51 = $216.51 [Commission: $0.11]
+2025-03-14 19:17:49,572 - POSITION: META = -12 shares @ $419.14 [Value: $-6352.98, Realized P&L: $1014.67, Unrealized P&L: $-1323.34]
+2025-03-14 19:17:49,573 - FILL: META SELL 1 @ 529.28 = $529.28 [Commission: $0.26]
+2025-03-14 19:17:49,777 - POSITION: AAPL = -5 shares @ $652.66 [Value: $-1083.03, Realized P&L: $-368.50, Unrealized P&L: $2180.30]
+2025-03-14 19:17:49,777 - FILL: AAPL BUY 1 @ 216.66 = $216.66 [Commission: $0.11]
+2025-03-14 19:17:50,183 - POSITION: NVDA = -6 shares @ $126.69 [Value: $-762.36, Realized P&L: $1383.92, Unrealized P&L: $-2.22]
+2025-03-14 19:17:50,183 - FILL: NVDA SELL 7 @ 127.03 = $889.21 [Commission: $0.44]
+2025-03-14 19:17:50,386 - POSITION: NVDA = -7 shares @ $25.43 [Value: $-890.12, Realized P&L: $1383.92, Unrealized P&L: $-712.14]
+2025-03-14 19:17:50,386 - FILL: NVDA SELL 1 @ 127.13 = $127.13 [Commission: $0.06]
+2025-03-14 19:17:50,594 - POSITION: NVDA = -8 shares @ $42.37 [Value: $-1016.96, Realized P&L: $1383.92, Unrealized P&L: $-678.00]
+2025-03-14 19:17:50,594 - FILL: NVDA SELL 1 @ 127.09 = $127.09 [Commission: $0.06]
+2025-03-14 19:17:50,797 - POSITION: NVDA = -9 shares @ $54.47 [Value: $-1144.17, Realized P&L: $1383.92, Unrealized P&L: $-653.90]
+2025-03-14 19:17:50,797 - FILL: NVDA SELL 1 @ 127.10 = $127.10 [Commission: $0.06]
+2025-03-14 19:17:51,813 - POSITION: AMZN = 5 shares @ $317.81 [Value: $992.35, Realized P&L: $-194.51, Unrealized P&L: $-596.71]
+2025-03-14 19:17:51,813 - FILL: AMZN BUY 3 @ 198.52 = $595.56 [Commission: $0.30]
+2025-03-14 19:17:52,018 - POSITION: AMZN = 6 shares @ $297.93 [Value: $1190.76, Realized P&L: $-194.51, Unrealized P&L: $-596.81]
+2025-03-14 19:17:52,019 - FILL: AMZN BUY 1 @ 198.51 = $198.51 [Commission: $0.10]
+2025-03-14 19:17:52,220 - POSITION: AMZN = 7 shares @ $283.73 [Value: $1389.29, Realized P&L: $-194.51, Unrealized P&L: $-596.80]
+2025-03-14 19:17:52,220 - FILL: AMZN BUY 1 @ 198.52 = $198.52 [Commission: $0.10]
+2025-03-14 19:17:52,657 - CANCEL: Order sim_order_57 for MSFT BUY cancelled
+2025-03-14 19:17:52,657 - ORDER PLACED: MSFT BUY 15 @ 432.95 [limit] - ID: sim_order_69
+2025-03-14 19:17:52,657 - ORDER PLACED: MSFT SELL 6 @ 433.47 [limit] - ID: sim_order_70
+2025-03-14 19:17:52,657 - CANCEL: Order sim_order_49 for GOOGL BUY cancelled
+2025-03-14 19:17:52,658 - CANCEL: Order sim_order_50 for GOOGL SELL cancelled
+2025-03-14 19:17:52,658 - ORDER PLACED: GOOGL BUY 12 @ 179.34 [limit] - ID: sim_order_71
+2025-03-14 19:17:52,658 - ORDER PLACED: GOOGL SELL 7 @ 179.61 [limit] - ID: sim_order_72
+2025-03-14 19:17:52,658 - CANCEL: Order sim_order_62 for TSLA SELL cancelled
+2025-03-14 19:17:52,658 - ORDER PLACED: TSLA BUY 12 @ 173.14 [limit] - ID: sim_order_73
+2025-03-14 19:17:52,658 - ORDER PLACED: TSLA SELL 22 @ 173.49 [limit] - ID: sim_order_74
+2025-03-14 19:17:53,031 - POSITION: TSLA = 37 shares @ $181.73 [Value: $6401.92, Realized P&L: $-1517.61, Unrealized P&L: $-322.09]
+2025-03-14 19:17:53,031 - FILL: TSLA BUY 8 @ 173.07 = $1384.56 [Commission: $0.69]
+2025-03-14 19:17:53,441 - POSITION: MSFT = -38 shares @ $542.69 [Value: $-16477.56, Realized P&L: $0.00, Unrealized P&L: $4144.74]
+2025-03-14 19:17:53,441 - FILL: MSFT SELL 4 @ 433.51 = $1734.04 [Commission: $0.87]
+2025-03-14 19:17:53,442 - POSITION: TSLA = 40 shares @ $181.07 [Value: $6917.80, Realized P&L: $-1517.61, Unrealized P&L: $-325.19]
+2025-03-14 19:17:53,442 - FILL: TSLA BUY 3 @ 172.99 = $518.97 [Commission: $0.26]
+2025-03-14 19:17:53,854 - POSITION: GOOGL = -6 shares @ $269.37 [Value: $-1078.05, Realized P&L: $90.55, Unrealized P&L: $538.15]
+2025-03-14 19:17:53,855 - FILL: GOOGL SELL 5 @ 179.63 = $898.15 [Commission: $0.45]
+2025-03-14 19:17:54,061 - POSITION: MSFT = -39 shares @ $451.74 [Value: $-16909.62, Realized P&L: $0.00, Unrealized P&L: $708.08]
+2025-03-14 19:17:54,061 - FILL: MSFT SELL 1 @ 433.47 = $433.47 [Commission: $0.22]
+2025-03-14 19:17:54,062 - POSITION: GOOGL = -7 shares @ $35.93 [Value: $-1257.93, Realized P&L: $90.55, Unrealized P&L: $-1006.41]
+2025-03-14 19:17:54,062 - FILL: GOOGL SELL 1 @ 179.66 = $179.66 [Commission: $0.09]
+2025-03-14 19:17:54,265 - POSITION: MSFT = -40 shares @ $451.26 [Value: $-17353.60, Realized P&L: $0.00, Unrealized P&L: $696.88]
+2025-03-14 19:17:54,265 - FILL: MSFT SELL 1 @ 433.73 = $433.73 [Commission: $0.22]
+2025-03-14 19:17:54,265 - POSITION: GOOGL = -8 shares @ $59.89 [Value: $-1437.80, Realized P&L: $90.55, Unrealized P&L: $-958.68]
+2025-03-14 19:17:54,266 - FILL: GOOGL SELL 1 @ 179.68 = $179.68 [Commission: $0.09]
+2025-03-14 19:17:54,690 - CANCEL: Order sim_order_60 for AAPL SELL cancelled
+2025-03-14 19:17:54,690 - ORDER PLACED: AAPL BUY 22 @ 215.76 [limit] - ID: sim_order_75
+2025-03-14 19:17:54,690 - ORDER PLACED: AAPL SELL 14 @ 215.97 [limit] - ID: sim_order_76
+2025-03-14 19:17:54,690 - ORDER PLACED: NVDA BUY 18 @ 127.31 [limit] - ID: sim_order_77
+2025-03-14 19:17:54,690 - ORDER PLACED: NVDA SELL 11 @ 127.53 [limit] - ID: sim_order_78
+2025-03-14 19:17:54,877 - POSITION: AAPL = 13 shares @ $298.15 [Value: $2798.58, Realized P&L: $-368.50, Unrealized P&L: $-1077.37]
+2025-03-14 19:17:54,878 - FILL: AAPL BUY 18 @ 215.33 = $3875.94 [Commission: $1.94]
+2025-03-14 19:17:55,082 - POSITION: AAPL = 15 shares @ $287.09 [Value: $3226.88, Realized P&L: $-368.50, Unrealized P&L: $-1079.43]
+2025-03-14 19:17:55,082 - FILL: AAPL BUY 2 @ 215.18 = $430.36 [Commission: $0.22]
+2025-03-14 19:17:55,163 - ================================================================================
+2025-03-14 19:17:55,164 - PERIODIC TRADING REPORT - 2025-03-14 19:17:55
+2025-03-14 19:17:55,164 - ================================================================================
+2025-03-14 19:17:55,164 - Portfolio Value: $999540.70 (Cash: $1011459.45)
+2025-03-14 19:17:55,164 - P&L: $687.26 (Realized: $414.53, Unrealized: $272.73)
+2025-03-14 19:17:55,164 - Total Commission: $66.37
+2025-03-14 19:17:55,164 - ================================================================================
+2025-03-14 19:17:55,164 - SECURITY DETAILS:
+2025-03-14 19:17:55,164 - Symbol   Position   Avg Price    Mkt Price    Value          R-PnL          U-PnL          Trades  
+2025-03-14 19:17:55,164 - --------------------------------------------------------------------------------
+2025-03-14 19:17:55,164 - MSFT     -40        $451.26     $433.67     $-17346.80    $0.00         $-703.68      13      
+2025-03-14 19:17:55,165 - TSLA     40         $181.07     $173.27     $6931.00      $-1517.61     $-311.99      36      
+2025-03-14 19:17:55,165 - META     -12        $419.14     $531.66     $-6379.98     $1014.67      $1350.34      10      
+2025-03-14 19:17:55,165 - AAPL     15         $287.09     $215.12     $3226.88      $-368.50      $-1079.43     25      
+2025-03-14 19:17:55,165 - SPY      20         $142.41     $142.32     $2846.50      $6.02         $-1.67        11      
+2025-03-14 19:17:55,165 - GOOGL    -8         $59.89      $179.81     $-1438.44     $90.55        $959.32       13      
+2025-03-14 19:17:55,165 - AMZN     7          $283.73     $198.45     $1389.15      $-194.51      $-596.94      18      
+2025-03-14 19:17:55,165 - NVDA     -9         $54.47      $127.45     $-1147.05     $1383.92      $656.78       35      
+2025-03-14 19:17:55,165 - ================================================================================
+2025-03-14 19:17:55,287 - POSITION: AAPL = 16 shares @ $282.59 [Value: $3440.24, Realized P&L: $-368.50, Unrealized P&L: $-1081.13]
+2025-03-14 19:17:55,287 - FILL: AAPL BUY 1 @ 215.07 = $215.07 [Commission: $0.11]
+2025-03-14 19:17:55,287 - POSITION: NVDA = -18 shares @ $54.47 [Value: $-2297.88, Realized P&L: $725.51, Unrealized P&L: $-1317.34]
+2025-03-14 19:17:55,287 - FILL: NVDA SELL 9 @ 127.63 = $1148.67 [Commission: $0.57]
+2025-03-14 19:17:55,489 - POSITION: TSLA = 41 shares @ $180.88 [Value: $7091.98, Realized P&L: $-1517.61, Unrealized P&L: $-324.03]
+2025-03-14 19:17:55,490 - FILL: TSLA BUY 1 @ 173.02 = $173.02 [Commission: $0.09]
+2025-03-14 19:17:55,490 - POSITION: AAPL = 17 shares @ $278.62 [Value: $3656.79, Realized P&L: $-368.50, Unrealized P&L: $-1079.74]
+2025-03-14 19:17:55,490 - FILL: AAPL BUY 1 @ 215.16 = $215.16 [Commission: $0.11]
+2025-03-14 19:17:55,490 - POSITION: NVDA = -19 shares @ $7.51 [Value: $-2426.68, Realized P&L: $725.51, Unrealized P&L: $-2283.97]
+2025-03-14 19:17:55,490 - FILL: NVDA SELL 1 @ 127.69 = $127.69 [Commission: $0.06]
+2025-03-14 19:17:55,692 - POSITION: NVDA = -20 shares @ $14.19 [Value: $-2554.40, Realized P&L: $725.51, Unrealized P&L: $-2270.64]
+2025-03-14 19:17:55,693 - FILL: NVDA SELL 1 @ 127.69 = $127.69 [Commission: $0.06]
+2025-03-14 19:17:56,097 - POSITION: TSLA = 27 shares @ $180.88 [Value: $4685.72, Realized P&L: $-1620.91, Unrealized P&L: $-198.00]
+2025-03-14 19:17:56,098 - FILL: TSLA SELL 14 @ 173.50 = $2429.00 [Commission: $1.21]
+2025-03-14 19:17:56,301 - POSITION: TSLA = 20 shares @ $180.88 [Value: $3472.70, Realized P&L: $-1671.92, Unrealized P&L: $-144.87]
+2025-03-14 19:17:56,301 - FILL: TSLA SELL 7 @ 173.59 = $1215.13 [Commission: $0.61]
+2025-03-14 19:17:56,504 - POSITION: TSLA = 19 shares @ $180.88 [Value: $3304.76, Realized P&L: $-1678.91, Unrealized P&L: $-131.92]
+2025-03-14 19:17:56,504 - FILL: TSLA SELL 1 @ 173.89 = $173.89 [Commission: $0.09]
+2025-03-14 19:17:57,717 - CANCEL: Order sim_order_64 for AMZN SELL cancelled
+2025-03-14 19:17:57,717 - ORDER PLACED: AMZN BUY 6 @ 198.70 [limit] - ID: sim_order_79
+2025-03-14 19:17:57,717 - ORDER PLACED: AMZN SELL 10 @ 198.94 [limit] - ID: sim_order_80
+2025-03-14 19:17:57,717 - ORDER PLACED: TSLA BUY 13 @ 173.77 [limit] - ID: sim_order_81
+2025-03-14 19:17:57,717 - ORDER PLACED: TSLA SELL 22 @ 174.12 [limit] - ID: sim_order_82
+2025-03-14 19:17:57,718 - CANCEL: Order sim_order_56 for SPY SELL cancelled
+2025-03-14 19:17:57,718 - ORDER PLACED: SPY BUY 18 @ 142.10 [limit] - ID: sim_order_83
+2025-03-14 19:17:57,718 - ORDER PLACED: SPY SELL 30 @ 142.17 [limit] - ID: sim_order_84
+2025-03-14 19:17:57,936 - POSITION: TSLA = 29 shares @ $178.42 [Value: $5037.73, Realized P&L: $-1678.91, Unrealized P&L: $-136.55]
+2025-03-14 19:17:57,936 - FILL: TSLA BUY 10 @ 173.76 = $1737.60 [Commission: $0.87]
+2025-03-14 19:17:58,142 - POSITION: NVDA = -4 shares @ $14.19 [Value: $-508.52, Realized P&L: $725.51, Unrealized P&L: $-451.77]
+2025-03-14 19:17:58,142 - FILL: NVDA BUY 16 @ 127.16 = $2034.56 [Commission: $1.02]
+2025-03-14 19:17:58,347 - POSITION: NVDA = -3 shares @ $14.19 [Value: $-381.54, Realized P&L: $725.51, Unrealized P&L: $-338.98]
+2025-03-14 19:17:58,348 - FILL: NVDA BUY 1 @ 127.21 = $127.21 [Commission: $0.06]
+2025-03-14 19:17:58,550 - POSITION: NVDA = -2 shares @ $14.19 [Value: $-254.06, Realized P&L: $725.51, Unrealized P&L: $-225.68]
+2025-03-14 19:17:58,551 - FILL: NVDA BUY 1 @ 127.06 = $127.06 [Commission: $0.06]
+2025-03-14 19:17:58,551 - POSITION: AMZN = 0 shares @ $0.00 [Value: $0.00, Realized P&L: $-787.39, Unrealized P&L: $0.00]
+2025-03-14 19:17:58,551 - FILL: AMZN SELL 7 @ 199.03 = $1393.21 [Commission: $0.70]
+2025-03-14 19:17:58,753 - POSITION: AMZN = -1 shares @ $199.25 [Value: $-199.30, Realized P&L: $-787.39, Unrealized P&L: $-0.05]
+2025-03-14 19:17:58,753 - FILL: AMZN SELL 1 @ 199.25 = $199.25 [Commission: $0.10]
+2025-03-14 19:17:58,753 - POSITION: TSLA = 11 shares @ $178.42 [Value: $1918.23, Realized P&L: $-1752.42, Unrealized P&L: $-44.43]
+2025-03-14 19:17:58,753 - FILL: TSLA SELL 18 @ 174.34 = $3138.12 [Commission: $1.57]
+2025-03-14 19:17:58,955 - POSITION: AMZN = -2 shares @ $199.25 [Value: $-398.96, Realized P&L: $-787.57, Unrealized P&L: $-0.46]
+2025-03-14 19:17:58,955 - FILL: AMZN SELL 1 @ 199.43 = $199.43 [Commission: $0.10]
+2025-03-14 19:17:58,956 - POSITION: TSLA = 8 shares @ $178.42 [Value: $1396.68, Realized P&L: $-1764.07, Unrealized P&L: $-30.71]
+2025-03-14 19:17:58,956 - FILL: TSLA SELL 3 @ 174.54 = $523.62 [Commission: $0.26]
+2025-03-14 19:17:59,160 - POSITION: AMZN = -3 shares @ $199.56 [Value: $-598.83, Realized P&L: $-787.57, Unrealized P&L: $-0.15]
+2025-03-14 19:17:59,160 - FILL: AMZN SELL 1 @ 199.56 = $199.56 [Commission: $0.10]
+2025-03-14 19:17:59,160 - POSITION: TSLA = 7 shares @ $178.42 [Value: $1221.39, Realized P&L: $-1768.05, Unrealized P&L: $-27.57]
+2025-03-14 19:17:59,161 - FILL: TSLA SELL 1 @ 174.44 = $174.44 [Commission: $0.09]
+2025-03-14 19:18:00,748 - CANCEL: Order sim_order_69 for MSFT BUY cancelled
+2025-03-14 19:18:00,748 - ORDER PLACED: MSFT BUY 15 @ 432.85 [limit] - ID: sim_order_85
+2025-03-14 19:18:00,748 - ORDER PLACED: MSFT SELL 6 @ 433.37 [limit] - ID: sim_order_86
+2025-03-14 19:18:00,749 - CANCEL: Order sim_order_65 for META BUY cancelled
+2025-03-14 19:18:00,749 - ORDER PLACED: META BUY 9 @ 535.28 [limit] - ID: sim_order_87
+2025-03-14 19:18:00,749 - ORDER PLACED: META SELL 4 @ 536.09 [limit] - ID: sim_order_88
+2025-03-14 19:18:00,749 - ORDER PLACED: NVDA BUY 18 @ 126.84 [limit] - ID: sim_order_89
+2025-03-14 19:18:00,749 - ORDER PLACED: NVDA SELL 11 @ 127.06 [limit] - ID: sim_order_90
+2025-03-14 19:18:00,999 - POSITION: META = -14 shares @ $526.36 [Value: $-7507.15, Realized P&L: $1014.67, Unrealized P&L: $-138.18]
+2025-03-14 19:18:00,999 - FILL: META SELL 2 @ 536.09 = $1072.18 [Commission: $0.54]
+2025-03-14 19:18:01,204 - POSITION: MSFT = -32 shares @ $451.26 [Value: $-13845.76, Realized P&L: $0.00, Unrealized P&L: $594.63]
+2025-03-14 19:18:01,204 - FILL: MSFT BUY 8 @ 432.79 = $3462.32 [Commission: $1.73]
+2025-03-14 19:18:01,205 - POSITION: NVDA = 14 shares @ $144.96 [Value: $1775.34, Realized P&L: $725.51, Unrealized P&L: $-254.10]
+2025-03-14 19:18:01,205 - FILL: NVDA BUY 16 @ 126.84 = $2029.44 [Commission: $1.01]
+2025-03-14 19:18:01,409 - POSITION: META = -15 shares @ $446.19 [Value: $-8056.58, Realized P&L: $1014.67, Unrealized P&L: $-1363.67]
+2025-03-14 19:18:01,409 - FILL: META SELL 1 @ 536.97 = $536.97 [Commission: $0.27]
+2025-03-14 19:18:01,409 - POSITION: NVDA = 15 shares @ $143.75 [Value: $1901.55, Realized P&L: $725.51, Unrealized P&L: $-254.69]
+2025-03-14 19:18:01,409 - FILL: NVDA BUY 1 @ 126.80 = $126.80 [Commission: $0.06]
+2025-03-14 19:18:01,611 - POSITION: MSFT = -28 shares @ $451.26 [Value: $-12115.88, Realized P&L: $0.00, Unrealized P&L: $519.46]
+2025-03-14 19:18:01,611 - FILL: MSFT BUY 4 @ 432.82 = $1731.28 [Commission: $0.87]
+2025-03-14 19:18:01,611 - POSITION: META = -16 shares @ $452.69 [Value: $-8596.72, Realized P&L: $1014.67, Unrealized P&L: $-1353.66]
+2025-03-14 19:18:01,611 - FILL: META SELL 1 @ 537.16 = $537.16 [Commission: $0.27]
+2025-03-14 19:18:01,612 - POSITION: NVDA = 16 shares @ $142.69 [Value: $2028.96, Realized P&L: $725.51, Unrealized P&L: $-254.12]
+2025-03-14 19:18:01,612 - FILL: NVDA BUY 1 @ 126.84 = $126.84 [Commission: $0.06]
+2025-03-14 19:18:01,766 - CANCEL: Order sim_order_76 for AAPL SELL cancelled
+2025-03-14 19:18:01,766 - ORDER PLACED: AAPL BUY 13 @ 213.78 [limit] - ID: sim_order_91
+2025-03-14 19:18:01,766 - ORDER PLACED: AAPL SELL 22 @ 213.99 [limit] - ID: sim_order_92
+2025-03-14 19:18:01,812 - POSITION: MSFT = -27 shares @ $451.26 [Value: $-11681.01, Realized P&L: $0.00, Unrealized P&L: $503.07]
+2025-03-14 19:18:01,812 - FILL: MSFT BUY 1 @ 432.74 = $432.74 [Commission: $0.22]
+2025-03-14 19:18:01,813 - POSITION: AAPL = 29 shares @ $251.76 [Value: $6195.99, Realized P&L: $-368.50, Unrealized P&L: $-1105.05]
+2025-03-14 19:18:01,813 - FILL: AAPL BUY 12 @ 213.71 = $2564.52 [Commission: $1.28]
+2025-03-14 19:18:02,014 - POSITION: MSFT = -26 shares @ $451.26 [Value: $-11247.86, Realized P&L: $0.00, Unrealized P&L: $484.95]
+2025-03-14 19:18:02,014 - FILL: MSFT BUY 1 @ 432.72 = $432.72 [Commission: $0.22]
+2025-03-14 19:18:02,216 - POSITION: MSFT = -25 shares @ $451.26 [Value: $-10809.50, Realized P&L: $0.00, Unrealized P&L: $472.05]
+2025-03-14 19:18:02,216 - FILL: MSFT BUY 1 @ 432.49 = $432.49 [Commission: $0.22]
+2025-03-14 19:18:02,420 - POSITION: AAPL = 30 shares @ $250.49 [Value: $6411.15, Realized P&L: $-368.50, Unrealized P&L: $-1103.66]
+2025-03-14 19:18:02,420 - FILL: AAPL BUY 1 @ 213.76 = $213.76 [Commission: $0.11]
+2025-03-14 19:18:02,794 - CANCEL: Order sim_order_71 for GOOGL BUY cancelled
+2025-03-14 19:18:02,795 - ORDER PLACED: GOOGL BUY 12 @ 179.92 [limit] - ID: sim_order_93
+2025-03-14 19:18:02,795 - ORDER PLACED: GOOGL SELL 7 @ 180.19 [limit] - ID: sim_order_94
+2025-03-14 19:18:02,795 - CANCEL: Order sim_order_81 for TSLA BUY cancelled
+2025-03-14 19:18:02,795 - ORDER PLACED: TSLA BUY 14 @ 173.99 [limit] - ID: sim_order_95
+2025-03-14 19:18:02,795 - ORDER PLACED: TSLA SELL 22 @ 174.34 [limit] - ID: sim_order_96
+2025-03-14 19:18:03,027 - POSITION: SPY = -7 shares @ $142.41 [Value: $-995.43, Realized P&L: $1.25, Unrealized P&L: $1.42]
+2025-03-14 19:18:03,028 - FILL: SPY SELL 27 @ 142.17 = $3838.59 [Commission: $1.92]
+2025-03-14 19:18:03,232 - POSITION: SPY = -9 shares @ $56.88 [Value: $-1280.02, Realized P&L: $1.25, Unrealized P&L: $-768.14]
+2025-03-14 19:18:03,232 - FILL: SPY SELL 2 @ 142.19 = $284.38 [Commission: $0.14]
+2025-03-14 19:18:03,436 - POSITION: SPY = -10 shares @ $53.32 [Value: $-1422.35, Realized P&L: $1.25, Unrealized P&L: $-889.13]
+2025-03-14 19:18:03,436 - FILL: SPY SELL 1 @ 142.20 = $142.20 [Commission: $0.07]
+2025-03-14 19:18:03,436 - POSITION: TSLA = 20 shares @ $175.44 [Value: $3475.70, Realized P&L: $-1768.05, Unrealized P&L: $-33.06]
+2025-03-14 19:18:03,437 - FILL: TSLA BUY 13 @ 173.83 = $2259.79 [Commission: $1.13]
+2025-03-14 19:18:03,641 - POSITION: TSLA = 21 shares @ $175.35 [Value: $3646.12, Realized P&L: $-1768.05, Unrealized P&L: $-36.30]
+2025-03-14 19:18:03,641 - FILL: TSLA BUY 1 @ 173.67 = $173.67 [Commission: $0.09]
+2025-03-14 19:18:05,273 - POSITION: GOOGL = -11 shares @ $180.02 [Value: $-1983.25, Realized P&L: $90.55, Unrealized P&L: $-3.05]
+2025-03-14 19:18:05,273 - FILL: GOOGL SELL 3 @ 180.25 = $540.75 [Commission: $0.27]
+2025-03-14 19:18:05,477 - POSITION: AAPL = 9 shares @ $250.49 [Value: $1931.09, Realized P&L: $-1124.16, Unrealized P&L: $-323.36]
+2025-03-14 19:18:05,478 - FILL: AAPL SELL 21 @ 214.51 = $4504.71 [Commission: $2.25]
+2025-03-14 19:18:05,478 - POSITION: GOOGL = -14 shares @ $180.11 [Value: $-2524.27, Realized P&L: $90.55, Unrealized P&L: $-2.75]
+2025-03-14 19:18:05,478 - FILL: GOOGL SELL 3 @ 180.26 = $540.78 [Commission: $0.27]
+2025-03-14 19:18:05,681 - POSITION: AAPL = 8 shares @ $250.49 [Value: $1716.68, Realized P&L: $-1160.12, Unrealized P&L: $-287.27]
+2025-03-14 19:18:05,681 - FILL: AAPL SELL 1 @ 214.53 = $214.53 [Commission: $0.11]
+2025-03-14 19:18:05,682 - POSITION: GOOGL = -15 shares @ $124.71 [Value: $-2705.92, Realized P&L: $90.55, Unrealized P&L: $-835.29]
+2025-03-14 19:18:05,682 - FILL: GOOGL SELL 1 @ 180.35 = $180.35 [Commission: $0.09]
+2025-03-14 19:18:06,498 - POSITION: SPY = 6 shares @ $378.88 [Value: $852.27, Realized P&L: $1.25, Unrealized P&L: $-1421.01]
+2025-03-14 19:18:06,498 - FILL: SPY BUY 16 @ 142.08 = $2273.28 [Commission: $1.14]
+2025-03-14 19:18:06,702 - POSITION: SPY = 7 shares @ $345.05 [Value: $994.38, Realized P&L: $1.25, Unrealized P&L: $-1420.99]
+2025-03-14 19:18:06,702 - FILL: SPY BUY 1 @ 142.09 = $142.09 [Commission: $0.07]
+2025-03-14 19:18:06,845 - CANCEL: Order sim_order_79 for AMZN BUY cancelled
+2025-03-14 19:18:06,845 - ORDER PLACED: AMZN BUY 10 @ 200.95 [limit] - ID: sim_order_97
+2025-03-14 19:18:06,845 - ORDER PLACED: AMZN SELL 6 @ 201.19 [limit] - ID: sim_order_98
+2025-03-14 19:18:06,846 - CANCEL: Order sim_order_90 for NVDA SELL cancelled
+2025-03-14 19:18:06,846 - ORDER PLACED: NVDA BUY 10 @ 126.55 [limit] - ID: sim_order_99
+2025-03-14 19:18:06,846 - ORDER PLACED: NVDA SELL 18 @ 126.77 [limit] - ID: sim_order_100
+2025-03-14 19:18:07,113 - POSITION: MSFT = -30 shares @ $965.77 [Value: $-13008.00, Realized P&L: $0.00, Unrealized P&L: $15965.11]
+2025-03-14 19:18:07,113 - FILL: MSFT SELL 5 @ 433.49 = $2167.45 [Commission: $1.08]
+2025-03-14 19:18:07,114 - POSITION: AMZN = 2 shares @ $502.20 [Value: $401.66, Realized P&L: $-787.57, Unrealized P&L: $-602.74]
+2025-03-14 19:18:07,114 - FILL: AMZN BUY 5 @ 200.88 = $1004.40 [Commission: $0.50]
+2025-03-14 19:18:07,316 - POSITION: SPY = 8 shares @ $319.68 [Value: $1136.44, Realized P&L: $1.25, Unrealized P&L: $-1421.02]
+2025-03-14 19:18:07,316 - FILL: SPY BUY 1 @ 142.09 = $142.09 [Commission: $0.07]
+2025-03-14 19:18:07,316 - POSITION: MSFT = -31 shares @ $681.00 [Value: $-13440.98, Realized P&L: $0.00, Unrealized P&L: $7669.89]
+2025-03-14 19:18:07,317 - FILL: MSFT SELL 1 @ 433.47 = $433.47 [Commission: $0.22]
+2025-03-14 19:18:07,317 - POSITION: AMZN = 4 shares @ $351.56 [Value: $803.52, Realized P&L: $-787.57, Unrealized P&L: $-602.74]
+2025-03-14 19:18:07,317 - FILL: AMZN BUY 2 @ 200.93 = $401.86 [Commission: $0.20]
+2025-03-14 19:18:07,519 - POSITION: NVDA = 25 shares @ $136.87 [Value: $3162.00, Realized P&L: $725.51, Unrealized P&L: $-259.67]
+2025-03-14 19:18:07,519 - FILL: NVDA BUY 9 @ 126.51 = $1138.59 [Commission: $0.57]
+2025-03-14 19:18:07,723 - POSITION: GOOGL = -8 shares @ $124.71 [Value: $-1438.68, Realized P&L: $90.55, Unrealized P&L: $-441.01]
+2025-03-14 19:18:07,724 - FILL: GOOGL BUY 7 @ 179.88 = $1259.16 [Commission: $0.63]
+2025-03-14 19:18:07,724 - POSITION: NVDA = 26 shares @ $136.46 [Value: $3285.88, Realized P&L: $725.51, Unrealized P&L: $-262.20]
+2025-03-14 19:18:07,724 - FILL: NVDA BUY 1 @ 126.41 = $126.41 [Commission: $0.06]
+2025-03-14 19:18:07,849 - CANCEL: Order sim_order_96 for TSLA SELL cancelled
+2025-03-14 19:18:07,849 - ORDER PLACED: TSLA BUY 12 @ 173.74 [limit] - ID: sim_order_101
+2025-03-14 19:18:07,849 - ORDER PLACED: TSLA SELL 22 @ 174.09 [limit] - ID: sim_order_102
+2025-03-14 19:18:07,927 - POSITION: AMZN = 6 shares @ $301.29 [Value: $1204.20, Realized P&L: $-787.57, Unrealized P&L: $-603.56]
+2025-03-14 19:18:07,927 - FILL: AMZN BUY 2 @ 200.75 = $401.50 [Commission: $0.20]
+2025-03-14 19:18:08,130 - POSITION: AMZN = 7 shares @ $286.91 [Value: $1403.78, Realized P&L: $-787.57, Unrealized P&L: $-604.57]
+2025-03-14 19:18:08,130 - FILL: AMZN BUY 1 @ 200.59 = $200.59 [Commission: $0.10]
+2025-03-14 19:18:08,333 - POSITION: TSLA = 31 shares @ $174.76 [Value: $5377.73, Realized P&L: $-1768.05, Unrealized P&L: $-39.90]
+2025-03-14 19:18:08,334 - FILL: TSLA BUY 10 @ 173.52 = $1735.20 [Commission: $0.87]
+2025-03-14 19:18:08,537 - POSITION: TSLA = 32 shares @ $174.72 [Value: $5545.76, Realized P&L: $-1768.05, Unrealized P&L: $-45.22]
+2025-03-14 19:18:08,537 - FILL: TSLA BUY 1 @ 173.35 = $173.35 [Commission: $0.09]
+2025-03-14 19:18:08,741 - POSITION: TSLA = 33 shares @ $174.68 [Value: $5725.01, Realized P&L: $-1768.05, Unrealized P&L: $-39.50]
+2025-03-14 19:18:08,742 - FILL: TSLA BUY 1 @ 173.53 = $173.53 [Commission: $0.09]
+2025-03-14 19:18:08,851 - ORDER PLACED: AAPL BUY 14 @ 214.81 [limit] - ID: sim_order_103
+2025-03-14 19:18:08,851 - ORDER PLACED: AAPL SELL 22 @ 215.02 [limit] - ID: sim_order_104
+2025-03-14 19:18:08,852 - ORDER PLACED: MSFT BUY 15 @ 433.21 [limit] - ID: sim_order_105
+2025-03-14 19:18:08,852 - ORDER PLACED: MSFT SELL 6 @ 433.73 [limit] - ID: sim_order_106
+2025-03-14 19:18:09,150 - POSITION: AAPL = -12 shares @ $250.49 [Value: $-2583.66, Realized P&L: $-1442.07, Unrealized P&L: $422.26]
+2025-03-14 19:18:09,150 - FILL: AAPL SELL 20 @ 215.25 = $4305.00 [Commission: $2.15]
+2025-03-14 19:18:09,353 - POSITION: TSLA = 19 shares @ $174.68 [Value: $3312.75, Realized P&L: $-1773.26, Unrealized P&L: $-6.21]
+2025-03-14 19:18:09,354 - FILL: TSLA SELL 14 @ 174.31 = $2440.34 [Commission: $1.22]
+2025-03-14 19:18:09,354 - POSITION: AAPL = -13 shares @ $19.58 [Value: $-2800.53, Realized P&L: $-1442.07, Unrealized P&L: $-2546.00]
+2025-03-14 19:18:09,354 - FILL: AAPL SELL 1 @ 215.37 = $215.37 [Commission: $0.11]
+2025-03-14 19:18:09,557 - POSITION: TSLA = 15 shares @ $174.68 [Value: $2622.52, Realized P&L: $-1772.83, Unrealized P&L: $2.30]
+2025-03-14 19:18:09,557 - FILL: TSLA SELL 4 @ 174.79 = $699.16 [Commission: $0.35]
+2025-03-14 19:18:09,557 - POSITION: AAPL = -14 shares @ $35.91 [Value: $-3018.19, Realized P&L: $-1442.07, Unrealized P&L: $-2515.47]
+2025-03-14 19:18:09,558 - FILL: AAPL SELL 1 @ 215.53 = $215.53 [Commission: $0.11]
+2025-03-14 19:18:09,558 - POSITION: MSFT = -21 shares @ $681.00 [Value: $-9094.26, Realized P&L: $0.00, Unrealized P&L: $5206.65]
+2025-03-14 19:18:09,558 - FILL: MSFT BUY 10 @ 433.17 = $4331.70 [Commission: $2.17]
+2025-03-14 19:18:09,760 - POSITION: TSLA = 12 shares @ $174.68 [Value: $2099.58, Realized P&L: $-1772.12, Unrealized P&L: $3.40]
+2025-03-14 19:18:09,760 - FILL: TSLA SELL 3 @ 174.92 = $524.76 [Commission: $0.26]
+2025-03-14 19:18:09,760 - POSITION: MSFT = -18 shares @ $681.00 [Value: $-7794.00, Realized P&L: $0.00, Unrealized P&L: $4463.93]
+2025-03-14 19:18:09,760 - FILL: MSFT BUY 3 @ 433.11 = $1299.33 [Commission: $0.65]
+2025-03-14 19:18:09,967 - POSITION: TSLA = 11 shares @ $174.68 [Value: $1926.48, Realized P&L: $-1771.71, Unrealized P&L: $4.98]
+2025-03-14 19:18:09,967 - FILL: TSLA SELL 1 @ 175.09 = $175.09 [Commission: $0.09]
+2025-03-14 19:18:09,967 - POSITION: MSFT = -17 shares @ $681.00 [Value: $-7358.45, Realized P&L: $0.00, Unrealized P&L: $4218.48]
+2025-03-14 19:18:09,968 - FILL: MSFT BUY 1 @ 432.96 = $432.96 [Commission: $0.22]
+2025-03-14 19:18:10,175 - ================================================================================
+2025-03-14 19:18:10,175 - PERIODIC TRADING REPORT - 2025-03-14 19:18:10
+2025-03-14 19:18:10,175 - ================================================================================
+2025-03-14 19:18:10,176 - Portfolio Value: $999078.90 (Cash: $1012191.59)
+2025-03-14 19:18:10,176 - P&L: $-3891.96 (Realized: $-2169.37, Unrealized: $-1722.59)
+2025-03-14 19:18:10,176 - Total Commission: $100.61
+2025-03-14 19:18:10,176 - ================================================================================
+2025-03-14 19:18:10,176 - SECURITY DETAILS:
+2025-03-14 19:18:10,176 - Symbol   Position   Avg Price    Mkt Price    Value          R-PnL          U-PnL          Trades  
+2025-03-14 19:18:10,176 - --------------------------------------------------------------------------------
+2025-03-14 19:18:10,176 - META     -16        $452.69     $565.50     $-9048.00     $1014.67      $1804.94      13      
+2025-03-14 19:18:10,176 - MSFT     -17        $681.00     $432.93     $-7359.81     $0.00         $-4217.12     23      
+2025-03-14 19:18:10,176 - NVDA     26         $136.46     $126.56     $3290.56      $725.51       $-257.52      46      
+2025-03-14 19:18:10,176 - AAPL     -14        $35.91      $216.01     $-3024.21     $-1442.07     $2521.49      34      
+2025-03-14 19:18:10,177 - TSLA     11         $174.68     $175.52     $1930.77      $-1771.71     $9.27         53      
+2025-03-14 19:18:10,177 - GOOGL    -8         $124.71     $180.12     $-1440.92     $90.55        $443.25       17      
+2025-03-14 19:18:10,177 - AMZN     7          $286.91     $200.09     $1400.63      $-787.57      $-607.72      26      
+2025-03-14 19:18:10,177 - SPY      8          $319.68     $142.28     $1138.28      $1.25         $-1419.18     17      
+2025-03-14 19:18:10,177 - ================================================================================
+2025-03-14 19:18:10,177 - POSITION: MSFT = -16 shares @ $681.00 [Value: $-6926.88, Realized P&L: $0.00, Unrealized P&L: $3969.05]
+2025-03-14 19:18:10,177 - FILL: MSFT BUY 1 @ 433.04 = $433.04 [Commission: $0.22]
+2025-03-14 19:18:12,212 - POSITION: NVDA = 9 shares @ $136.46 [Value: $1141.47, Realized P&L: $561.22, Unrealized P&L: $-86.71]
+2025-03-14 19:18:12,212 - FILL: NVDA SELL 17 @ 126.80 = $2155.60 [Commission: $1.08]
+2025-03-14 19:18:12,414 - POSITION: NVDA = 8 shares @ $136.46 [Value: $1014.80, Realized P&L: $551.57, Unrealized P&L: $-76.92]
+2025-03-14 19:18:12,414 - FILL: NVDA SELL 1 @ 126.82 = $126.82 [Commission: $0.06]
+2025-03-14 19:18:12,894 - CANCEL: Order sim_order_93 for GOOGL BUY cancelled
+2025-03-14 19:18:12,895 - ORDER PLACED: GOOGL BUY 12 @ 179.98 [limit] - ID: sim_order_107
+2025-03-14 19:18:12,895 - ORDER PLACED: GOOGL SELL 7 @ 180.25 [limit] - ID: sim_order_108
+2025-03-14 19:18:12,895 - CANCEL: Order sim_order_87 for META BUY cancelled
+2025-03-14 19:18:12,895 - ORDER PLACED: META BUY 9 @ 574.45 [limit] - ID: sim_order_109
+2025-03-14 19:18:12,895 - ORDER PLACED: META SELL 4 @ 575.32 [limit] - ID: sim_order_110
+2025-03-14 19:18:12,895 - ORDER PLACED: TSLA BUY 13 @ 176.01 [limit] - ID: sim_order_111
+2025-03-14 19:18:12,895 - ORDER PLACED: TSLA SELL 22 @ 176.36 [limit] - ID: sim_order_112
+2025-03-14 19:18:12,896 - ORDER PLACED: NVDA BUY 11 @ 126.69 [limit] - ID: sim_order_113
+2025-03-14 19:18:12,896 - ORDER PLACED: NVDA SELL 18 @ 126.91 [limit] - ID: sim_order_114
+2025-03-14 19:18:12,896 - ORDER PLACED: SPY BUY 19 @ 142.14 [limit] - ID: sim_order_115
+2025-03-14 19:18:12,896 - ORDER PLACED: SPY SELL 30 @ 142.21 [limit] - ID: sim_order_116
+2025-03-14 19:18:13,020 - POSITION: TSLA = -9 shares @ $174.68 [Value: $-1588.55, Realized P&L: $-1752.15, Unrealized P&L: $-16.41]
+2025-03-14 19:18:13,020 - FILL: TSLA SELL 20 @ 176.46 = $3529.20 [Commission: $1.76]
+2025-03-14 19:18:13,221 - POSITION: TSLA = -10 shares @ $22.10 [Value: $-1768.35, Realized P&L: $-1752.15, Unrealized P&L: $-1547.36]
+2025-03-14 19:18:13,221 - FILL: TSLA SELL 1 @ 176.79 = $176.79 [Commission: $0.09]
+2025-03-14 19:18:13,424 - POSITION: TSLA = -11 shares @ $39.27 [Value: $-1943.86, Realized P&L: $-1752.15, Unrealized P&L: $-1511.86]
+2025-03-14 19:18:13,425 - FILL: TSLA SELL 1 @ 176.67 = $176.67 [Commission: $0.09]
+2025-03-14 19:18:13,627 - POSITION: GOOGL = 3 shares @ $659.78 [Value: $539.68, Realized P&L: $90.55, Unrealized P&L: $-1439.65]
+2025-03-14 19:18:13,627 - FILL: GOOGL BUY 11 @ 179.94 = $1979.34 [Commission: $0.99]
+2025-03-14 19:18:13,627 - POSITION: SPY = 26 shares @ $196.77 [Value: $3694.73, Realized P&L: $1.25, Unrealized P&L: $-1421.25]
+2025-03-14 19:18:13,627 - FILL: SPY BUY 18 @ 142.14 = $2558.52 [Commission: $1.28]
+2025-03-14 19:18:13,832 - POSITION: GOOGL = 4 shares @ $539.81 [Value: $719.42, Realized P&L: $90.55, Unrealized P&L: $-1439.82]
+2025-03-14 19:18:13,832 - FILL: GOOGL BUY 1 @ 179.90 = $179.90 [Commission: $0.09]
+2025-03-14 19:18:13,833 - POSITION: NVDA = -8 shares @ $136.46 [Value: $-1016.08, Realized P&L: $475.69, Unrealized P&L: $75.64]
+2025-03-14 19:18:13,833 - FILL: NVDA SELL 16 @ 126.98 = $2031.68 [Commission: $1.02]
+2025-03-14 19:18:14,037 - POSITION: NVDA = -9 shares @ $18.15 [Value: $-1143.54, Realized P&L: $475.69, Unrealized P&L: $-980.22]
+2025-03-14 19:18:14,038 - FILL: NVDA SELL 1 @ 127.03 = $127.03 [Commission: $0.06]
+2025-03-14 19:18:14,242 - POSITION: META = -18 shares @ $534.90 [Value: $-10360.71, Realized P&L: $1014.67, Unrealized P&L: $-732.54]
+2025-03-14 19:18:14,243 - FILL: META SELL 2 @ 575.45 = $1150.90 [Commission: $0.58]
+2025-03-14 19:18:14,243 - POSITION: NVDA = -10 shares @ $31.76 [Value: $-1270.70, Realized P&L: $475.69, Unrealized P&L: $-953.11]
+2025-03-14 19:18:14,243 - FILL: NVDA SELL 1 @ 127.04 = $127.04 [Commission: $0.06]
+2025-03-14 19:18:14,447 - POSITION: META = -19 shares @ $474.36 [Value: $-10937.07, Realized P&L: $1014.67, Unrealized P&L: $-1924.28]
+2025-03-14 19:18:14,447 - FILL: META SELL 1 @ 575.49 = $575.49 [Commission: $0.29]
+2025-03-14 19:18:14,648 - POSITION: META = -20 shares @ $480.07 [Value: $-11545.10, Realized P&L: $1014.67, Unrealized P&L: $-1943.79]
+2025-03-14 19:18:14,648 - FILL: META SELL 1 @ 577.11 = $577.11 [Commission: $0.29]
+2025-03-14 19:18:14,648 - POSITION: TSLA = 1 shares @ $2108.88 [Value: $175.69, Realized P&L: $-1752.15, Unrealized P&L: $-1933.19]
+2025-03-14 19:18:14,648 - FILL: TSLA BUY 12 @ 175.74 = $2108.88 [Commission: $1.05]
+2025-03-14 19:18:14,649 - POSITION: SPY = 27 shares @ $194.74 [Value: $3836.02, Realized P&L: $1.25, Unrealized P&L: $-1422.06]
+2025-03-14 19:18:14,649 - FILL: SPY BUY 1 @ 142.11 = $142.11 [Commission: $0.07]
+2025-03-14 19:18:15,057 - POSITION: TSLA = 2 shares @ $1142.36 [Value: $351.59, Realized P&L: $-1752.15, Unrealized P&L: $-1933.13]
+2025-03-14 19:18:15,057 - FILL: TSLA BUY 1 @ 175.84 = $175.84 [Commission: $0.09]
+2025-03-14 19:18:15,923 - CANCEL: Order sim_order_103 for AAPL BUY cancelled
+2025-03-14 19:18:15,923 - ORDER PLACED: AAPL BUY 22 @ 219.42 [limit] - ID: sim_order_117
+2025-03-14 19:18:15,923 - ORDER PLACED: AAPL SELL 13 @ 219.63 [limit] - ID: sim_order_118
+2025-03-14 19:18:15,923 - CANCEL: Order sim_order_98 for AMZN SELL cancelled
+2025-03-14 19:18:15,923 - ORDER PLACED: AMZN BUY 6 @ 198.84 [limit] - ID: sim_order_119
+2025-03-14 19:18:15,923 - ORDER PLACED: AMZN SELL 10 @ 199.08 [limit] - ID: sim_order_120
+2025-03-14 19:18:16,078 - POSITION: AAPL = -1 shares @ $35.91 [Value: $-219.36, Realized P&L: $-1442.07, Unrealized P&L: $-183.45]
+2025-03-14 19:18:16,079 - FILL: AAPL BUY 13 @ 219.41 = $2852.33 [Commission: $1.43]
+2025-03-14 19:18:16,281 - POSITION: AAPL = 6 shares @ $255.92 [Value: $1315.83, Realized P&L: $-1442.07, Unrealized P&L: $-219.69]
+2025-03-14 19:18:16,282 - FILL: AAPL BUY 7 @ 219.36 = $1535.52 [Commission: $0.77]
+2025-03-14 19:18:16,282 - POSITION: AMZN = -2 shares @ $286.91 [Value: $-398.58, Realized P&L: $-1401.24, Unrealized P&L: $175.23]
+2025-03-14 19:18:16,282 - FILL: AMZN SELL 9 @ 199.24 = $1793.16 [Commission: $0.90]
+2025-03-14 19:18:16,485 - POSITION: AMZN = -3 shares @ $199.21 [Value: $-597.78, Realized P&L: $-1401.24, Unrealized P&L: $-0.15]
+2025-03-14 19:18:16,485 - FILL: AMZN SELL 1 @ 199.21 = $199.21 [Commission: $0.10]
+2025-03-14 19:18:16,893 - POSITION: AAPL = -3 shares @ $255.92 [Value: $-659.14, Realized P&L: $-1659.63, Unrealized P&L: $108.61]
+2025-03-14 19:18:16,894 - FILL: AAPL SELL 9 @ 219.66 = $1976.94 [Commission: $0.99]
+2025-03-14 19:18:16,941 - CANCEL: Order sim_order_106 for MSFT SELL cancelled
+2025-03-14 19:18:16,941 - ORDER PLACED: MSFT BUY 15 @ 433.51 [limit] - ID: sim_order_121
+2025-03-14 19:18:16,941 - ORDER PLACED: MSFT SELL 8 @ 434.03 [limit] - ID: sim_order_122
+2025-03-14 19:18:17,097 - POSITION: AAPL = -6 shares @ $255.92 [Value: $-1318.53, Realized P&L: $-1550.97, Unrealized P&L: $216.99]
+2025-03-14 19:18:17,097 - FILL: AAPL SELL 3 @ 219.70 = $659.10 [Commission: $0.33]
+2025-03-14 19:18:17,710 - POSITION: AAPL = -5 shares @ $255.92 [Value: $-1096.62, Realized P&L: $-1550.97, Unrealized P&L: $182.97]
+2025-03-14 19:18:17,710 - FILL: AAPL BUY 1 @ 219.38 = $219.38 [Commission: $0.11]
+2025-03-14 19:18:17,958 - ORDER PLACED: TSLA BUY 14 @ 177.28 [limit] - ID: sim_order_123
+2025-03-14 19:18:17,958 - ORDER PLACED: TSLA SELL 22 @ 177.63 [limit] - ID: sim_order_124
+2025-03-14 19:18:18,115 - POSITION: TSLA = -16 shares @ $1142.36 [Value: $-2846.00, Realized P&L: $-3681.21, Unrealized P&L: $15431.76]
+2025-03-14 19:18:18,115 - FILL: TSLA SELL 18 @ 177.83 = $3200.94 [Commission: $1.60]
+2025-03-14 19:18:18,315 - POSITION: TSLA = -18 shares @ $25.43 [Value: $-3205.17, Realized P&L: $-3681.21, Unrealized P&L: $-2747.40]
+2025-03-14 19:18:18,316 - FILL: TSLA SELL 2 @ 178.02 = $356.04 [Commission: $0.18]
+2025-03-14 19:18:18,531 - POSITION: AAPL = -4 shares @ $255.92 [Value: $-876.18, Realized P&L: $-1550.97, Unrealized P&L: $147.50]
+2025-03-14 19:18:18,531 - FILL: AAPL BUY 1 @ 219.10 = $219.10 [Commission: $0.11]
+2025-03-14 19:18:18,532 - POSITION: TSLA = -19 shares @ $31.43 [Value: $-3387.61, Realized P&L: $-3681.21, Unrealized P&L: $-2790.46]
+2025-03-14 19:18:18,532 - FILL: TSLA SELL 1 @ 178.25 = $178.25 [Commission: $0.09]
+2025-03-14 19:18:18,733 - POSITION: TSLA = -20 shares @ $39.58 [Value: $-3564.70, Realized P&L: $-3681.21, Unrealized P&L: $-2773.06]
+2025-03-14 19:18:18,733 - FILL: TSLA SELL 1 @ 178.19 = $178.19 [Commission: $0.09]
+2025-03-14 19:18:18,935 - POSITION: MSFT = -20 shares @ $1790.45 [Value: $-8684.80, Realized P&L: $0.00, Unrealized P&L: $27124.20]
+2025-03-14 19:18:18,936 - FILL: MSFT SELL 4 @ 434.13 = $1736.52 [Commission: $0.87]
+2025-03-14 19:18:18,983 - CANCEL: Order sim_order_113 for NVDA BUY cancelled
+2025-03-14 19:18:18,983 - ORDER PLACED: NVDA BUY 18 @ 127.29 [limit] - ID: sim_order_125
+2025-03-14 19:18:18,983 - ORDER PLACED: NVDA SELL 11 @ 127.51 [limit] - ID: sim_order_126
+2025-03-14 19:18:19,141 - POSITION: MSFT = -23 shares @ $1340.48 [Value: $-9989.82, Realized P&L: $0.00, Unrealized P&L: $20841.13]
+2025-03-14 19:18:19,141 - FILL: MSFT SELL 3 @ 434.23 = $1302.69 [Commission: $0.65]
+2025-03-14 19:18:19,343 - POSITION: MSFT = -24 shares @ $1055.56 [Value: $-10426.08, Realized P&L: $0.00, Unrealized P&L: $14907.45]
+2025-03-14 19:18:19,344 - FILL: MSFT SELL 1 @ 434.31 = $434.31 [Commission: $0.22]
+2025-03-14 19:18:19,752 - POSITION: TSLA = -8 shares @ $39.58 [Value: $-1415.08, Realized P&L: $-3681.21, Unrealized P&L: $-1098.42]
+2025-03-14 19:18:19,752 - FILL: TSLA BUY 12 @ 176.93 = $2123.16 [Commission: $1.06]
+2025-03-14 19:18:19,958 - POSITION: AAPL = -5 shares @ $73.22 [Value: $-1098.52, Realized P&L: $-1550.97, Unrealized P&L: $-732.44]
+2025-03-14 19:18:19,958 - FILL: AAPL SELL 1 @ 219.65 = $219.65 [Commission: $0.11]
+2025-03-14 19:18:19,958 - POSITION: TSLA = -7 shares @ $39.58 [Value: $-1238.48, Realized P&L: $-3681.21, Unrealized P&L: $-961.40]
+2025-03-14 19:18:19,958 - FILL: TSLA BUY 1 @ 176.97 = $176.97 [Commission: $0.09]
+2025-03-14 19:18:20,165 - POSITION: TSLA = -6 shares @ $39.58 [Value: $-1059.93, Realized P&L: $-3681.21, Unrealized P&L: $-822.44]
+2025-03-14 19:18:20,165 - FILL: TSLA BUY 1 @ 176.70 = $176.70 [Commission: $0.09]
+2025-03-14 19:18:20,165 - POSITION: NVDA = 1 shares @ $1399.86 [Value: $127.23, Realized P&L: $475.69, Unrealized P&L: $-1272.63]
+2025-03-14 19:18:20,165 - FILL: NVDA BUY 11 @ 127.26 = $1399.86 [Commission: $0.70]
+2025-03-14 19:18:20,372 - POSITION: SPY = 4 shares @ $194.74 [Value: $569.10, Realized P&L: $-1206.34, Unrealized P&L: $-209.88]
+2025-03-14 19:18:20,372 - FILL: SPY SELL 23 @ 142.24 = $3271.52 [Commission: $1.64]
+2025-03-14 19:18:20,372 - POSITION: NVDA = 6 shares @ $339.33 [Value: $763.14, Realized P&L: $475.69, Unrealized P&L: $-1272.82]
+2025-03-14 19:18:20,372 - FILL: NVDA BUY 5 @ 127.22 = $636.10 [Commission: $0.32]
+2025-03-14 19:18:20,577 - POSITION: SPY = -2 shares @ $194.74 [Value: $-284.57, Realized P&L: $-1416.32, Unrealized P&L: $104.92]
+2025-03-14 19:18:20,577 - FILL: SPY SELL 6 @ 142.25 = $853.50 [Commission: $0.43]
+2025-03-14 19:18:20,577 - POSITION: NVDA = 7 shares @ $309.01 [Value: $889.70, Realized P&L: $475.69, Unrealized P&L: $-1273.39]
+2025-03-14 19:18:20,578 - FILL: NVDA BUY 1 @ 127.13 = $127.13 [Commission: $0.06]
+2025-03-14 19:18:20,780 - POSITION: SPY = -3 shares @ $142.22 [Value: $-426.76, Realized P&L: $-1416.32, Unrealized P&L: $-0.10]
+2025-03-14 19:18:20,780 - FILL: SPY SELL 1 @ 142.22 = $142.22 [Commission: $0.07]
+2025-03-14 19:18:20,780 - POSITION: NVDA = 8 shares @ $286.27 [Value: $1016.40, Realized P&L: $475.69, Unrealized P&L: $-1273.77]
+2025-03-14 19:18:20,781 - FILL: NVDA BUY 1 @ 127.08 = $127.08 [Commission: $0.06]
+2025-03-14 19:18:23,042 - ORDER PLACED: AAPL BUY 22 @ 220.48 [limit] - ID: sim_order_127
+2025-03-14 19:18:23,042 - ORDER PLACED: AAPL SELL 14 @ 220.71 [limit] - ID: sim_order_128
+2025-03-14 19:18:23,042 - CANCEL: Order sim_order_108 for GOOGL SELL cancelled
+2025-03-14 19:18:23,042 - ORDER PLACED: GOOGL BUY 7 @ 179.53 [limit] - ID: sim_order_129
+2025-03-14 19:18:23,042 - ORDER PLACED: GOOGL SELL 12 @ 179.80 [limit] - ID: sim_order_130
+2025-03-14 19:18:23,043 - ORDER PLACED: TSLA BUY 22 @ 176.20 [limit] - ID: sim_order_131
+2025-03-14 19:18:23,043 - ORDER PLACED: TSLA SELL 14 @ 176.55 [limit] - ID: sim_order_132
+2025-03-14 19:18:23,231 - POSITION: TSLA = 12 shares @ $264.24 [Value: $2113.38, Realized P&L: $-3681.21, Unrealized P&L: $-1057.50]
+2025-03-14 19:18:23,231 - FILL: TSLA BUY 18 @ 176.16 = $3170.88 [Commission: $1.59]
+2025-03-14 19:18:23,641 - POSITION: AAPL = -15 shares @ $73.22 [Value: $-3313.57, Realized P&L: $-2289.14, Unrealized P&L: $-2215.32]
+2025-03-14 19:18:23,641 - FILL: AAPL SELL 10 @ 220.85 = $2208.50 [Commission: $1.10]
+2025-03-14 19:18:23,844 - POSITION: NVDA = 2 shares @ $286.27 [Value: $255.32, Realized P&L: $-476.15, Unrealized P&L: $-317.22]
+2025-03-14 19:18:23,844 - FILL: NVDA SELL 6 @ 127.63 = $765.78 [Commission: $0.38]
+2025-03-14 19:18:23,844 - POSITION: AAPL = -18 shares @ $55.27 [Value: $-3980.07, Realized P&L: $-2289.14, Unrealized P&L: $-2985.30]
+2025-03-14 19:18:23,844 - FILL: AAPL SELL 3 @ 221.06 = $663.18 [Commission: $0.33]
+2025-03-14 19:18:24,048 - POSITION: NVDA = -2 shares @ $286.27 [Value: $-255.34, Realized P&L: $-793.42, Unrealized P&L: $317.20]
+2025-03-14 19:18:24,048 - FILL: NVDA SELL 4 @ 127.64 = $510.56 [Commission: $0.26]
+2025-03-14 19:18:24,048 - POSITION: AAPL = -19 shares @ $52.03 [Value: $-4205.36, Realized P&L: $-2289.14, Unrealized P&L: $-3216.85]
+2025-03-14 19:18:24,048 - FILL: AAPL SELL 1 @ 221.28 = $221.28 [Commission: $0.11]
+2025-03-14 19:18:24,049 - POSITION: TSLA = 14 shares @ $251.64 [Value: $2463.51, Realized P&L: $-3681.21, Unrealized P&L: $-1059.39]
+2025-03-14 19:18:24,049 - FILL: TSLA BUY 2 @ 176.01 = $352.02 [Commission: $0.18]
+2025-03-14 19:18:24,252 - POSITION: NVDA = -3 shares @ $127.58 [Value: $-382.83, Realized P&L: $-793.42, Unrealized P&L: $-0.09]
+2025-03-14 19:18:24,253 - FILL: NVDA SELL 1 @ 127.58 = $127.58 [Commission: $0.06]
+2025-03-14 19:18:24,253 - POSITION: TSLA = 15 shares @ $246.60 [Value: $2641.88, Realized P&L: $-3681.21, Unrealized P&L: $-1057.20]
+2025-03-14 19:18:24,253 - FILL: TSLA BUY 1 @ 176.17 = $176.17 [Commission: $0.09]
+2025-03-14 19:18:24,458 - POSITION: TSLA = 16 shares @ $242.19 [Value: $2814.32, Realized P&L: $-3681.21, Unrealized P&L: $-1060.69]
+2025-03-14 19:18:24,458 - FILL: TSLA BUY 1 @ 175.94 = $175.94 [Commission: $0.09]
+2025-03-14 19:18:25,066 - CANCEL: Order sim_order_121 for MSFT BUY cancelled
+2025-03-14 19:18:25,066 - ORDER PLACED: MSFT BUY 15 @ 434.01 [limit] - ID: sim_order_133
+2025-03-14 19:18:25,067 - ORDER PLACED: MSFT SELL 7 @ 434.53 [limit] - ID: sim_order_134
+2025-03-14 19:18:25,067 - CANCEL: Order sim_order_119 for AMZN BUY cancelled
+2025-03-14 19:18:25,067 - ORDER PLACED: AMZN BUY 10 @ 201.52 [limit] - ID: sim_order_135
+2025-03-14 19:18:25,067 - ORDER PLACED: AMZN SELL 6 @ 201.76 [limit] - ID: sim_order_136
+2025-03-14 19:18:25,067 - CANCEL: Order sim_order_109 for META BUY cancelled
+2025-03-14 19:18:25,067 - ORDER PLACED: META BUY 9 @ 601.10 [limit] - ID: sim_order_137
+2025-03-14 19:18:25,068 - ORDER PLACED: META SELL 4 @ 602.00 [limit] - ID: sim_order_138
+2025-03-14 19:18:25,068 - ORDER PLACED: NVDA BUY 18 @ 127.54 [limit] - ID: sim_order_139
+2025-03-14 19:18:25,068 - ORDER PLACED: NVDA SELL 11 @ 127.76 [limit] - ID: sim_order_140
+2025-03-14 19:18:25,195 - ================================================================================
+2025-03-14 19:18:25,195 - PERIODIC TRADING REPORT - 2025-03-14 19:18:25
+2025-03-14 19:18:25,195 - ================================================================================
+2025-03-14 19:18:25,195 - Portfolio Value: $998314.34 (Cash: $1022872.67)
+2025-03-14 19:18:25,195 - P&L: $-20216.69 (Realized: $-8476.11, Unrealized: $-11740.58)
+2025-03-14 19:18:25,195 - Total Commission: $127.01
+2025-03-14 19:18:25,195 - ================================================================================
+2025-03-14 19:18:25,195 - SECURITY DETAILS:
+2025-03-14 19:18:25,195 - Symbol   Position   Avg Price    Mkt Price    Value          R-PnL          U-PnL          Trades  
+2025-03-14 19:18:25,195 - --------------------------------------------------------------------------------
+2025-03-14 19:18:25,196 - META     -20        $480.07     $601.76     $-12035.20    $1014.67      $2433.89      16      
+2025-03-14 19:18:25,196 - MSFT     -24        $1055.56    $434.12     $-10418.88    $0.00         $-14914.65    27      
+2025-03-14 19:18:25,196 - AAPL     -19        $52.03      $222.22     $-4222.09     $-2289.14     $3233.57      44      
+2025-03-14 19:18:25,196 - TSLA     16         $242.19     $175.84     $2813.52      $-3681.21     $-1061.49     69      
+2025-03-14 19:18:25,196 - GOOGL    4          $539.81     $179.83     $719.34       $90.55        $-1439.90     19      
+2025-03-14 19:18:25,196 - AMZN     -3         $199.21     $201.57     $-604.71      $-1401.24     $7.08         28      
+2025-03-14 19:18:25,196 - SPY      -3         $142.22     $142.32     $-426.97      $-1416.32     $0.31         22      
+2025-03-14 19:18:25,196 - NVDA     -3         $127.58     $127.78     $-383.34      $-793.42      $0.60         58      
+2025-03-14 19:18:25,196 - ================================================================================
+2025-03-14 19:18:25,270 - POSITION: GOOGL = -7 shares @ $539.81 [Value: $-1258.91, Realized P&L: $-1349.49, Unrealized P&L: $2519.75]
+2025-03-14 19:18:25,270 - FILL: GOOGL SELL 11 @ 179.80 = $1977.80 [Commission: $0.99]
+2025-03-14 19:18:25,270 - POSITION: NVDA = -9 shares @ $127.58 [Value: $-1150.83, Realized P&L: $-794.20, Unrealized P&L: $-2.61]
+2025-03-14 19:18:25,271 - FILL: NVDA SELL 6 @ 127.84 = $767.04 [Commission: $0.38]
+2025-03-14 19:18:25,475 - POSITION: GOOGL = -8 shares @ $29.97 [Value: $-1438.76, Realized P&L: $-1349.49, Unrealized P&L: $-1199.03]
+2025-03-14 19:18:25,475 - FILL: GOOGL SELL 1 @ 179.80 = $179.80 [Commission: $0.09]
+2025-03-14 19:18:25,475 - POSITION: NVDA = -13 shares @ $102.31 [Value: $-1662.96, Realized P&L: $-794.20, Unrealized P&L: $-332.90]
+2025-03-14 19:18:25,475 - FILL: NVDA SELL 4 @ 127.89 = $511.56 [Commission: $0.26]
+2025-03-14 19:18:25,676 - POSITION: META = -22 shares @ $546.96 [Value: $-13247.74, Realized P&L: $1014.67, Unrealized P&L: $-1214.69]
+2025-03-14 19:18:25,677 - FILL: META SELL 2 @ 602.02 = $1204.04 [Commission: $0.60]
+2025-03-14 19:18:25,677 - POSITION: NVDA = -14 shares @ $53.29 [Value: $-1791.86, Realized P&L: $-794.20, Unrealized P&L: $-1045.75]
+2025-03-14 19:18:25,677 - FILL: NVDA SELL 1 @ 127.96 = $127.96 [Commission: $0.06]
+2025-03-14 19:18:25,879 - POSITION: META = -23 shares @ $497.51 [Value: $-13858.88, Realized P&L: $1014.67, Unrealized P&L: $-2416.24]
+2025-03-14 19:18:25,880 - FILL: META SELL 1 @ 602.41 = $602.41 [Commission: $0.30]
+2025-03-14 19:18:26,084 - POSITION: META = -24 shares @ $502.34 [Value: $-14494.80, Realized P&L: $1014.67, Unrealized P&L: $-2438.69]
+2025-03-14 19:18:26,085 - FILL: META SELL 1 @ 603.80 = $603.80 [Commission: $0.30]
+2025-03-14 19:18:26,288 - POSITION: AMZN = -6 shares @ $199.21 [Value: $-1211.16, Realized P&L: $-1409.04, Unrealized P&L: $-15.90]
+2025-03-14 19:18:26,288 - FILL: AMZN SELL 3 @ 201.81 = $605.43 [Commission: $0.30]
+2025-03-14 19:18:26,492 - POSITION: AMZN = -8 shares @ $100.90 [Value: $-1614.80, Realized P&L: $-1409.04, Unrealized P&L: $-807.60]
+2025-03-14 19:18:26,492 - FILL: AMZN SELL 2 @ 201.80 = $403.60 [Commission: $0.20]
+2025-03-14 19:18:26,697 - POSITION: AMZN = -9 shares @ $86.48 [Value: $-1816.56, Realized P&L: $-1409.04, Unrealized P&L: $-1038.20]
+2025-03-14 19:18:26,697 - FILL: AMZN SELL 1 @ 201.79 = $201.79 [Commission: $0.10]
+2025-03-14 19:18:27,717 - POSITION: MSFT = -12 shares @ $1055.56 [Value: $-5205.48, Realized P&L: $0.00, Unrealized P&L: $7461.28]
+2025-03-14 19:18:27,717 - FILL: MSFT BUY 12 @ 433.90 = $5206.80 [Commission: $2.60]
+2025-03-14 19:18:27,921 - POSITION: MSFT = -10 shares @ $1055.56 [Value: $-4338.80, Realized P&L: $0.00, Unrealized P&L: $6216.84]
+2025-03-14 19:18:27,921 - FILL: MSFT BUY 2 @ 433.99 = $867.98 [Commission: $0.43]
+2025-03-14 19:18:27,921 - POSITION: AMZN = -2 shares @ $86.48 [Value: $-402.84, Realized P&L: $-1409.04, Unrealized P&L: $-229.87]
+2025-03-14 19:18:27,921 - FILL: AMZN BUY 7 @ 201.47 = $1410.29 [Commission: $0.71]
+2025-03-14 19:18:28,095 - CANCEL: Order sim_order_132 for TSLA SELL cancelled
+2025-03-14 19:18:28,095 - ORDER PLACED: TSLA BUY 13 @ 176.63 [limit] - ID: sim_order_141
+2025-03-14 19:18:28,095 - ORDER PLACED: TSLA SELL 22 @ 176.98 [limit] - ID: sim_order_142
+2025-03-14 19:18:28,095 - ORDER PLACED: SPY BUY 30 @ 142.32 [limit] - ID: sim_order_143
+2025-03-14 19:18:28,096 - ORDER PLACED: SPY SELL 19 @ 142.39 [limit] - ID: sim_order_144
+2025-03-14 19:18:28,327 - POSITION: AMZN = -1 shares @ $86.48 [Value: $-201.45, Realized P&L: $-1409.04, Unrealized P&L: $-114.97]
+2025-03-14 19:18:28,327 - FILL: AMZN BUY 1 @ 201.50 = $201.50 [Commission: $0.10]
+2025-03-14 19:18:28,532 - POSITION: AMZN = 0 shares @ $0.00 [Value: $0.00, Realized P&L: $-1409.04, Unrealized P&L: $0.00]
+2025-03-14 19:18:28,532 - FILL: AMZN BUY 1 @ 201.50 = $201.50 [Commission: $0.10]
+2025-03-14 19:18:28,533 - POSITION: SPY = 17 shares @ $167.44 [Value: $2418.84, Realized P&L: $-1416.32, Unrealized P&L: $-427.55]
+2025-03-14 19:18:28,533 - FILL: SPY BUY 20 @ 142.32 = $2846.40 [Commission: $1.42]
+2025-03-14 19:18:28,733 - POSITION: TSLA = 27 shares @ $215.47 [Value: $4767.26, Realized P&L: $-3681.21, Unrealized P&L: $-1050.47]
+2025-03-14 19:18:28,734 - FILL: TSLA BUY 11 @ 176.61 = $1942.71 [Commission: $0.97]
+2025-03-14 19:18:28,734 - POSITION: SPY = 25 shares @ $159.40 [Value: $3557.12, Realized P&L: $-1416.32, Unrealized P&L: $-427.83]
+2025-03-14 19:18:28,734 - FILL: SPY BUY 8 @ 142.32 = $1138.56 [Commission: $0.57]
+2025-03-14 19:18:28,936 - POSITION: AMZN = 1 shares @ $201.31 [Value: $201.26, Realized P&L: $-1409.04, Unrealized P&L: $-0.05]
+2025-03-14 19:18:28,936 - FILL: AMZN BUY 1 @ 201.31 = $201.31 [Commission: $0.10]
+2025-03-14 19:18:28,936 - POSITION: SPY = 26 shares @ $158.74 [Value: $3699.41, Realized P&L: $-1416.32, Unrealized P&L: $-427.87]
+2025-03-14 19:18:28,936 - FILL: SPY BUY 1 @ 142.32 = $142.32 [Commission: $0.07]
+2025-03-14 19:18:29,139 - POSITION: TSLA = 7 shares @ $215.47 [Value: $1241.56, Realized P&L: $-4444.23, Unrealized P&L: $-266.74]
+2025-03-14 19:18:29,139 - FILL: TSLA SELL 20 @ 177.32 = $3546.40 [Commission: $1.77]
+2025-03-14 19:18:29,342 - POSITION: TSLA = 6 shares @ $215.47 [Value: $1065.21, Realized P&L: $-4482.21, Unrealized P&L: $-227.62]
+2025-03-14 19:18:29,342 - FILL: TSLA SELL 1 @ 177.49 = $177.49 [Commission: $0.09]
+2025-03-14 19:18:29,342 - POSITION: SPY = 27 shares @ $158.13 [Value: $3841.69, Realized P&L: $-1416.32, Unrealized P&L: $-427.90]
+2025-03-14 19:18:29,342 - FILL: SPY BUY 1 @ 142.32 = $142.32 [Commission: $0.07]
+2025-03-14 19:18:29,545 - POSITION: TSLA = 5 shares @ $215.47 [Value: $887.38, Realized P&L: $-4520.25, Unrealized P&L: $-189.98]
+2025-03-14 19:18:29,545 - FILL: TSLA SELL 1 @ 177.43 = $177.43 [Commission: $0.09]
+2025-03-14 19:18:30,139 - CANCEL: Order sim_order_127 for AAPL BUY cancelled
+2025-03-14 19:18:30,139 - ORDER PLACED: AAPL BUY 22 @ 221.81 [limit] - ID: sim_order_145
+2025-03-14 19:18:30,139 - ORDER PLACED: AAPL SELL 13 @ 222.04 [limit] - ID: sim_order_146
+2025-03-14 19:18:31,148 - CANCEL: Order sim_order_139 for NVDA BUY cancelled
+2025-03-14 19:18:31,148 - ORDER PLACED: NVDA BUY 18 @ 128.53 [limit] - ID: sim_order_147
+2025-03-14 19:18:31,148 - ORDER PLACED: NVDA SELL 10 @ 128.77 [limit] - ID: sim_order_148
+2025-03-14 19:18:32,007 - POSITION: MSFT = -9 shares @ $1055.56 [Value: $-3904.02, Realized P&L: $0.00, Unrealized P&L: $5596.05]
+2025-03-14 19:18:32,007 - FILL: MSFT BUY 1 @ 433.89 = $433.89 [Commission: $0.22]
+2025-03-14 19:18:32,007 - POSITION: AAPL = -3 shares @ $52.03 [Value: $-664.97, Realized P&L: $-2289.14, Unrealized P&L: $-508.88]
+2025-03-14 19:18:32,007 - FILL: AAPL BUY 16 @ 221.71 = $3547.36 [Commission: $1.77]
+2025-03-14 19:18:32,008 - POSITION: NVDA = -23 shares @ $359.78 [Value: $-2963.55, Realized P&L: $-794.20, Unrealized P&L: $5311.39]
+2025-03-14 19:18:32,008 - FILL: NVDA SELL 9 @ 128.82 = $1159.38 [Commission: $0.58]
+2025-03-14 19:18:32,213 - POSITION: NVDA = -24 shares @ $87.63 [Value: $-3093.36, Realized P&L: $-794.20, Unrealized P&L: $-990.35]
+2025-03-14 19:18:32,213 - FILL: NVDA SELL 1 @ 128.86 = $128.86 [Commission: $0.06]
+2025-03-14 19:18:32,835 - POSITION: AAPL = 1 shares @ $886.88 [Value: $221.67, Realized P&L: $-2289.14, Unrealized P&L: $-665.21]
+2025-03-14 19:18:32,836 - FILL: AAPL BUY 4 @ 221.72 = $886.88 [Commission: $0.44]
+2025-03-14 19:18:33,039 - POSITION: AAPL = 2 shares @ $554.28 [Value: $443.27, Realized P&L: $-2289.14, Unrealized P&L: $-665.30]
+2025-03-14 19:18:33,040 - FILL: AAPL BUY 1 @ 221.69 = $221.69 [Commission: $0.11]
+2025-03-14 19:18:33,181 - CANCEL: Order sim_order_134 for MSFT SELL cancelled
+2025-03-14 19:18:33,181 - ORDER PLACED: MSFT BUY 15 @ 433.39 [limit] - ID: sim_order_149
+2025-03-14 19:18:33,181 - ORDER PLACED: MSFT SELL 9 @ 433.91 [limit] - ID: sim_order_150
+2025-03-14 19:18:33,182 - CANCEL: Order sim_order_129 for GOOGL BUY cancelled
+2025-03-14 19:18:33,182 - ORDER PLACED: GOOGL BUY 12 @ 180.39 [limit] - ID: sim_order_151
+2025-03-14 19:18:33,182 - ORDER PLACED: GOOGL SELL 7 @ 180.66 [limit] - ID: sim_order_152
+2025-03-14 19:18:33,182 - CANCEL: Order sim_order_141 for TSLA BUY cancelled
+2025-03-14 19:18:33,182 - ORDER PLACED: TSLA BUY 14 @ 178.27 [limit] - ID: sim_order_153
+2025-03-14 19:18:33,182 - ORDER PLACED: TSLA SELL 22 @ 178.62 [limit] - ID: sim_order_154
+2025-03-14 19:18:33,243 - POSITION: AAPL = 3 shares @ $443.40 [Value: $664.75, Realized P&L: $-2289.14, Unrealized P&L: $-665.46]
+2025-03-14 19:18:33,244 - FILL: AAPL BUY 1 @ 221.64 = $221.64 [Commission: $0.11]
+2025-03-14 19:18:33,447 - POSITION: TSLA = -7 shares @ $215.47 [Value: $-1251.42, Realized P&L: $-4703.96, Unrealized P&L: $256.87]
+2025-03-14 19:18:33,447 - FILL: TSLA SELL 12 @ 178.73 = $2144.76 [Commission: $1.07]
+2025-03-14 19:18:33,652 - POSITION: TSLA = -16 shares @ $215.47 [Value: $-2860.88, Realized P&L: $-4446.98, Unrealized P&L: $586.66]
+2025-03-14 19:18:33,652 - FILL: TSLA SELL 9 @ 178.76 = $1608.84 [Commission: $0.80]
+2025-03-14 19:18:33,856 - POSITION: SPY = 13 shares @ $158.13 [Value: $1851.53, Realized P&L: $-1636.73, Unrealized P&L: $-204.21]
+2025-03-14 19:18:33,856 - FILL: SPY SELL 14 @ 142.39 = $1993.46 [Commission: $1.00]
+2025-03-14 19:18:33,857 - POSITION: MSFT = 0 shares @ $0.00 [Value: $0.00, Realized P&L: $0.00, Unrealized P&L: $0.00]
+2025-03-14 19:18:33,857 - FILL: MSFT BUY 9 @ 433.34 = $3900.06 [Commission: $1.95]
+2025-03-14 19:18:34,061 - POSITION: SPY = 10 shares @ $158.13 [Value: $1424.25, Realized P&L: $-1683.96, Unrealized P&L: $-157.08]
+2025-03-14 19:18:34,061 - FILL: SPY SELL 3 @ 142.39 = $427.17 [Commission: $0.21]
+2025-03-14 19:18:34,187 - ORDER PLACED: AMZN BUY 6 @ 200.88 [limit] - ID: sim_order_155
+2025-03-14 19:18:34,187 - ORDER PLACED: AMZN SELL 10 @ 201.12 [limit] - ID: sim_order_156
+2025-03-14 19:18:34,266 - POSITION: TSLA = -8 shares @ $215.47 [Value: $-1423.56, Realized P&L: $-4446.98, Unrealized P&L: $300.21]
+2025-03-14 19:18:34,266 - FILL: TSLA BUY 8 @ 177.99 = $1423.92 [Commission: $0.71]
+2025-03-14 19:18:34,673 - POSITION: AMZN = 5 shares @ $200.86 [Value: $1003.50, Realized P&L: $-1409.04, Unrealized P&L: $-0.81]
+2025-03-14 19:18:34,674 - FILL: AMZN BUY 4 @ 200.75 = $803.00 [Commission: $0.40]
+2025-03-14 19:18:34,875 - POSITION: MSFT = -7 shares @ $433.95 [Value: $-3038.42, Realized P&L: $0.00, Unrealized P&L: $-0.77]
+2025-03-14 19:18:34,876 - FILL: MSFT SELL 7 @ 433.95 = $3037.65 [Commission: $1.52]
+2025-03-14 19:18:34,876 - POSITION: AMZN = 6 shares @ $200.85 [Value: $1204.38, Realized P&L: $-1409.04, Unrealized P&L: $-0.71]
+2025-03-14 19:18:34,876 - FILL: AMZN BUY 1 @ 200.78 = $200.78 [Commission: $0.10]
+2025-03-14 19:18:35,081 - POSITION: AMZN = 7 shares @ $200.85 [Value: $1405.74, Realized P&L: $-1409.04, Unrealized P&L: $-0.22]
+2025-03-14 19:18:35,081 - FILL: AMZN BUY 1 @ 200.87 = $200.87 [Commission: $0.10]
+2025-03-14 19:18:35,694 - POSITION: MSFT = -2 shares @ $433.95 [Value: $-866.44, Realized P&L: $0.00, Unrealized P&L: $1.46]
+2025-03-14 19:18:35,695 - FILL: MSFT BUY 5 @ 433.33 = $2166.65 [Commission: $1.08]
+2025-03-14 19:18:35,897 - POSITION: MSFT = -1 shares @ $433.95 [Value: $-433.11, Realized P&L: $0.00, Unrealized P&L: $0.84]
+2025-03-14 19:18:35,898 - FILL: MSFT BUY 1 @ 433.22 = $433.22 [Commission: $0.22]
+2025-03-14 19:18:35,898 - POSITION: TSLA = -3 shares @ $215.47 [Value: $-533.84, Realized P&L: $-4446.98, Unrealized P&L: $112.58]
+2025-03-14 19:18:35,898 - FILL: TSLA BUY 5 @ 177.99 = $889.95 [Commission: $0.44]
+2025-03-14 19:18:36,102 - POSITION: GOOGL = 3 shares @ $661.14 [Value: $540.79, Realized P&L: $-1349.49, Unrealized P&L: $-1442.62]
+2025-03-14 19:18:36,102 - FILL: GOOGL BUY 11 @ 180.31 = $1983.41 [Commission: $0.99]
+2025-03-14 19:18:36,102 - POSITION: TSLA = -2 shares @ $215.47 [Value: $-356.15, Realized P&L: $-4446.98, Unrealized P&L: $74.79]
+2025-03-14 19:18:36,102 - FILL: TSLA BUY 1 @ 178.12 = $178.12 [Commission: $0.09]
+2025-03-14 19:18:36,306 - POSITION: GOOGL = 4 shares @ $540.94 [Value: $721.14, Realized P&L: $-1349.49, Unrealized P&L: $-1442.60]
+2025-03-14 19:18:36,306 - FILL: GOOGL BUY 1 @ 180.33 = $180.33 [Commission: $0.09]
+2025-03-14 19:18:36,509 - POSITION: SPY = 9 shares @ $158.13 [Value: $1281.83, Realized P&L: $-1699.70, Unrealized P&L: $-141.37]
+2025-03-14 19:18:36,509 - FILL: SPY SELL 1 @ 142.39 = $142.39 [Commission: $0.07]
+2025-03-14 19:18:36,916 - POSITION: SPY = 8 shares @ $158.13 [Value: $1139.40, Realized P&L: $-1715.44, Unrealized P&L: $-125.67]
+2025-03-14 19:18:36,916 - FILL: SPY SELL 1 @ 142.39 = $142.39 [Commission: $0.07]
+2025-03-14 19:18:37,118 - POSITION: MSFT = -2 shares @ $433.95 [Value: $-868.18, Realized P&L: $-0.03, Unrealized P&L: $-0.28]
+2025-03-14 19:18:37,119 - FILL: MSFT SELL 1 @ 433.98 = $433.98 [Commission: $0.22]
+2025-03-14 19:18:37,212 - CANCEL: Order sim_order_146 for AAPL SELL cancelled
+2025-03-14 19:18:37,212 - ORDER PLACED: AAPL BUY 14 @ 220.46 [limit] - ID: sim_order_157
+2025-03-14 19:18:37,212 - ORDER PLACED: AAPL SELL 22 @ 220.69 [limit] - ID: sim_order_158
+2025-03-14 19:18:37,212 - CANCEL: Order sim_order_137 for META BUY cancelled
+2025-03-14 19:18:37,213 - ORDER PLACED: META BUY 9 @ 620.10 [limit] - ID: sim_order_159
+2025-03-14 19:18:37,213 - ORDER PLACED: META SELL 3 @ 621.03 [limit] - ID: sim_order_160
+2025-03-14 19:18:37,213 - CANCEL: Order sim_order_147 for NVDA BUY cancelled
+2025-03-14 19:18:37,213 - ORDER PLACED: NVDA BUY 18 @ 128.90 [limit] - ID: sim_order_161
+2025-03-14 19:18:37,213 - ORDER PLACED: NVDA SELL 9 @ 129.14 [limit] - ID: sim_order_162
+2025-03-14 19:18:37,323 - POSITION: MSFT = -3 shares @ $434.06 [Value: $-1302.51, Realized P&L: $-0.03, Unrealized P&L: $-0.33]
+2025-03-14 19:18:37,323 - FILL: MSFT SELL 1 @ 434.06 = $434.06 [Commission: $0.22]
+2025-03-14 19:18:37,526 - POSITION: AMZN = 2 shares @ $200.85 [Value: $402.70, Realized P&L: $-1406.80, Unrealized P&L: $1.00]
+2025-03-14 19:18:37,527 - FILL: AMZN SELL 5 @ 201.30 = $1006.50 [Commission: $0.50]
+2025-03-14 19:18:37,731 - POSITION: AMZN = -2 shares @ $200.85 [Value: $-402.84, Realized P&L: $-1405.76, Unrealized P&L: $-1.14]
+2025-03-14 19:18:37,731 - FILL: AMZN SELL 4 @ 201.37 = $805.48 [Commission: $0.40]
+2025-03-14 19:18:37,732 - POSITION: META = -25 shares @ $507.54 [Value: $-15551.38, Realized P&L: $1014.67, Unrealized P&L: $-2862.97]
+2025-03-14 19:18:37,732 - FILL: META SELL 1 @ 621.90 = $621.90 [Commission: $0.31]
+2025-03-14 19:18:37,937 - POSITION: AMZN = -3 shares @ $201.56 [Value: $-604.83, Realized P&L: $-1405.76, Unrealized P&L: $-0.15]
+2025-03-14 19:18:37,937 - FILL: AMZN SELL 1 @ 201.56 = $201.56 [Commission: $0.10]
+2025-03-14 19:18:37,937 - POSITION: META = -26 shares @ $512.29 [Value: $-16168.49, Realized P&L: $1014.67, Unrealized P&L: $-2848.86]
+2025-03-14 19:18:37,937 - FILL: META SELL 1 @ 621.71 = $621.71 [Commission: $0.31]
+2025-03-14 19:18:38,139 - POSITION: AAPL = -14 shares @ $443.40 [Value: $-3092.81, Realized P&L: $-2956.77, Unrealized P&L: $3114.84]
+2025-03-14 19:18:38,139 - FILL: AAPL SELL 17 @ 220.86 = $3754.62 [Commission: $1.88]
+2025-03-14 19:18:38,139 - POSITION: META = -27 shares @ $516.68 [Value: $-16797.38, Realized P&L: $1014.67, Unrealized P&L: $-2847.00]
+2025-03-14 19:18:38,139 - FILL: META SELL 1 @ 621.97 = $621.97 [Commission: $0.31]
+2025-03-14 19:18:38,218 - CANCEL: Order sim_order_154 for TSLA SELL cancelled
+2025-03-14 19:18:38,219 - ORDER PLACED: TSLA BUY 22 @ 177.72 [limit] - ID: sim_order_163
+2025-03-14 19:18:38,219 - ORDER PLACED: TSLA SELL 14 @ 178.07 [limit] - ID: sim_order_164
+2025-03-14 19:18:38,343 - POSITION: AAPL = -17 shares @ $60.23 [Value: $-3755.56, Realized P&L: $-2956.77, Unrealized P&L: $-2731.57]
+2025-03-14 19:18:38,344 - FILL: AAPL SELL 3 @ 220.86 = $662.58 [Commission: $0.33]
+2025-03-14 19:18:38,344 - POSITION: TSLA = -13 shares @ $215.47 [Value: $-2316.41, Realized P&L: $-4372.32, Unrealized P&L: $484.72]
+2025-03-14 19:18:38,344 - FILL: TSLA SELL 11 @ 178.14 = $1959.54 [Commission: $0.98]
+2025-03-14 19:18:38,548 - POSITION: AAPL = -18 shares @ $55.21 [Value: $-3976.11, Realized P&L: $-2956.77, Unrealized P&L: $-2982.26]
+2025-03-14 19:18:38,548 - FILL: AAPL SELL 1 @ 220.84 = $220.84 [Commission: $0.11]
+2025-03-14 19:18:38,548 - POSITION: TSLA = -15 shares @ $32.43 [Value: $-2675.77, Realized P&L: $-4372.32, Unrealized P&L: $-2189.39]
+2025-03-14 19:18:38,548 - FILL: TSLA SELL 2 @ 178.34 = $356.68 [Commission: $0.18]
+2025-03-14 19:18:38,749 - POSITION: AAPL = -19 shares @ $64.95 [Value: $-4196.06, Realized P&L: $-2956.77, Unrealized P&L: $-2961.94]
+2025-03-14 19:18:38,749 - FILL: AAPL SELL 1 @ 220.79 = $220.79 [Commission: $0.11]
+2025-03-14 19:18:38,749 - POSITION: TSLA = -16 shares @ $38.24 [Value: $-2858.96, Realized P&L: $-4372.32, Unrealized P&L: $-2247.17]
+2025-03-14 19:18:38,749 - FILL: TSLA SELL 1 @ 178.64 = $178.64 [Commission: $0.09]
+2025-03-14 19:18:39,577 - POSITION: AAPL = -7 shares @ $64.95 [Value: $-1541.92, Realized P&L: $-2956.77, Unrealized P&L: $-1087.25]
+2025-03-14 19:18:39,578 - FILL: AAPL BUY 12 @ 220.33 = $2643.96 [Commission: $1.32]
+2025-03-14 19:18:39,780 - POSITION: AAPL = -6 shares @ $64.95 [Value: $-1321.89, Realized P&L: $-2956.77, Unrealized P&L: $-932.17]
+2025-03-14 19:18:39,781 - FILL: AAPL BUY 1 @ 220.37 = $220.37 [Commission: $0.11]
+2025-03-14 19:18:39,982 - POSITION: AAPL = -5 shares @ $64.95 [Value: $-1101.12, Realized P&L: $-2956.77, Unrealized P&L: $-776.36]
+2025-03-14 19:18:39,982 - FILL: AAPL BUY 1 @ 220.28 = $220.28 [Commission: $0.11]
+2025-03-14 19:18:40,204 - ================================================================================
+2025-03-14 19:18:40,204 - PERIODIC TRADING REPORT - 2025-03-14 19:18:40
+2025-03-14 19:18:40,204 - ================================================================================
+2025-03-14 19:18:40,204 - Portfolio Value: $997829.61 (Cash: $1021752.39)
+2025-03-14 19:18:40,204 - P&L: $-6255.89 (Realized: $-11579.34, Unrealized: $5323.45)
+2025-03-14 19:18:40,204 - Total Commission: $161.52
+2025-03-14 19:18:40,204 - ================================================================================
+2025-03-14 19:18:40,205 - SECURITY DETAILS:
+2025-03-14 19:18:40,205 - Symbol   Position   Avg Price    Mkt Price    Value          R-PnL          U-PnL          Trades  
+2025-03-14 19:18:40,205 - --------------------------------------------------------------------------------
+2025-03-14 19:18:40,205 - META     -27        $516.68     $623.50     $-16834.37    $1014.67      $2883.99      22      
+2025-03-14 19:18:40,205 - NVDA     -24        $87.63      $128.91     $-3093.84     $-794.20      $990.83       63      
+2025-03-14 19:18:40,205 - TSLA     -16        $38.24      $178.24     $-2851.76     $-4372.32     $2239.97      81      
+2025-03-14 19:18:40,205 - MSFT     -3         $434.06     $433.07     $-1299.21     $-0.03        $-2.97        36      
+2025-03-14 19:18:40,205 - SPY      8          $158.13     $142.81     $1142.44      $-1715.44     $-122.63      30      
+2025-03-14 19:18:40,205 - AAPL     -5         $64.95      $220.19     $-1100.92     $-2956.77     $776.16       55      
+2025-03-14 19:18:40,205 - GOOGL    4          $540.94     $180.18     $720.70       $-1349.49     $-1443.04     23      
+2025-03-14 19:18:40,205 - AMZN     -3         $201.56     $201.94     $-605.82      $-1405.76     $1.14         41      
+2025-03-14 19:18:40,206 - ================================================================================
+2025-03-14 19:18:41,258 - ORDER PLACED: MSFT BUY 15 @ 432.60 [limit] - ID: sim_order_165
+2025-03-14 19:18:41,258 - ORDER PLACED: MSFT SELL 9 @ 433.12 [limit] - ID: sim_order_166
+2025-03-14 19:18:41,415 - POSITION: NVDA = -31 shares @ $166.57 [Value: $-4004.27, Realized P&L: $-794.20, Unrealized P&L: $1159.49]
+2025-03-14 19:18:41,415 - FILL: NVDA SELL 7 @ 129.14 = $903.98 [Commission: $0.45]
+2025-03-14 19:18:41,619 - POSITION: NVDA = -32 shares @ $98.70 [Value: $-4134.08, Realized P&L: $-794.20, Unrealized P&L: $-975.79]
+2025-03-14 19:18:41,619 - FILL: NVDA SELL 1 @ 129.16 = $129.16 [Commission: $0.06]
+2025-03-14 19:18:42,434 - POSITION: NVDA = -33 shares @ $99.68 [Value: $-4263.93, Realized P&L: $-794.20, Unrealized P&L: $-974.49]
+2025-03-14 19:18:42,434 - FILL: NVDA SELL 1 @ 129.18 = $129.18 [Commission: $0.06]
+2025-03-14 19:18:43,242 - POSITION: MSFT = 7 shares @ $617.57 [Value: $3025.33, Realized P&L: $-0.03, Unrealized P&L: $-1297.67]
+2025-03-14 19:18:43,243 - FILL: MSFT BUY 10 @ 432.30 = $4323.00 [Commission: $2.16]
+2025-03-14 19:18:43,289 - CANCEL: Order sim_order_152 for GOOGL SELL cancelled
+2025-03-14 19:18:43,289 - ORDER PLACED: GOOGL BUY 7 @ 180.39 [limit] - ID: sim_order_167
+2025-03-14 19:18:43,290 - ORDER PLACED: GOOGL SELL 12 @ 180.66 [limit] - ID: sim_order_168
+2025-03-14 19:18:43,290 - ORDER PLACED: AMZN BUY 10 @ 202.39 [limit] - ID: sim_order_169
+2025-03-14 19:18:43,290 - ORDER PLACED: AMZN SELL 6 @ 202.63 [limit] - ID: sim_order_170
+2025-03-14 19:18:43,290 - CANCEL: Order sim_order_163 for TSLA BUY cancelled
+2025-03-14 19:18:43,290 - ORDER PLACED: TSLA BUY 22 @ 177.69 [limit] - ID: sim_order_171
+2025-03-14 19:18:43,290 - ORDER PLACED: TSLA SELL 13 @ 178.04 [limit] - ID: sim_order_172
+2025-03-14 19:18:43,290 - CANCEL: Order sim_order_161 for NVDA BUY cancelled
+2025-03-14 19:18:43,290 - ORDER PLACED: NVDA BUY 18 @ 129.06 [limit] - ID: sim_order_173
+2025-03-14 19:18:43,291 - ORDER PLACED: NVDA SELL 8 @ 129.30 [limit] - ID: sim_order_174
+2025-03-14 19:18:43,291 - ORDER PLACED: SPY BUY 19 @ 142.76 [limit] - ID: sim_order_175
+2025-03-14 19:18:43,291 - ORDER PLACED: SPY SELL 30 @ 142.83 [limit] - ID: sim_order_176
+2025-03-14 19:18:43,445 - POSITION: MSFT = 11 shares @ $550.19 [Value: $4753.76, Realized P&L: $-0.03, Unrealized P&L: $-1298.32]
+2025-03-14 19:18:43,445 - FILL: MSFT BUY 4 @ 432.27 = $1729.08 [Commission: $0.86]
+2025-03-14 19:18:43,445 - POSITION: AMZN = 2 shares @ $505.95 [Value: $404.66, Realized P&L: $-1405.76, Unrealized P&L: $-607.24]
+2025-03-14 19:18:43,446 - FILL: AMZN BUY 5 @ 202.38 = $1011.90 [Commission: $0.51]
+2025-03-14 19:18:43,652 - POSITION: MSFT = 12 shares @ $540.38 [Value: $5187.96, Realized P&L: $-0.03, Unrealized P&L: $-1296.56]
+2025-03-14 19:18:43,652 - FILL: MSFT BUY 1 @ 432.44 = $432.44 [Commission: $0.22]
+2025-03-14 19:18:43,652 - POSITION: TSLA = -26 shares @ $386.15 [Value: $-4633.33, Realized P&L: $-4372.32, Unrealized P&L: $5406.66]
+2025-03-14 19:18:43,652 - FILL: TSLA SELL 10 @ 178.16 = $1781.60 [Commission: $0.89]
+2025-03-14 19:18:43,856 - POSITION: AMZN = 6 shares @ $303.58 [Value: $1214.04, Realized P&L: $-1405.76, Unrealized P&L: $-607.42]
+2025-03-14 19:18:43,856 - FILL: AMZN BUY 4 @ 202.39 = $809.56 [Commission: $0.40]
+2025-03-14 19:18:43,856 - POSITION: TSLA = -27 shares @ $99.81 [Value: $-4818.83, Realized P&L: $-4372.32, Unrealized P&L: $-2123.85]
+2025-03-14 19:18:43,857 - FILL: TSLA SELL 1 @ 178.43 = $178.43 [Commission: $0.09]
+2025-03-14 19:18:44,061 - POSITION: GOOGL = -5 shares @ $540.94 [Value: $-903.57, Realized P&L: $-2790.55, Unrealized P&L: $1801.10]
+2025-03-14 19:18:44,061 - FILL: GOOGL SELL 9 @ 180.67 = $1626.03 [Commission: $0.81]
+2025-03-14 19:18:44,061 - POSITION: TSLA = -28 shares @ $102.85 [Value: $-5002.90, Realized P&L: $-4372.32, Unrealized P&L: $-2123.23]
+2025-03-14 19:18:44,061 - FILL: TSLA SELL 1 @ 178.63 = $178.63 [Commission: $0.09]
+2025-03-14 19:18:44,263 - POSITION: AMZN = 7 shares @ $289.11 [Value: $1415.68, Realized P&L: $-1405.76, Unrealized P&L: $-608.07]
+2025-03-14 19:18:44,264 - FILL: AMZN BUY 1 @ 202.29 = $202.29 [Commission: $0.10]
+2025-03-14 19:18:44,264 - POSITION: TSLA = -29 shares @ $105.65 [Value: $-5183.32, Realized P&L: $-4372.32, Unrealized P&L: $-2119.34]
+2025-03-14 19:18:44,264 - FILL: TSLA SELL 1 @ 178.69 = $178.69 [Commission: $0.09]
+2025-03-14 19:18:44,295 - ORDER PLACED: AAPL BUY 22 @ 220.61 [limit] - ID: sim_order_177
+2025-03-14 19:18:44,295 - ORDER PLACED: AAPL SELL 14 @ 220.84 [limit] - ID: sim_order_178
+2025-03-14 19:18:44,469 - POSITION: NVDA = -23 shares @ $99.68 [Value: $-2967.69, Realized P&L: $-794.20, Unrealized P&L: $-675.05]
+2025-03-14 19:18:44,469 - FILL: NVDA BUY 10 @ 129.06 = $1290.60 [Commission: $0.65]
+2025-03-14 19:18:44,876 - POSITION: GOOGL = -6 shares @ $45.16 [Value: $-1084.23, Realized P&L: $-2790.55, Unrealized P&L: $-813.24]
+2025-03-14 19:18:44,877 - FILL: GOOGL SELL 1 @ 180.66 = $180.66 [Commission: $0.09]
+2025-03-14 19:18:45,078 - POSITION: NVDA = -18 shares @ $99.68 [Value: $-2322.54, Realized P&L: $-794.20, Unrealized P&L: $-528.30]
+2025-03-14 19:18:45,079 - FILL: NVDA BUY 5 @ 129.06 = $645.30 [Commission: $0.32]
+2025-03-14 19:18:45,281 - POSITION: SPY = 17 shares @ $149.99 [Value: $2426.16, Realized P&L: $-1715.44, Unrealized P&L: $-123.66]
+2025-03-14 19:18:45,281 - FILL: SPY BUY 9 @ 142.75 = $1284.75 [Commission: $0.64]
+2025-03-14 19:18:45,282 - POSITION: AAPL = 13 shares @ $305.42 [Value: $2866.83, Realized P&L: $-2956.77, Unrealized P&L: $-1103.62]
+2025-03-14 19:18:45,282 - FILL: AAPL BUY 18 @ 220.58 = $3970.44 [Commission: $1.99]
+2025-03-14 19:18:45,498 - POSITION: AMZN = 2 shares @ $289.11 [Value: $405.36, Realized P&L: $-1838.15, Unrealized P&L: $-172.85]
+2025-03-14 19:18:45,498 - FILL: AMZN SELL 5 @ 202.63 = $1013.15 [Commission: $0.51]
+2025-03-14 19:18:45,498 - POSITION: SPY = 24 shares @ $147.85 [Value: $3423.00, Realized P&L: $-1715.44, Unrealized P&L: $-125.44]
+2025-03-14 19:18:45,499 - FILL: SPY BUY 7 @ 142.66 = $998.62 [Commission: $0.50]
+2025-03-14 19:18:45,701 - POSITION: SPY = 26 shares @ $147.45 [Value: $3706.69, Realized P&L: $-1715.44, Unrealized P&L: $-126.95]
+2025-03-14 19:18:45,702 - FILL: SPY BUY 2 @ 142.60 = $285.20 [Commission: $0.14]
+2025-03-14 19:18:45,903 - POSITION: SPY = 27 shares @ $147.27 [Value: $3849.26, Realized P&L: $-1715.44, Unrealized P&L: $-126.98]
+2025-03-14 19:18:45,903 - FILL: SPY BUY 1 @ 142.60 = $142.60 [Commission: $0.07]
+2025-03-14 19:18:46,105 - POSITION: AMZN = 1 shares @ $289.11 [Value: $202.70, Realized P&L: $-1924.60, Unrealized P&L: $-86.41]
+2025-03-14 19:18:46,106 - FILL: AMZN SELL 1 @ 202.65 = $202.65 [Commission: $0.10]
+2025-03-14 19:18:46,511 - POSITION: GOOGL = -7 shares @ $72.27 [Value: $-1265.00, Realized P&L: $-2790.55, Unrealized P&L: $-759.14]
+2025-03-14 19:18:46,512 - FILL: GOOGL SELL 1 @ 180.67 = $180.67 [Commission: $0.09]
+2025-03-14 19:18:46,716 - POSITION: GOOGL = -8 shares @ $90.35 [Value: $-1446.36, Realized P&L: $-2790.55, Unrealized P&L: $-723.59]
+2025-03-14 19:18:46,716 - FILL: GOOGL SELL 1 @ 180.75 = $180.75 [Commission: $0.09]
+2025-03-14 19:18:46,918 - POSITION: AAPL = 5 shares @ $305.42 [Value: $1104.93, Realized P&L: $-3632.68, Unrealized P&L: $-422.17]
+2025-03-14 19:18:46,918 - FILL: AAPL SELL 8 @ 220.93 = $1767.44 [Commission: $0.88]
+2025-03-14 19:18:47,122 - POSITION: AAPL = 1 shares @ $305.42 [Value: $220.93, Realized P&L: $-3970.87, Unrealized P&L: $-84.49]
+2025-03-14 19:18:47,122 - FILL: AAPL SELL 4 @ 220.87 = $883.48 [Commission: $0.44]
+2025-03-14 19:18:47,942 - POSITION: MSFT = 6 shares @ $540.38 [Value: $2602.50, Realized P&L: $-640.45, Unrealized P&L: $-639.76]
+2025-03-14 19:18:47,942 - FILL: MSFT SELL 6 @ 433.64 = $2601.84 [Commission: $1.30]
+2025-03-14 19:18:48,148 - POSITION: MSFT = 5 shares @ $540.38 [Value: $2167.35, Realized P&L: $-747.47, Unrealized P&L: $-534.53]
+2025-03-14 19:18:48,148 - FILL: MSFT SELL 1 @ 433.36 = $433.36 [Commission: $0.22]
+2025-03-14 19:18:48,350 - CANCEL: Order sim_order_171 for TSLA BUY cancelled
+2025-03-14 19:18:48,350 - ORDER PLACED: TSLA BUY 22 @ 178.79 [limit] - ID: sim_order_179
+2025-03-14 19:18:48,350 - ORDER PLACED: TSLA SELL 12 @ 179.14 [limit] - ID: sim_order_180
+2025-03-14 19:18:48,554 - POSITION: TSLA = -37 shares @ $204.09 [Value: $-6629.85, Realized P&L: $-4372.32, Unrealized P&L: $921.31]
+2025-03-14 19:18:48,554 - FILL: TSLA SELL 8 @ 179.14 = $1433.12 [Commission: $0.72]
+2025-03-14 19:18:48,959 - POSITION: TSLA = -39 shares @ $132.69 [Value: $-6990.17, Realized P&L: $-4372.32, Unrealized P&L: $-1815.23]
+2025-03-14 19:18:48,959 - FILL: TSLA SELL 2 @ 179.19 = $358.38 [Commission: $0.18]
+2025-03-14 19:18:49,165 - POSITION: TSLA = -40 shares @ $126.93 [Value: $-7167.80, Realized P&L: $-4372.32, Unrealized P&L: $-2090.62]
+2025-03-14 19:18:49,165 - FILL: TSLA SELL 1 @ 179.15 = $179.15 [Commission: $0.09]
+2025-03-14 19:18:49,365 - CANCEL: Order sim_order_166 for MSFT SELL cancelled
+2025-03-14 19:18:49,366 - ORDER PLACED: MSFT BUY 9 @ 431.69 [limit] - ID: sim_order_181
+2025-03-14 19:18:49,366 - ORDER PLACED: MSFT SELL 15 @ 432.21 [limit] - ID: sim_order_182
+2025-03-14 19:18:49,366 - CANCEL: Order sim_order_159 for META BUY cancelled
+2025-03-14 19:18:49,366 - ORDER PLACED: META BUY 9 @ 635.91 [limit] - ID: sim_order_183
+2025-03-14 19:18:49,366 - ORDER PLACED: META SELL 3 @ 636.87 [limit] - ID: sim_order_184
+2025-03-14 19:18:49,366 - CANCEL: Order sim_order_173 for NVDA BUY cancelled
+2025-03-14 19:18:49,367 - CANCEL: Order sim_order_174 for NVDA SELL cancelled
+2025-03-14 19:18:49,367 - ORDER PLACED: NVDA BUY 18 @ 129.10 [limit] - ID: sim_order_185
+2025-03-14 19:18:49,367 - ORDER PLACED: NVDA SELL 10 @ 129.34 [limit] - ID: sim_order_186
+2025-03-14 19:18:49,367 - POSITION: AAPL = 4 shares @ $241.80 [Value: $882.14, Realized P&L: $-3970.87, Unrealized P&L: $-85.05]
+2025-03-14 19:18:49,367 - FILL: AAPL BUY 3 @ 220.59 = $661.77 [Commission: $0.33]
+2025-03-14 19:18:49,568 - POSITION: TSLA = -20 shares @ $126.93 [Value: $-3572.70, Realized P&L: $-4372.32, Unrealized P&L: $-1034.11]
+2025-03-14 19:18:49,568 - FILL: TSLA BUY 20 @ 178.68 = $3573.60 [Commission: $1.79]
+2025-03-14 19:18:49,770 - POSITION: TSLA = -19 shares @ $126.93 [Value: $-3391.22, Realized P&L: $-4372.32, Unrealized P&L: $-979.56]
+2025-03-14 19:18:49,770 - FILL: TSLA BUY 1 @ 178.53 = $178.53 [Commission: $0.09]
+2025-03-14 19:18:49,771 - POSITION: MSFT = 12 shares @ $476.74 [Value: $5174.16, Realized P&L: $-747.47, Unrealized P&L: $-546.75]
+2025-03-14 19:18:49,771 - FILL: MSFT BUY 7 @ 431.29 = $3019.03 [Commission: $1.51]
+2025-03-14 19:18:49,771 - POSITION: META = -28 shares @ $521.30 [Value: $-17837.68, Realized P&L: $1014.67, Unrealized P&L: $-3241.16]
+2025-03-14 19:18:49,771 - FILL: META SELL 1 @ 636.90 = $636.90 [Commission: $0.32]
+2025-03-14 19:18:49,972 - POSITION: TSLA = -18 shares @ $126.93 [Value: $-3213.81, Realized P&L: $-4372.32, Unrealized P&L: $-929.08]
+2025-03-14 19:18:49,973 - FILL: TSLA BUY 1 @ 178.59 = $178.59 [Commission: $0.09]
+2025-03-14 19:18:49,973 - POSITION: MSFT = 13 shares @ $473.22 [Value: $5601.44, Realized P&L: $-747.47, Unrealized P&L: $-550.46]
+2025-03-14 19:18:49,973 - FILL: MSFT BUY 1 @ 430.99 = $430.99 [Commission: $0.22]
+2025-03-14 19:18:49,973 - POSITION: META = -29 shares @ $525.59 [Value: $-18476.19, Realized P&L: $1014.67, Unrealized P&L: $-3234.16]
+2025-03-14 19:18:49,973 - FILL: META SELL 1 @ 636.95 = $636.95 [Commission: $0.32]
+2025-03-14 19:18:50,178 - POSITION: MSFT = 14 shares @ $470.25 [Value: $6040.02, Realized P&L: $-747.47, Unrealized P&L: $-543.42]
+2025-03-14 19:18:50,178 - FILL: MSFT BUY 1 @ 431.54 = $431.54 [Commission: $0.22]
+2025-03-14 19:18:50,178 - POSITION: META = -30 shares @ $529.59 [Value: $-19135.20, Realized P&L: $1014.67, Unrealized P&L: $-3247.48]
+2025-03-14 19:18:50,178 - FILL: META SELL 1 @ 637.68 = $637.68 [Commission: $0.32]
+2025-03-14 19:18:50,380 - POSITION: NVDA = -2 shares @ $99.68 [Value: $-258.12, Realized P&L: $-794.20, Unrealized P&L: $-58.76]
+2025-03-14 19:18:50,380 - FILL: NVDA BUY 16 @ 129.09 = $2065.44 [Commission: $1.03]
+2025-03-14 19:18:50,583 - POSITION: NVDA = -1 shares @ $99.68 [Value: $-129.01, Realized P&L: $-794.20, Unrealized P&L: $-29.33]
+2025-03-14 19:18:50,583 - FILL: NVDA BUY 1 @ 129.04 = $129.04 [Commission: $0.06]
+2025-03-14 19:18:50,789 - POSITION: AAPL = 5 shares @ $237.55 [Value: $1102.62, Realized P&L: $-3970.87, Unrealized P&L: $-85.14]
+2025-03-14 19:18:50,789 - FILL: AAPL BUY 1 @ 220.58 = $220.58 [Commission: $0.11]
+2025-03-14 19:18:50,789 - POSITION: NVDA = 0 shares @ $0.00 [Value: $0.00, Realized P&L: $-794.20, Unrealized P&L: $0.00]
+2025-03-14 19:18:50,789 - FILL: NVDA BUY 1 @ 129.05 = $129.05 [Commission: $0.06]
+2025-03-14 19:18:51,412 - CANCEL: Order sim_order_178 for AAPL SELL cancelled
+2025-03-14 19:18:51,412 - ORDER PLACED: AAPL BUY 14 @ 220.29 [limit] - ID: sim_order_187
+2025-03-14 19:18:51,413 - ORDER PLACED: AAPL SELL 22 @ 220.52 [limit] - ID: sim_order_188
+2025-03-14 19:18:52,005 - POSITION: AAPL = -14 shares @ $237.55 [Value: $-3089.17, Realized P&L: $-4055.64, Unrealized P&L: $236.58]
+2025-03-14 19:18:52,005 - FILL: AAPL SELL 19 @ 220.60 = $4191.40 [Commission: $2.10]
+2025-03-14 19:18:52,409 - POSITION: AAPL = -16 shares @ $36.77 [Value: $-3530.32, Realized P&L: $-4055.64, Unrealized P&L: $-2942.08]
+2025-03-14 19:18:52,409 - FILL: AAPL SELL 2 @ 220.59 = $441.18 [Commission: $0.22]
+2025-03-14 19:18:52,439 - ORDER PLACED: AMZN BUY 6 @ 202.92 [limit] - ID: sim_order_189
+2025-03-14 19:18:52,440 - ORDER PLACED: AMZN SELL 10 @ 203.16 [limit] - ID: sim_order_190
+2025-03-14 19:18:52,612 - POSITION: AAPL = -17 shares @ $44.13 [Value: $-3753.68, Realized P&L: $-4055.64, Unrealized P&L: $-3003.50]
+2025-03-14 19:18:52,612 - FILL: AAPL SELL 1 @ 220.75 = $220.75 [Commission: $0.11]
+2025-03-14 19:18:53,016 - POSITION: TSLA = -19 shares @ $294.27 [Value: $-3406.42, Realized P&L: $-4372.32, Unrealized P&L: $2184.68]
+2025-03-14 19:18:53,017 - FILL: TSLA SELL 1 @ 179.24 = $179.24 [Commission: $0.09]
+2025-03-14 19:18:53,220 - POSITION: AMZN = -7 shares @ $289.11 [Value: $-1423.73, Realized P&L: $-2010.37, Unrealized P&L: $600.02]
+2025-03-14 19:18:53,221 - FILL: AMZN SELL 8 @ 203.34 = $1626.72 [Commission: $0.81]
+2025-03-14 19:18:53,425 - POSITION: MSFT = 0 shares @ $0.00 [Value: $0.00, Realized P&L: $-1279.83, Unrealized P&L: $0.00]
+2025-03-14 19:18:53,425 - FILL: MSFT SELL 14 @ 432.22 = $6051.08 [Commission: $3.03]
+2025-03-14 19:18:53,425 - POSITION: AMZN = -8 shares @ $33.93 [Value: $-1628.88, Realized P&L: $-2010.37, Unrealized P&L: $-1357.47]
+2025-03-14 19:18:53,425 - FILL: AMZN SELL 1 @ 203.56 = $203.56 [Commission: $0.10]
+2025-03-14 19:18:53,456 - CANCEL: Order sim_order_167 for GOOGL BUY cancelled
+2025-03-14 19:18:53,456 - ORDER PLACED: GOOGL BUY 12 @ 181.24 [limit] - ID: sim_order_191
+2025-03-14 19:18:53,456 - ORDER PLACED: GOOGL SELL 7 @ 181.51 [limit] - ID: sim_order_192
+2025-03-14 19:18:53,457 - ORDER PLACED: TSLA BUY 22 @ 179.28 [limit] - ID: sim_order_193
+2025-03-14 19:18:53,457 - ORDER PLACED: TSLA SELL 13 @ 179.63 [limit] - ID: sim_order_194
+2025-03-14 19:18:53,629 - POSITION: MSFT = -1 shares @ $432.81 [Value: $-432.92, Realized P&L: $-1279.83, Unrealized P&L: $-0.11]
+2025-03-14 19:18:53,629 - FILL: MSFT SELL 1 @ 432.81 = $432.81 [Commission: $0.22]
+2025-03-14 19:18:53,630 - POSITION: AMZN = -9 shares @ $58.16 [Value: $-1832.58, Realized P&L: $-2010.37, Unrealized P&L: $-1309.13]
+2025-03-14 19:18:53,630 - FILL: AMZN SELL 1 @ 203.57 = $203.57 [Commission: $0.10]
+2025-03-14 19:18:53,630 - POSITION: TSLA = -3 shares @ $294.27 [Value: $-537.35, Realized P&L: $-4372.32, Unrealized P&L: $345.46]
+2025-03-14 19:18:53,630 - FILL: TSLA BUY 16 @ 179.16 = $2866.56 [Commission: $1.43]
+2025-03-14 19:18:54,035 - POSITION: TSLA = 0 shares @ $0.00 [Value: $0.00, Realized P&L: $-4372.32, Unrealized P&L: $0.00]
+2025-03-14 19:18:54,035 - FILL: TSLA BUY 3 @ 179.21 = $537.63 [Commission: $0.27]
+2025-03-14 19:18:54,240 - POSITION: TSLA = 2 shares @ $179.12 [Value: $358.15, Realized P&L: $-4372.32, Unrealized P&L: $-0.09]
+2025-03-14 19:18:54,240 - FILL: TSLA BUY 2 @ 179.12 = $358.24 [Commission: $0.18]
+2025-03-14 19:18:54,443 - POSITION: TSLA = 3 shares @ $179.12 [Value: $537.22, Realized P&L: $-4372.32, Unrealized P&L: $-0.14]
+2025-03-14 19:18:54,443 - FILL: TSLA BUY 1 @ 179.12 = $179.12 [Commission: $0.09]
+2025-03-14 19:18:55,213 - ================================================================================
+2025-03-14 19:18:55,213 - PERIODIC TRADING REPORT - 2025-03-14 19:18:55
+2025-03-14 19:18:55,213 - ================================================================================
+2025-03-14 19:18:55,213 - Portfolio Value: $997399.47 (Cash: $1019618.05)
+2025-03-14 19:18:55,213 - P&L: $-7848.86 (Realized: $-16003.68, Unrealized: $8154.82)
+2025-03-14 19:18:55,213 - Total Commission: $192.56
+2025-03-14 19:18:55,213 - ================================================================================
+2025-03-14 19:18:55,213 - SECURITY DETAILS:
+2025-03-14 19:18:55,214 - Symbol   Position   Avg Price    Mkt Price    Value          R-PnL          U-PnL          Trades  
+2025-03-14 19:18:55,214 - --------------------------------------------------------------------------------
+2025-03-14 19:18:55,214 - META     -30        $529.59     $638.13     $-19143.90    $1014.67      $3256.18      25      
+2025-03-14 19:18:55,214 - SPY      27         $147.27     $142.41     $3845.20      $-1715.44     $-131.03      34      
+2025-03-14 19:18:55,214 - AAPL     -17        $44.13      $220.31     $-3745.18     $-4055.64     $2995.00      63      
+2025-03-14 19:18:55,214 - AMZN     -9         $58.16      $203.36     $-1830.24     $-2010.37     $1306.79      49      
+2025-03-14 19:18:55,214 - GOOGL    -8         $90.35      $181.37     $-1450.92     $-2790.55     $728.15       27      
+2025-03-14 19:18:55,214 - TSLA     3          $179.12     $179.39     $538.18       $-4372.32     $0.82         96      
+2025-03-14 19:18:55,214 - MSFT     -1         $432.81     $431.73     $-431.73      $-1279.83     $-1.08        46      
+2025-03-14 19:18:55,214 - NVDA     0          $0.00       $128.81     $0.00         $-794.20      $0.00         71      
+2025-03-14 19:18:55,215 - ================================================================================
+2025-03-14 19:18:55,475 - CANCEL: Order sim_order_186 for NVDA SELL cancelled
+2025-03-14 19:18:55,476 - ORDER PLACED: NVDA BUY 12 @ 128.70 [limit] - ID: sim_order_195
+2025-03-14 19:18:55,476 - ORDER PLACED: NVDA SELL 12 @ 128.94 [limit] - ID: sim_order_196
+2025-03-14 19:18:55,663 - POSITION: AAPL = -9 shares @ $44.13 [Value: $-1982.02, Realized P&L: $-4055.64, Unrealized P&L: $-1584.87]
+2025-03-14 19:18:55,663 - FILL: AAPL BUY 8 @ 220.28 = $1762.24 [Commission: $0.88]
+2025-03-14 19:18:55,878 - POSITION: GOOGL = -11 shares @ $217.34 [Value: $-1997.43, Realized P&L: $-2790.55, Unrealized P&L: $393.30]
+2025-03-14 19:18:55,878 - FILL: GOOGL SELL 3 @ 181.54 = $544.62 [Commission: $0.27]
+2025-03-14 19:18:56,082 - POSITION: AAPL = -4 shares @ $44.13 [Value: $-880.38, Realized P&L: $-4055.64, Unrealized P&L: $-703.87]
+2025-03-14 19:18:56,082 - FILL: AAPL BUY 5 @ 220.15 = $1100.75 [Commission: $0.55]
+2025-03-14 19:18:56,082 - POSITION: GOOGL = -13 shares @ $161.08 [Value: $-2360.22, Realized P&L: $-2790.55, Unrealized P&L: $-266.18]
+2025-03-14 19:18:56,083 - FILL: GOOGL SELL 2 @ 181.51 = $363.02 [Commission: $0.18]
+2025-03-14 19:18:56,083 - POSITION: TSLA = -4 shares @ $179.12 [Value: $-719.10, Realized P&L: $-4370.49, Unrealized P&L: $-2.62]
+2025-03-14 19:18:56,083 - FILL: TSLA SELL 7 @ 179.73 = $1258.11 [Commission: $0.63]
+2025-03-14 19:18:56,286 - POSITION: AAPL = -3 shares @ $44.13 [Value: $-660.56, Realized P&L: $-4055.64, Unrealized P&L: $-528.17]
+2025-03-14 19:18:56,286 - FILL: AAPL BUY 1 @ 220.24 = $220.24 [Commission: $0.11]
+2025-03-14 19:18:56,287 - POSITION: GOOGL = -14 shares @ $135.95 [Value: $-2543.45, Realized P&L: $-2790.55, Unrealized P&L: $-640.21]
+2025-03-14 19:18:56,287 - FILL: GOOGL SELL 1 @ 181.63 = $181.63 [Commission: $0.09]
+2025-03-14 19:18:56,287 - POSITION: TSLA = -9 shares @ $179.12 [Value: $-1617.53, Realized P&L: $-4372.73, Unrealized P&L: $-5.45]
+2025-03-14 19:18:56,287 - FILL: TSLA SELL 5 @ 179.68 = $898.40 [Commission: $0.45]
+2025-03-14 19:18:56,489 - POSITION: GOOGL = -15 shares @ $139.46 [Value: $-2726.03, Realized P&L: $-2790.55, Unrealized P&L: $-634.06]
+2025-03-14 19:18:56,490 - FILL: GOOGL SELL 1 @ 181.69 = $181.69 [Commission: $0.09]
+2025-03-14 19:18:56,490 - POSITION: TSLA = -10 shares @ $22.46 [Value: $-1796.95, Realized P&L: $-4372.73, Unrealized P&L: $-1572.39]
+2025-03-14 19:18:56,490 - FILL: TSLA SELL 1 @ 179.65 = $179.65 [Commission: $0.09]
+2025-03-14 19:18:57,504 - ORDER PLACED: MSFT BUY 15 @ 431.43 [limit] - ID: sim_order_197
+2025-03-14 19:18:57,504 - ORDER PLACED: MSFT SELL 9 @ 431.95 [limit] - ID: sim_order_198
+2025-03-14 19:18:58,330 - POSITION: MSFT = 9 shares @ $479.09 [Value: $3879.63, Realized P&L: $-1279.83, Unrealized P&L: $-432.17]
+2025-03-14 19:18:58,331 - FILL: MSFT BUY 10 @ 431.18 = $4311.80 [Commission: $2.16]
+2025-03-14 19:18:58,532 - ORDER PLACED: AAPL BUY 22 @ 220.31 [limit] - ID: sim_order_199
+2025-03-14 19:18:58,532 - ORDER PLACED: AAPL SELL 14 @ 220.54 [limit] - ID: sim_order_200
+2025-03-14 19:18:58,533 - ORDER PLACED: TSLA BUY 22 @ 179.23 [limit] - ID: sim_order_201
+2025-03-14 19:18:58,533 - ORDER PLACED: TSLA SELL 14 @ 179.58 [limit] - ID: sim_order_202
+2025-03-14 19:18:58,533 - CANCEL: Order sim_order_176 for SPY SELL cancelled
+2025-03-14 19:18:58,533 - ORDER PLACED: SPY BUY 17 @ 142.45 [limit] - ID: sim_order_203
+2025-03-14 19:18:58,533 - ORDER PLACED: SPY SELL 30 @ 142.52 [limit] - ID: sim_order_204
+2025-03-14 19:18:58,533 - POSITION: MSFT = 13 shares @ $464.20 [Value: $5597.80, Realized P&L: $-1279.83, Unrealized P&L: $-436.84]
+2025-03-14 19:18:58,533 - FILL: MSFT BUY 4 @ 430.71 = $1722.84 [Commission: $0.86]
+2025-03-14 19:18:58,735 - POSITION: MSFT = 14 shares @ $461.83 [Value: $6031.48, Realized P&L: $-1279.83, Unrealized P&L: $-434.09]
+2025-03-14 19:18:58,735 - FILL: MSFT BUY 1 @ 430.93 = $430.93 [Commission: $0.22]
+2025-03-14 19:18:59,142 - POSITION: AAPL = -13 shares @ $44.13 [Value: $-2868.38, Realized P&L: $-4585.02, Unrealized P&L: $-2294.71]
+2025-03-14 19:18:59,143 - FILL: AAPL SELL 10 @ 220.59 = $2205.90 [Commission: $1.10]
+2025-03-14 19:18:59,347 - POSITION: AAPL = -16 shares @ $66.20 [Value: $-3531.44, Realized P&L: $-4585.02, Unrealized P&L: $-2472.27]
+2025-03-14 19:18:59,347 - FILL: AAPL SELL 3 @ 220.66 = $661.98 [Commission: $0.33]
+2025-03-14 19:18:59,550 - POSITION: TSLA = 8 shares @ $402.80 [Value: $1431.80, Realized P&L: $-4372.73, Unrealized P&L: $-1790.56]
+2025-03-14 19:18:59,551 - FILL: TSLA BUY 18 @ 179.02 = $3222.36 [Commission: $1.61]
+2025-03-14 19:18:59,753 - POSITION: TSLA = 11 shares @ $341.76 [Value: $1968.61, Realized P&L: $-4372.73, Unrealized P&L: $-1790.78]
+2025-03-14 19:18:59,754 - FILL: TSLA BUY 3 @ 179.01 = $537.03 [Commission: $0.27]
+2025-03-14 19:18:59,956 - POSITION: AAPL = -1 shares @ $66.20 [Value: $-220.25, Realized P&L: $-4585.02, Unrealized P&L: $-154.05]
+2025-03-14 19:18:59,956 - FILL: AAPL BUY 15 @ 220.30 = $3304.50 [Commission: $1.65]
+2025-03-14 19:18:59,957 - POSITION: TSLA = 12 shares @ $328.19 [Value: $2146.14, Realized P&L: $-4372.73, Unrealized P&L: $-1792.14]
+2025-03-14 19:18:59,957 - FILL: TSLA BUY 1 @ 178.89 = $178.89 [Commission: $0.09]
+2025-03-14 19:18:59,957 - POSITION: SPY = 37 shares @ $145.97 [Value: $5269.35, Realized P&L: $-1715.44, Unrealized P&L: $-131.38]
+2025-03-14 19:18:59,957 - FILL: SPY BUY 10 @ 142.45 = $1424.50 [Commission: $0.71]
+2025-03-14 19:19:00,161 - POSITION: AAPL = 5 shares @ $264.36 [Value: $1101.22, Realized P&L: $-4585.02, Unrealized P&L: $-220.58]
+2025-03-14 19:19:00,161 - FILL: AAPL BUY 6 @ 220.30 = $1321.80 [Commission: $0.66]
+2025-03-14 19:19:00,979 - POSITION: AAPL = 6 shares @ $257.01 [Value: $1321.35, Realized P&L: $-4585.02, Unrealized P&L: $-220.73]
+2025-03-14 19:19:00,979 - FILL: AAPL BUY 1 @ 220.28 = $220.28 [Commission: $0.11]
+2025-03-14 19:19:01,587 - CANCEL: Order sim_order_189 for AMZN BUY cancelled
+2025-03-14 19:19:01,587 - ORDER PLACED: AMZN BUY 10 @ 202.97 [limit] - ID: sim_order_205
+2025-03-14 19:19:01,588 - ORDER PLACED: AMZN SELL 6 @ 203.21 [limit] - ID: sim_order_206
+2025-03-14 19:19:01,588 - CANCEL: Order sim_order_183 for META BUY cancelled
+2025-03-14 19:19:01,588 - ORDER PLACED: META BUY 9 @ 641.60 [limit] - ID: sim_order_207
+2025-03-14 19:19:01,588 - ORDER PLACED: META SELL 3 @ 642.56 [limit] - ID: sim_order_208
+2025-03-14 19:19:01,588 - CANCEL: Order sim_order_195 for NVDA BUY cancelled
+2025-03-14 19:19:01,588 - CANCEL: Order sim_order_196 for NVDA SELL cancelled
+2025-03-14 19:19:01,588 - ORDER PLACED: NVDA BUY 12 @ 128.66 [limit] - ID: sim_order_209
+2025-03-14 19:19:01,588 - ORDER PLACED: NVDA SELL 12 @ 128.90 [limit] - ID: sim_order_210
+2025-03-14 19:19:02,196 - POSITION: AMZN = -13 shares @ $244.00 [Value: $-2642.51, Realized P&L: $-2010.37, Unrealized P&L: $529.52]
+2025-03-14 19:19:02,197 - FILL: AMZN SELL 4 @ 203.22 = $812.88 [Commission: $0.41]
+2025-03-14 19:19:02,603 - POSITION: SPY = 41 shares @ $145.62 [Value: $5838.20, Realized P&L: $-1715.44, Unrealized P&L: $-132.26]
+2025-03-14 19:19:02,603 - FILL: SPY BUY 4 @ 142.43 = $569.72 [Commission: $0.28]
+2025-03-14 19:19:02,603 - POSITION: AMZN = -14 shares @ $118.60 [Value: $-2845.92, Realized P&L: $-2010.37, Unrealized P&L: $-1185.47]
+2025-03-14 19:19:02,604 - FILL: AMZN SELL 1 @ 203.23 = $203.23 [Commission: $0.10]
+2025-03-14 19:19:02,807 - POSITION: SPY = 43 shares @ $145.47 [Value: $6121.70, Realized P&L: $-1715.44, Unrealized P&L: $-133.56]
+2025-03-14 19:19:02,807 - FILL: SPY BUY 2 @ 142.40 = $284.80 [Commission: $0.14]
+2025-03-14 19:19:02,808 - POSITION: AMZN = -15 shares @ $125.11 [Value: $-3048.90, Realized P&L: $-2010.37, Unrealized P&L: $-1172.23]
+2025-03-14 19:19:02,808 - FILL: AMZN SELL 1 @ 203.21 = $203.21 [Commission: $0.10]
+2025-03-14 19:19:02,808 - POSITION: META = -32 shares @ $575.50 [Value: $-20572.16, Realized P&L: $1014.67, Unrealized P&L: $-2156.18]
+2025-03-14 19:19:02,808 - FILL: META SELL 2 @ 642.72 = $1285.44 [Commission: $0.64]
+2025-03-14 19:19:03,010 - POSITION: SPY = 44 shares @ $145.40 [Value: $6266.26, Realized P&L: $-1715.44, Unrealized P&L: $-131.45]
+2025-03-14 19:19:03,011 - FILL: SPY BUY 1 @ 142.45 = $142.45 [Commission: $0.07]
+2025-03-14 19:19:03,011 - POSITION: META = -33 shares @ $540.55 [Value: $-21227.91, Realized P&L: $1014.67, Unrealized P&L: $-3389.72]
+2025-03-14 19:19:03,011 - FILL: META SELL 1 @ 643.11 = $643.11 [Commission: $0.32]
+2025-03-14 19:19:03,011 - POSITION: NVDA = -10 shares @ $128.91 [Value: $-1289.40, Realized P&L: $-794.20, Unrealized P&L: $-0.30]
+2025-03-14 19:19:03,011 - FILL: NVDA SELL 10 @ 128.91 = $1289.10 [Commission: $0.64]
+2025-03-14 19:19:03,213 - POSITION: NVDA = -11 shares @ $157.56 [Value: $-1418.67, Realized P&L: $-794.20, Unrealized P&L: $314.49]
+2025-03-14 19:19:03,214 - FILL: NVDA SELL 1 @ 128.94 = $128.94 [Commission: $0.06]
+2025-03-14 19:19:03,417 - POSITION: NVDA = -12 shares @ $154.70 [Value: $-1548.00, Realized P&L: $-794.20, Unrealized P&L: $308.41]
+2025-03-14 19:19:03,417 - FILL: NVDA SELL 1 @ 128.97 = $128.97 [Commission: $0.06]
+2025-03-14 19:19:03,621 - POSITION: SPY = 28 shares @ $145.40 [Value: $3991.82, Realized P&L: $-1761.40, Unrealized P&L: $-79.45]
+2025-03-14 19:19:03,621 - FILL: SPY SELL 16 @ 142.53 = $2280.48 [Commission: $1.14]
+2025-03-14 19:19:03,621 - CANCEL: Order sim_order_191 for GOOGL BUY cancelled
+2025-03-14 19:19:03,622 - ORDER PLACED: GOOGL BUY 12 @ 182.19 [limit] - ID: sim_order_211
+2025-03-14 19:19:03,622 - ORDER PLACED: GOOGL SELL 6 @ 182.46 [limit] - ID: sim_order_212
+2025-03-14 19:19:03,622 - CANCEL: Order sim_order_202 for TSLA SELL cancelled
+2025-03-14 19:19:03,622 - ORDER PLACED: TSLA BUY 13 @ 177.96 [limit] - ID: sim_order_213
+2025-03-14 19:19:03,622 - ORDER PLACED: TSLA SELL 22 @ 178.31 [limit] - ID: sim_order_214
+2025-03-14 19:19:03,827 - POSITION: SPY = 16 shares @ $145.40 [Value: $2281.52, Realized P&L: $-1795.51, Unrealized P&L: $-44.92]
+2025-03-14 19:19:03,827 - FILL: SPY SELL 12 @ 142.56 = $1710.72 [Commission: $0.86]
+2025-03-14 19:19:04,031 - POSITION: GOOGL = -9 shares @ $139.46 [Value: $-1638.76, Realized P&L: $-2790.55, Unrealized P&L: $-383.58]
+2025-03-14 19:19:04,031 - FILL: GOOGL BUY 6 @ 182.13 = $1092.78 [Commission: $0.55]
+2025-03-14 19:19:04,438 - POSITION: GOOGL = -6 shares @ $139.46 [Value: $-1092.51, Realized P&L: $-2790.55, Unrealized P&L: $-255.72]
+2025-03-14 19:19:04,438 - FILL: GOOGL BUY 3 @ 182.13 = $546.39 [Commission: $0.27]
+2025-03-14 19:19:04,642 - POSITION: AAPL = 5 shares @ $257.01 [Value: $1103.58, Realized P&L: $-4621.38, Unrealized P&L: $-181.49]
+2025-03-14 19:19:04,642 - FILL: AAPL SELL 1 @ 220.66 = $220.66 [Commission: $0.11]
+2025-03-14 19:19:04,642 - POSITION: GOOGL = -4 shares @ $139.46 [Value: $-728.38, Realized P&L: $-2790.55, Unrealized P&L: $-170.52]
+2025-03-14 19:19:04,642 - FILL: GOOGL BUY 2 @ 182.14 = $364.28 [Commission: $0.18]
+2025-03-14 19:19:04,642 - POSITION: TSLA = 24 shares @ $253.03 [Value: $4268.04, Realized P&L: $-4372.73, Unrealized P&L: $-1804.80]
+2025-03-14 19:19:04,643 - FILL: TSLA BUY 12 @ 177.88 = $2134.56 [Commission: $1.07]
+2025-03-14 19:19:05,629 - ORDER PLACED: AAPL BUY 14 @ 220.50 [limit] - ID: sim_order_215
+2025-03-14 19:19:05,629 - ORDER PLACED: AAPL SELL 22 @ 220.73 [limit] - ID: sim_order_216
+2025-03-14 19:19:05,629 - CANCEL: Order sim_order_198 for MSFT SELL cancelled
+2025-03-14 19:19:05,629 - ORDER PLACED: MSFT BUY 8 @ 427.83 [limit] - ID: sim_order_217
+2025-03-14 19:19:05,630 - ORDER PLACED: MSFT SELL 15 @ 428.34 [limit] - ID: sim_order_218
+2025-03-14 19:19:05,660 - POSITION: TSLA = 25 shares @ $250.03 [Value: $4444.37, Realized P&L: $-4372.73, Unrealized P&L: $-1806.29]
+2025-03-14 19:19:05,660 - FILL: TSLA BUY 1 @ 177.82 = $177.82 [Commission: $0.09]
+2025-03-14 19:19:06,063 - POSITION: MSFT = 19 shares @ $452.82 [Value: $8122.78, Realized P&L: $-1279.83, Unrealized P&L: $-480.89]
+2025-03-14 19:19:06,063 - FILL: MSFT BUY 5 @ 427.62 = $2138.10 [Commission: $1.07]
+2025-03-14 19:19:06,268 - POSITION: SPY = 15 shares @ $145.40 [Value: $2139.38, Realized P&L: $-1798.32, Unrealized P&L: $-41.66]
+2025-03-14 19:19:06,268 - FILL: SPY SELL 1 @ 142.59 = $142.59 [Commission: $0.07]
+2025-03-14 19:19:06,268 - POSITION: META = -26 shares @ $540.55 [Value: $-16676.92, Realized P&L: $1014.67, Unrealized P&L: $-2622.59]
+2025-03-14 19:19:06,268 - FILL: META BUY 7 @ 641.58 = $4491.06 [Commission: $2.25]
+2025-03-14 19:19:06,269 - POSITION: MSFT = 21 shares @ $450.38 [Value: $8967.73, Realized P&L: $-1279.83, Unrealized P&L: $-490.22]
+2025-03-14 19:19:06,269 - FILL: MSFT BUY 2 @ 427.14 = $854.28 [Commission: $0.43]
+2025-03-14 19:19:06,473 - POSITION: SPY = 14 shares @ $145.40 [Value: $1997.45, Realized P&L: $-1801.09, Unrealized P&L: $-38.18]
+2025-03-14 19:19:06,473 - FILL: SPY SELL 1 @ 142.64 = $142.64 [Commission: $0.07]
+2025-03-14 19:19:06,473 - POSITION: GOOGL = -9 shares @ $139.46 [Value: $-1642.63, Realized P&L: $-2962.57, Unrealized P&L: $-387.45]
+2025-03-14 19:19:06,473 - FILL: GOOGL SELL 5 @ 182.47 = $912.35 [Commission: $0.46]
+2025-03-14 19:19:06,474 - POSITION: MSFT = 22 shares @ $449.34 [Value: $9401.81, Realized P&L: $-1279.83, Unrealized P&L: $-483.60]
+2025-03-14 19:19:06,474 - FILL: MSFT BUY 1 @ 427.46 = $427.46 [Commission: $0.21]
+2025-03-14 19:19:06,881 - POSITION: AAPL = -16 shares @ $257.01 [Value: $-3534.16, Realized P&L: $-4802.29, Unrealized P&L: $578.05]
+2025-03-14 19:19:06,881 - FILL: AAPL SELL 21 @ 220.83 = $4637.43 [Commission: $2.32]
+2025-03-14 19:19:07,084 - POSITION: AAPL = -17 shares @ $14.72 [Value: $-3754.54, Realized P&L: $-4802.29, Unrealized P&L: $-3504.30]
+2025-03-14 19:19:07,084 - FILL: AAPL SELL 1 @ 220.80 = $220.80 [Commission: $0.11]
+2025-03-14 19:19:07,649 - CANCEL: Order sim_order_209 for NVDA BUY cancelled
+2025-03-14 19:19:07,649 - ORDER PLACED: NVDA BUY 18 @ 128.99 [limit] - ID: sim_order_219
+2025-03-14 19:19:07,649 - ORDER PLACED: NVDA SELL 10 @ 129.23 [limit] - ID: sim_order_220
+2025-03-14 19:19:07,901 - POSITION: GOOGL = -10 shares @ $22.83 [Value: $-1826.85, Realized P&L: $-2962.57, Unrealized P&L: $-1598.55]
+2025-03-14 19:19:07,901 - FILL: GOOGL SELL 1 @ 182.64 = $182.64 [Commission: $0.09]
+2025-03-14 19:19:08,652 - CANCEL: Order sim_order_214 for TSLA SELL cancelled
+2025-03-14 19:19:08,652 - ORDER PLACED: TSLA BUY 12 @ 177.49 [limit] - ID: sim_order_221
+2025-03-14 19:19:08,652 - ORDER PLACED: TSLA SELL 22 @ 177.84 [limit] - ID: sim_order_222
+2025-03-14 19:19:08,918 - POSITION: MSFT = 11 shares @ $449.34 [Value: $4717.41, Realized P&L: $-1506.28, Unrealized P&L: $-225.30]
+2025-03-14 19:19:08,918 - FILL: MSFT SELL 11 @ 428.75 = $4716.25 [Commission: $2.36]
+2025-03-14 19:19:09,120 - POSITION: MSFT = 9 shares @ $449.34 [Value: $3861.59, Realized P&L: $-1547.04, Unrealized P&L: $-182.45]
+2025-03-14 19:19:09,120 - FILL: MSFT SELL 2 @ 428.96 = $857.92 [Commission: $0.43]
+2025-03-14 19:19:09,324 - POSITION: MSFT = 8 shares @ $449.34 [Value: $3436.96, Realized P&L: $-1566.87, Unrealized P&L: $-157.73]
+2025-03-14 19:19:09,324 - FILL: MSFT SELL 1 @ 429.51 = $429.51 [Commission: $0.21]
+2025-03-14 19:19:09,527 - POSITION: MSFT = 7 shares @ $449.34 [Value: $3005.73, Realized P&L: $-1586.92, Unrealized P&L: $-139.63]
+2025-03-14 19:19:09,527 - FILL: MSFT SELL 1 @ 429.28 = $429.28 [Commission: $0.21]
+2025-03-14 19:19:09,930 - POSITION: NVDA = 1 shares @ $1676.22 [Value: $128.91, Realized P&L: $-794.20, Unrealized P&L: $-1547.31]
+2025-03-14 19:19:09,930 - FILL: NVDA BUY 13 @ 128.94 = $1676.22 [Commission: $0.84]
+2025-03-14 19:19:09,930 - POSITION: TSLA = 35 shares @ $229.29 [Value: $6209.18, Realized P&L: $-4372.73, Unrealized P&L: $-1815.99]
+2025-03-14 19:19:09,931 - FILL: TSLA BUY 10 @ 177.45 = $1774.50 [Commission: $0.89]
+2025-03-14 19:19:10,135 - POSITION: NVDA = 5 shares @ $438.33 [Value: $644.15, Realized P&L: $-794.20, Unrealized P&L: $-1547.51]
+2025-03-14 19:19:10,135 - FILL: NVDA BUY 4 @ 128.86 = $515.44 [Commission: $0.26]
+2025-03-14 19:19:10,232 - ================================================================================
+2025-03-14 19:19:10,232 - PERIODIC TRADING REPORT - 2025-03-14 19:19:10
+2025-03-14 19:19:10,232 - ================================================================================
+2025-03-14 19:19:10,232 - Portfolio Value: $997151.74 (Cash: $1010690.68)
+2025-03-14 19:19:10,232 - P&L: $-11869.85 (Realized: $-17315.50, Unrealized: $5445.65)
+2025-03-14 19:19:10,232 - Total Commission: $225.06
+2025-03-14 19:19:10,233 - ================================================================================
+2025-03-14 19:19:10,233 - SECURITY DETAILS:
+2025-03-14 19:19:10,233 - Symbol   Position   Avg Price    Mkt Price    Value          R-PnL          U-PnL          Trades  
+2025-03-14 19:19:10,233 - --------------------------------------------------------------------------------
+2025-03-14 19:19:10,233 - META     -26        $540.55     $644.43     $-16755.18    $1014.67      $2700.85      28      
+2025-03-14 19:19:10,233 - TSLA     35         $229.29     $177.38     $6208.12      $-4372.73     $-1817.04     105     
+2025-03-14 19:19:10,233 - AAPL     -17        $14.72      $220.83     $-3754.19     $-4802.29     $3503.95      74      
+2025-03-14 19:19:10,233 - AMZN     -15        $125.11     $203.93     $-3058.95     $-2010.37     $1182.28      52      
+2025-03-14 19:19:10,233 - MSFT     7          $449.34     $429.51     $3006.57      $-1586.92     $-138.79      56      
+2025-03-14 19:19:10,233 - SPY      14         $145.40     $142.74     $1998.29      $-1801.09     $-37.34       42      
+2025-03-14 19:19:10,234 - GOOGL    -10        $22.83      $182.76     $-1827.65     $-2962.57     $1599.35      36      
+2025-03-14 19:19:10,234 - NVDA     5          $438.33     $128.81     $644.05       $-794.20      $-1547.61     76      
+2025-03-14 19:19:10,234 - ================================================================================
+2025-03-14 19:19:10,338 - POSITION: NVDA = 6 shares @ $386.76 [Value: $773.16, Realized P&L: $-794.20, Unrealized P&L: $-1547.39]
+2025-03-14 19:19:10,338 - FILL: NVDA BUY 1 @ 128.89 = $128.89 [Commission: $0.06]
+2025-03-14 19:19:10,338 - POSITION: TSLA = 36 shares @ $227.85 [Value: $6385.86, Realized P&L: $-4372.73, Unrealized P&L: $-1816.73]
+2025-03-14 19:19:10,338 - FILL: TSLA BUY 1 @ 177.43 = $177.43 [Commission: $0.09]
+2025-03-14 19:19:10,542 - POSITION: TSLA = 37 shares @ $226.48 [Value: $6555.85, Realized P&L: $-4372.73, Unrealized P&L: $-1823.98]
+2025-03-14 19:19:10,542 - FILL: TSLA BUY 1 @ 177.23 = $177.23 [Commission: $0.09]
+2025-03-14 19:19:10,697 - CANCEL: Order sim_order_205 for AMZN BUY cancelled
+2025-03-14 19:19:10,697 - ORDER PLACED: AMZN BUY 10 @ 203.96 [limit] - ID: sim_order_223
+2025-03-14 19:19:10,697 - ORDER PLACED: AMZN SELL 5 @ 204.20 [limit] - ID: sim_order_224
+2025-03-14 19:19:11,152 - POSITION: AMZN = -19 shares @ $222.15 [Value: $-3882.84, Realized P&L: $-2010.37, Unrealized P&L: $338.08]
+2025-03-14 19:19:11,153 - FILL: AMZN SELL 4 @ 204.31 = $817.24 [Commission: $0.41]
+2025-03-14 19:19:11,358 - POSITION: AMZN = -20 shares @ $147.11 [Value: $-4086.00, Realized P&L: $-2010.37, Unrealized P&L: $-1143.84]
+2025-03-14 19:19:11,358 - FILL: AMZN SELL 1 @ 204.25 = $204.25 [Commission: $0.10]
+2025-03-14 19:19:12,990 - POSITION: AAPL = -9 shares @ $14.72 [Value: $-1983.64, Realized P&L: $-4802.29, Unrealized P&L: $-1851.16]
+2025-03-14 19:19:12,990 - FILL: AAPL BUY 8 @ 220.46 = $1763.68 [Commission: $0.88]
+2025-03-14 19:19:13,396 - POSITION: AAPL = -6 shares @ $14.72 [Value: $-1322.43, Realized P&L: $-4802.29, Unrealized P&L: $-1234.11]
+2025-03-14 19:19:13,397 - FILL: AAPL BUY 3 @ 220.46 = $661.38 [Commission: $0.33]
+2025-03-14 19:19:17,676 - POSITION: AAPL = -4 shares @ $14.72 [Value: $-881.34, Realized P&L: $-4802.29, Unrealized P&L: $-822.46]
+2025-03-14 19:19:17,676 - FILL: AAPL BUY 2 @ 220.39 = $440.78 [Commission: $0.22]
+2025-03-14 19:19:17,879 - POSITION: AAPL = -3 shares @ $14.72 [Value: $-660.86, Realized P&L: $-4802.29, Unrealized P&L: $-616.69]
+2025-03-14 19:19:17,879 - FILL: AAPL BUY 1 @ 220.34 = $220.34 [Commission: $0.11]
+2025-03-14 19:19:25,238 - ================================================================================
+2025-03-14 19:19:25,238 - PERIODIC TRADING REPORT - 2025-03-14 19:19:25
+2025-03-14 19:19:25,238 - ================================================================================
+2025-03-14 19:19:25,238 - Portfolio Value: $997105.93 (Cash: $1008140.15)
+2025-03-14 19:19:25,238 - P&L: $-14791.34 (Realized: $-17315.50, Unrealized: $2524.16)
+2025-03-14 19:19:25,238 - Total Commission: $227.35
+2025-03-14 19:19:25,238 - ================================================================================
+2025-03-14 19:19:25,238 - SECURITY DETAILS:
+2025-03-14 19:19:25,238 - Symbol   Position   Avg Price    Mkt Price    Value          R-PnL          U-PnL          Trades  
+2025-03-14 19:19:25,239 - --------------------------------------------------------------------------------
+2025-03-14 19:19:25,239 - META     -26        $540.55     $643.35     $-16727.10    $1014.67      $2672.77      28      
+2025-03-14 19:19:25,239 - TSLA     37         $226.48     $177.25     $6558.43      $-4372.73     $-1821.39     107     
+2025-03-14 19:19:25,239 - AMZN     -20        $147.11     $206.89     $-4137.80     $-2010.37     $1195.64      54      
+2025-03-14 19:19:25,239 - MSFT     7          $449.34     $426.50     $2985.47      $-1586.92     $-159.89      56      
+2025-03-14 19:19:25,239 - SPY      14         $145.40     $143.00     $2001.93      $-1801.09     $-33.70       42      
+2025-03-14 19:19:25,239 - GOOGL    -10        $22.83      $182.71     $-1827.15     $-2962.57     $1598.85      36      
+2025-03-14 19:19:25,239 - NVDA     6          $386.76     $129.05     $774.30       $-794.20      $-1546.25     77      
+2025-03-14 19:19:25,239 - AAPL     -3         $14.72      $220.76     $-662.29      $-4802.29     $618.13       78      
+2025-03-14 19:19:25,239 - ================================================================================
+2025-03-14 19:19:26,428 - POSITION: TSLA = 26 shares @ $226.48 [Value: $4628.65, Realized P&L: $-4906.25, Unrealized P&L: $-1259.87]
+2025-03-14 19:19:26,428 - FILL: TSLA SELL 11 @ 177.98 = $1957.78 [Commission: $0.98]
+2025-03-14 19:19:26,835 - POSITION: TSLA = 16 shares @ $226.48 [Value: $2850.00, Realized P&L: $-5390.26, Unrealized P&L: $-773.71]
+2025-03-14 19:19:26,835 - FILL: TSLA SELL 10 @ 178.08 = $1780.80 [Commission: $0.89]
+2025-03-14 19:19:27,039 - POSITION: TSLA = 15 shares @ $226.48 [Value: $2672.02, Realized P&L: $-5438.66, Unrealized P&L: $-725.20]
+2025-03-14 19:19:27,039 - FILL: TSLA SELL 1 @ 178.09 = $178.09 [Commission: $0.09]
+2025-03-14 19:19:27,858 - POSITION: GOOGL = -9 shares @ $22.83 [Value: $-1638.05, Realized P&L: $-2962.57, Unrealized P&L: $-1432.58]
+2025-03-14 19:19:27,858 - FILL: GOOGL BUY 1 @ 182.05 = $182.05 [Commission: $0.09]
+2025-03-14 19:19:29,683 - POSITION: NVDA = 0 shares @ $0.00 [Value: $0.00, Realized P&L: $-2339.31, Unrealized P&L: $0.00]
+2025-03-14 19:19:29,683 - FILL: NVDA SELL 6 @ 129.24 = $775.44 [Commission: $0.39]
+2025-03-14 19:19:29,886 - POSITION: NVDA = -2 shares @ $129.25 [Value: $-258.56, Realized P&L: $-2339.31, Unrealized P&L: $-0.06]
+2025-03-14 19:19:29,886 - FILL: NVDA SELL 2 @ 129.25 = $258.50 [Commission: $0.13]
+2025-03-14 19:19:31,927 - POSITION: NVDA = -3 shares @ $387.73 [Value: $-387.78, Realized P&L: $-2339.31, Unrealized P&L: $775.41]
+2025-03-14 19:19:31,928 - FILL: NVDA SELL 1 @ 129.23 = $129.23 [Commission: $0.06]
+2025-03-14 19:19:33,146 - POSITION: NVDA = -4 shares @ $258.49 [Value: $-517.12, Realized P&L: $-2339.31, Unrealized P&L: $516.84]
+2025-03-14 19:19:33,146 - FILL: NVDA SELL 1 @ 129.25 = $129.25 [Commission: $0.06]
+2025-03-14 19:19:40,249 - ================================================================================
+2025-03-14 19:19:40,249 - PERIODIC TRADING REPORT - 2025-03-14 19:19:40
+2025-03-14 19:19:40,249 - ================================================================================
+2025-03-14 19:19:40,249 - Portfolio Value: $997179.05 (Cash: $1013164.49)
+2025-03-14 19:19:40,249 - P&L: $-15420.59 (Realized: $-19926.54, Unrealized: $4505.94)
+2025-03-14 19:19:40,250 - Total Commission: $230.05
+2025-03-14 19:19:40,250 - ================================================================================
+2025-03-14 19:19:40,250 - SECURITY DETAILS:
+2025-03-14 19:19:40,250 - Symbol   Position   Avg Price    Mkt Price    Value          R-PnL          U-PnL          Trades  
+2025-03-14 19:19:40,250 - --------------------------------------------------------------------------------
+2025-03-14 19:19:40,250 - META     -26        $540.55     $644.12     $-16747.12    $1014.67      $2692.79      28      
+2025-03-14 19:19:40,250 - AMZN     -20        $147.11     $205.52     $-4110.40     $-2010.37     $1168.24      54      
+2025-03-14 19:19:40,250 - MSFT     7          $449.34     $427.23     $2990.58      $-1586.92     $-154.78      56      
+2025-03-14 19:19:40,250 - TSLA     15         $226.48     $180.05     $2700.68      $-5438.66     $-696.55      110     
+2025-03-14 19:19:40,250 - SPY      14         $145.40     $142.72     $1998.15      $-1801.09     $-37.48       42      
+2025-03-14 19:19:40,250 - GOOGL    -9         $22.83      $181.96     $-1637.68     $-2962.57     $1432.21      37      
+2025-03-14 19:19:40,251 - AAPL     -3         $14.72      $220.34     $-661.03      $-4802.29     $616.88       78      
+2025-03-14 19:19:40,251 - NVDA     -4         $258.49     $129.65     $-518.60      $-2339.31     $-515.36      81      
+2025-03-14 19:19:40,251 - ================================================================================
+2025-03-14 19:19:42,208 - MARKET EVENT: shock {"symbol": "AMZN", "magnitude": 0.02}
+2025-03-14 19:19:55,257 - ================================================================================
+2025-03-14 19:19:55,257 - PERIODIC TRADING REPORT - 2025-03-14 19:19:55
+2025-03-14 19:19:55,258 - ================================================================================
+2025-03-14 19:19:55,258 - Portfolio Value: $996959.47 (Cash: $1013164.49)
+2025-03-14 19:19:55,258 - P&L: $-15389.89 (Realized: $-19926.54, Unrealized: $4536.64)
+2025-03-14 19:19:55,258 - Total Commission: $230.05
+2025-03-14 19:19:55,258 - ================================================================================
+2025-03-14 19:19:55,258 - SECURITY DETAILS:
+2025-03-14 19:19:55,258 - Symbol   Position   Avg Price    Mkt Price    Value          R-PnL          U-PnL          Trades  
+2025-03-14 19:19:55,258 - --------------------------------------------------------------------------------
+2025-03-14 19:19:55,258 - META     -26        $540.55     $644.07     $-16745.82    $1014.67      $2691.49      28      
+2025-03-14 19:19:55,258 - AMZN     -20        $147.11     $211.45     $-4229.10     $-2010.37     $1286.94      54      
+2025-03-14 19:19:55,258 - MSFT     7          $449.34     $415.59     $2909.10      $-1586.92     $-236.26      56      
+2025-03-14 19:19:55,259 - TSLA     15         $226.48     $179.41     $2691.07      $-5438.66     $-706.15      110     
+2025-03-14 19:19:55,259 - SPY      14         $145.40     $142.49     $1994.79      $-1801.09     $-40.84       42      
+2025-03-14 19:19:55,259 - GOOGL    -9         $22.83      $182.81     $-1645.25     $-2962.57     $1439.78      37      
+2025-03-14 19:19:55,259 - AAPL     -3         $14.72      $220.64     $-661.93      $-4802.29     $617.77       78      
+2025-03-14 19:19:55,259 - NVDA     -4         $258.49     $129.47     $-517.88      $-2339.31     $-516.08      81      
+2025-03-14 19:19:55,259 - ================================================================================
+2025-03-14 19:20:00,881 - POSITION: META = -25 shares @ $540.55 [Value: $-16027.75, Realized P&L: $1014.67, Unrealized P&L: $-2513.97]
+2025-03-14 19:20:00,882 - FILL: META BUY 1 @ 641.27 = $641.27 [Commission: $0.32]
+2025-03-14 19:20:01,086 - POSITION: META = -24 shares @ $540.55 [Value: $-15379.44, Realized P&L: $1014.67, Unrealized P&L: $-2406.21]
+2025-03-14 19:20:01,087 - FILL: META BUY 1 @ 640.97 = $640.97 [Commission: $0.32]
+2025-03-14 19:20:10,272 - ================================================================================
+2025-03-14 19:20:10,272 - PERIODIC TRADING REPORT - 2025-03-14 19:20:10
+2025-03-14 19:20:10,272 - ================================================================================
+2025-03-14 19:20:10,272 - Portfolio Value: $996948.52 (Cash: $1011881.61)
+2025-03-14 19:20:10,272 - P&L: $-15553.36 (Realized: $-19926.54, Unrealized: $4373.18)
+2025-03-14 19:20:10,273 - Total Commission: $230.69
+2025-03-14 19:20:10,273 - ================================================================================
+2025-03-14 19:20:10,273 - SECURITY DETAILS:
+2025-03-14 19:20:10,273 - Symbol   Position   Avg Price    Mkt Price    Value          R-PnL          U-PnL          Trades  
+2025-03-14 19:20:10,273 - --------------------------------------------------------------------------------
+2025-03-14 19:20:10,273 - META     -24        $540.55     $643.18     $-15436.32    $1014.67      $2463.09      30      
+2025-03-14 19:20:10,273 - AMZN     -20        $147.11     $213.28     $-4265.70     $-2010.37     $1323.54      54      
+2025-03-14 19:20:10,273 - MSFT     7          $449.34     $418.77     $2931.42      $-1586.92     $-213.93      56      
+2025-03-14 19:20:10,273 - TSLA     15         $226.48     $179.16     $2687.32      $-5438.66     $-709.90      110     
+2025-03-14 19:20:10,273 - SPY      14         $145.40     $142.13     $1989.89      $-1801.09     $-45.74       42      
+2025-03-14 19:20:10,273 - GOOGL    -9         $22.83      $184.11     $-1656.95     $-2962.57     $1451.48      37      
+2025-03-14 19:20:10,274 - AAPL     -3         $14.72      $220.95     $-662.87      $-4802.29     $618.70       78      
+2025-03-14 19:20:10,274 - NVDA     -4         $258.49     $129.97     $-519.90      $-2339.31     $-514.06      81      
+2025-03-14 19:20:10,274 - ================================================================================
+2025-03-14 19:20:22,221 - MARKET EVENT: shock {"magnitude": 0.01}

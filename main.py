@@ -1,93 +1,92 @@
+import asyncio
+import logging
+import os
 from market_maker.config_manager import ConfigManager
 from market_maker.position_manager import PositionManager
 from market_maker.market_data_service import MarketDataService
 from market_maker.order_manager import OrderManager
 from market_maker.risk_manager import RiskManager
 from market_maker.strategy import MarketMakingStrategy
-import asyncio
-import logging
+from time import time
 
-# Setup logging
-logging.basicConfig(
-    level=logging.INFO,
-    format='%(asctime)s - %(name)s - %(levelname)s - %(message)s',
-    handlers=[
-        logging.FileHandler("market_maker.log"),
-        logging.StreamHandler()
-    ]
-)
+# Custom formatter to include mode
+class ModeFormatter(logging.Formatter):
+    def __init__(self, fmt, debug_mode):
+        super().__init__(fmt)
+        self.debug_mode = debug_mode
+
+    def format(self, record):
+        record.mode = "DEBUG" if self.debug_mode else "LIVE"
+        return super().format(record)
+
+# Setup logging with mode
+def setup_logging(debug_mode):
+    formatter = ModeFormatter(
+        fmt='%(asctime)s - %(mode)s - %(name)s - %(levelname)s - %(message)s',
+        debug_mode=debug_mode
+    )
+    logging.basicConfig(
+        level=logging.INFO,
+        handlers=[
+            logging.FileHandler("logs/market_maker.log"),  # Relative path for Windows
+            logging.StreamHandler()
+        ]
+    )
+    for handler in logging.getLogger().handlers:
+        handler.setFormatter(formatter)
+
 logger = logging.getLogger("MarketMaker")
 
-
 async def main():
-    """Main function to run the market maker"""
-    try:
-        # Initialize components
-        config_manager = ConfigManager()
-        logger.info("Initializing market maker...")
-        
-        # Get configuration
-        api_config = config_manager.get_api_config()
-        symbols = config_manager.get_symbols()
-        
-        # Initialize components
-        position_manager = PositionManager(api_config)
-        order_manager = OrderManager(api_config, position_manager)
-        market_data_service = MarketDataService(api_config, symbols)
-        risk_manager = RiskManager(config_manager, position_manager)
-        
-        # Initialize strategy
-        strategy = MarketMakingStrategy(
-            config_manager,
-            market_data_service,
-            position_manager,
-            order_manager,
-            risk_manager
-        )
-        
-        await strategy.initialize()
-        
-        # Start websocket connection for market data in a separate task
-        market_data_task = asyncio.create_task(market_data_service.connect())
-        
-        # Main loop
-        logger.info("Market maker started")
-        
-        while True:
-            try:
-                # Update order status
-                await order_manager.update_order_status()
-                
-                # Update risk metrics
-                trading_allowed = risk_manager.update_pnl_limits(market_data_service)
-                
-                # Check for daily reset
-                risk_manager.check_daily_reset()
-                
-                # Update market bias (market conditions)
-                risk_manager.update_market_bias(market_data_service)
-                
-                # Sleep to avoid CPU usage
-                await asyncio.sleep(1)
-                
-            except Exception as e:
-                logger.error(f"Error in main loop: {e}")
-                await asyncio.sleep(5)
+    config_manager = ConfigManager()
+    debug = config_manager.get_debug_mode()
+    setup_logging(debug)
     
-    except KeyboardInterrupt:
-        logger.info("Market maker stopping...")
-    except Exception as e:
-        logger.error(f"Fatal error: {e}")
-    finally:
-        # Clean up
-        if 'market_data_service' in locals():
-            market_data_service.stop()
-        
-        if 'market_data_task' in locals():
-            market_data_task.cancel()
-        
-        logger.info("Market maker stopped")
-
-
+    api_config = config_manager.get_api_config()
+    symbols = config_manager.get_symbols()
+    
+    position_manager = PositionManager({**api_config, "debug": debug})
+    order_manager = OrderManager(api_config, position_manager, debug=debug)
+    market_data_service = MarketDataService(api_config, symbols, debug=debug)
+    if market_data_service is None:
+        logger.error("Failed to initialize MarketDataService")
+        return
+    
+    risk_manager = RiskManager(config_manager, position_manager)
+    strategy = MarketMakingStrategy(config_manager, market_data_service, position_manager, order_manager, risk_manager)
+    
+    await strategy.initialize()
+    market_data_task = asyncio.create_task(market_data_service.connect())
+    
+    logger.info(f"Market maker started{' in debug mode' if debug else ''}")
+    last_log_time = time()
+    log_interval = 60
+    
+    while True:
+        try:
+            await order_manager.update_order_status()
+            trading_allowed = risk_manager.update_pnl_limits(market_data_service)  # Pass market_data_service here
+            risk_manager.check_daily_reset()
+            risk_manager.update_market_bias(market_data_service)  # Pass market_data_service here
+            
+            current_time = time()
+            if current_time - last_log_time >= log_interval:
+                positions = {symbol: position_manager.get_position(symbol) for symbol in symbols}
+                logger.info(f"Current Positions: {positions}")
+                active_orders = order_manager.get_active_orders()
+                buys = [o for o in active_orders if o["side"] == "buy"]
+                sells = [o for o in active_orders if o["side"] == "sell"]
+                logger.info(f"Recent Buys: {len(buys)} orders - {buys}")
+                logger.info(f"Recent Sells: {len(sells)} orders - {sells}")
+                pnl = position_manager.get_total_pnl(market_data_service)
+                logger.info(f"Current P&L: ${pnl:.2f}")
+                last_log_time = current_time
+            
+            await asyncio.sleep(1)
+        except Exception as e:
+            logger.error(f"Error in main loop: {e}")
+            await asyncio.sleep(5)
+            
 if __name__ == "__main__":
+    os.makedirs("logs", exist_ok=True)
     asyncio.run(main())

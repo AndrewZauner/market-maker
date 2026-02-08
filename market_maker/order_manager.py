@@ -1,235 +1,184 @@
 from market_maker.position_manager import PositionManager
 import logging
-from typing import List, Optional
-from datetime import datetime
+from typing import List, Optional, Dict
+import time
+from abc import ABC, abstractmethod
+import asyncio
+import random
 
 # Setup logging
 logging.basicConfig(
     level=logging.INFO,
     format='%(asctime)s - %(name)s - %(levelname)s - %(message)s',
     handlers=[
-        logging.FileHandler("market_maker.log"),
+        logging.FileHandler(r"C:\Users\andre\OneDrive\Documents\code\MarketMaker\logs\market_maker.log"),
         logging.StreamHandler()
     ]
 )
 logger = logging.getLogger("MarketMaker")
 
+# Abstract Trading Client Interface
+class TradingClientInterface(ABC):
+    @abstractmethod
+    def get_orders(self, status): pass
+    
+    @abstractmethod
+    def submit_order(self, order_request): pass
+    
+    @abstractmethod
+    def cancel_order(self, order_id): pass
+    
+    @abstractmethod
+    def cancel_all_orders(self): pass
+    
+    @abstractmethod
+    def get_order(self, order_id): pass
+
+# Real Alpaca Client Implementation
+class AlpacaTradingClient(TradingClientInterface):
+    def __init__(self, api_config):
+        from alpaca.trading.client import TradingClient
+        self.client = TradingClient(
+            api_key=api_config["key"],
+            secret_key=api_config["secret"],
+            paper=api_config.get("paper_trading", True)
+        )
+    
+    def get_orders(self, status):
+        return self.client.get_orders(status=status)
+    
+    def submit_order(self, order_request):
+        return self.client.submit_order(order_request)
+    
+    def cancel_order(self, order_id):
+        self.client.cancel_order(order_id)
+    
+    def cancel_all_orders(self):
+        self.client.cancel_all_orders()
+    
+    def get_order(self, order_id):
+        return self.client.get_order(order_id)
+
+class SimulatedTradingClient:
+    def __init__(self, simulated_data_provider):
+        self.data_provider = simulated_data_provider
+        self.orders = {}
+    
+    async def submit_order(self, order_request):
+        order = self.data_provider.create_simulated_order(
+            symbol=order_request["symbol"],
+            qty=order_request["qty"],
+            side=order_request["side"],
+            type=order_request["type"],
+            limit_price=order_request["limit_price"],
+            time_in_force=order_request["time_in_force"]
+        )
+        self.orders[order.id] = order
+        order.status = "filled"
+        order.filled_avg_price = order.limit_price + random.uniform(-0.05, 0.05)
+        await asyncio.sleep(random.uniform(0.1, 1.0))
+        logger.info(f"Simulated fill: {order.side} {order.qty} {order.symbol} @ ${order.filled_avg_price:.2f}")
+        return order
+    
+    def cancel_order(self, order_id):
+        if order_id in self.orders:
+            del self.orders[order_id]
+    
+    def cancel_all_orders(self):
+        self.orders.clear()
+    
+    def get_order(self, order_id):
+        return self.orders.get(order_id)
+    
+# Simulated Data Provider (Example)
+class SimulatedDataProvider:
+    def create_simulated_order(self, symbol, qty, side, type, limit_price, time_in_force):
+        class SimulatedOrder:
+            def __init__(self):
+                self.id = str(random.randint(1000, 9999))
+                self.symbol = symbol
+                self.qty = qty
+                self.side = side
+                self.type = type
+                self.limit_price = limit_price
+                self.time_in_force = time_in_force
+                self.status = "submitted"
+                self.filled_avg_price = None
+        return SimulatedOrder()
 
 class OrderManager:
-    """Handles order placement and monitoring"""
-    
-    def __init__(self, api_config: dict, position_manager: PositionManager):
+    def __init__(self, api_config: dict, position_manager: PositionManager, debug: bool = False):
         self.api_config = api_config
         self.position_manager = position_manager
-        self.active_orders = {}  # order_id -> order details
+        self.active_orders: Dict[str, dict] = {}
+        self.debug = debug
         
-        # Initialize API connection
-        self._init_api_connection()
-    
-    def _init_api_connection(self):
-        """Initialize connection to broker API"""
-        provider = self.api_config["provider"].lower()
-        
-        if provider == "alpaca":
-            try:
-                from alpaca.trading.client import TradingClient
-                from alpaca.trading.requests import MarketOrderRequest, LimitOrderRequest
-                from alpaca.trading.enums import OrderSide, TimeInForce, OrderStatus
-                
-                # Store Alpaca-specific imports
-                self.TradingClient = TradingClient
-                self.MarketOrderRequest = MarketOrderRequest
-                self.LimitOrderRequest = LimitOrderRequest
-                self.OrderSide = OrderSide
-                self.TimeInForce = TimeInForce
-                self.OrderStatus = OrderStatus
-                
-                # Initialize Alpaca trading client
-                if not hasattr(self.position_manager, 'client'):
-                    self.client = TradingClient(
-                        api_key=self.api_config["key"],
-                        secret_key=self.api_config["secret"],
-                        paper=self.api_config.get("paper_trading", True)
-                    )
-                else:
-                    # Reuse client from position manager
-                    self.client = self.position_manager.client
-                
-                # Get existing orders
-                orders = self.client.get_orders(status=self.OrderStatus.OPEN)
-                for order in orders:
-                    self.active_orders[order.id] = {
-                        "symbol": order.symbol,
-                        "side": order.side.value,
-                        "quantity": int(order.qty),
-                        "price": float(order.limit_price) if order.limit_price else None,
-                        "status": order.status.value,
-                        "submitted_at": order.submitted_at
-                    }
-                    logger.info(f"Existing order found: {order.id} - {order.symbol} {order.side} {order.qty}")
-                
-            except ImportError:
-                logger.error("Alpaca SDK not installed. Run 'pip install alpaca-py'")
-            except Exception as e:
-                logger.error(f"Error connecting to Alpaca API: {e}")
+        if debug:
+            self.client = SimulatedTradingClient(SimulatedDataProvider())
         else:
-            logger.error(f"Unsupported API provider: {provider}")
+            from alpaca.trading.client import TradingClient
+            self.client = TradingClient(
+                api_key=api_config["key"],
+                secret_key=api_config["secret"],
+                paper=api_config.get("paper_trading", True)
+            )
     
-    async def place_limit_order(self, symbol: str, side: str, quantity: int, price: float) -> Optional[str]:
+    async def place_limit_order(self, symbol: str, side: str, quantity: int, price: float):
         """Place a limit order"""
-        if quantity <= 0:
-            logger.warning(f"Invalid quantity for order: {quantity}")
-            return None
-        
-        provider = self.api_config["provider"].lower()
-        
-        if provider == "alpaca":
-            try:
-                # Convert side to Alpaca enum
-                order_side = self.OrderSide.BUY if side.lower() == "buy" else self.OrderSide.SELL
-                
-                # Create limit order request
-                order_request = self.LimitOrderRequest(
-                    symbol=symbol,
-                    qty=quantity,
-                    side=order_side,
-                    type="limit",
-                    limit_price=price,
-                    time_in_force=self.TimeInForce.DAY
-                )
-                
-                # Submit order
-                order = self.client.submit_order(order_request)
-                order_id = order.id
-                
-                # Track the order
-                self.active_orders[order_id] = {
-                    "symbol": symbol,
-                    "side": side.lower(),
-                    "quantity": quantity,
-                    "price": price,
-                    "status": "submitted",
-                    "submitted_at": datetime.now().timestamp()
-                }
-                
-                logger.info(f"Placed {side} limit order for {quantity} shares of {symbol} at ${price:.2f}, order ID: {order_id}")
-                return order_id
-                
-            except Exception as e:
-                logger.error(f"Error placing limit order: {e}")
-                return None
-        else:
-            logger.error(f"Unsupported API provider: {provider}")
-            return None
-    
-    async def cancel_order(self, order_id: str) -> bool:
-        """Cancel an order by ID"""
-        provider = self.api_config["provider"].lower()
-        
-        if provider == "alpaca":
-            try:
-                self.client.cancel_order(order_id)
-                
-                if order_id in self.active_orders:
-                    del self.active_orders[order_id]
-                
-                logger.info(f"Cancelled order: {order_id}")
-                return True
-                
-            except Exception as e:
-                logger.error(f"Error cancelling order: {e}")
-                return False
-        else:
-            logger.error(f"Unsupported API provider: {provider}")
-            return False
-    
-    async def cancel_all_orders(self, symbol: Optional[str] = None) -> bool:
-        """Cancel all active orders, optionally filtered by symbol"""
-        provider = self.api_config["provider"].lower()
-        
-        if provider == "alpaca":
-            try:
-                if symbol:
-                    # Cancel orders for specific symbol
-                    orders_to_cancel = [
-                        order_id for order_id, details in self.active_orders.items()
-                        if details["symbol"] == symbol
-                    ]
-                    
-                    for order_id in orders_to_cancel:
-                        await self.cancel_order(order_id)
-                    
-                else:
-                    # Cancel all orders
-                    self.client.cancel_all_orders()
-                    self.active_orders = {}
-                
-                logger.info(f"Cancelled all orders{f' for {symbol}' if symbol else ''}")
-                return True
-                
-            except Exception as e:
-                logger.error(f"Error cancelling orders: {e}")
-                return False
-        else:
-            logger.error(f"Unsupported API provider: {provider}")
-            return False
+        try:
+            order_request = {
+                "symbol": symbol,
+                "qty": quantity,
+                "side": side,
+                "type": "limit",
+                "limit_price": price,
+                "time_in_force": "gtc"
+            }
+            order = await self.client.submit_order(order_request)  # Await the async call
+            order_details = {
+                "id": order.id,
+                "symbol": symbol,
+                "side": side,
+                "quantity": quantity,
+                "price": price,
+                "status": "submitted",
+                "submitted_at": time.time()
+            }
+            self.active_orders[order.id] = order_details
+            logger.info(f"Limit order placed: {side} {quantity} {symbol} @ ${price:.2f}")
+            return order_details
+        except Exception as e:
+            logger.error(f"Error placing limit order: {e}")
+            raise
     
     async def update_order_status(self):
-        """Update the status of all active orders"""
-        provider = self.api_config["provider"].lower()
-        
-        if provider == "alpaca":
+        """Update status of active orders"""
+        for order_id in list(self.active_orders.keys()):
             try:
-                order_ids = list(self.active_orders.keys())
-                
-                for order_id in order_ids:
-                    try:
-                        order = self.client.get_order(order_id)
-                        
-                        # Update order status
-                        self.active_orders[order_id]["status"] = order.status.value
-                        
-                        # If order is filled, update position
-                        if order.status == self.OrderStatus.FILLED:
-                            symbol = order.symbol
-                            quantity = int(order.qty)
-                            price = float(order.filled_avg_price)
-                            side = order.side.value.lower()
-                            
-                            # Adjust quantity sign based on side
-                            if side == "sell":
-                                quantity = -quantity
-                            
-                            # Update position
-                            self.position_manager.update_position(symbol, quantity, price)
-                            
-                            # Remove filled order from active orders
-                            del self.active_orders[order_id]
-                            
-                            logger.info(f"Order filled: {order_id} - {symbol} {side} {abs(quantity)} @ ${price:.2f}")
-                        
-                        # If order is cancelled or rejected, remove from active orders
-                        elif order.status in [self.OrderStatus.CANCELED, self.OrderStatus.REJECTED]:
-                            del self.active_orders[order_id]
-                            logger.info(f"Order {order.status.value}: {order_id}")
-                    
-                    except Exception as e:
-                        logger.error(f"Error updating order {order_id} status: {e}")
-                
+                order = self.client.get_order(order_id)
+                if order and order.status == "filled":
+                    order_details = self.active_orders[order_id]
+                    self.position_manager.update_position(
+                        order_details["symbol"],
+                        order_details["quantity"] if order_details["side"] == "buy" else -order_details["quantity"],
+                        float(order.filled_avg_price)
+                    )
+                    del self.active_orders[order_id]
+                elif order and order.status in ["canceled", "expired", "rejected"]:
+                    del self.active_orders[order_id]
             except Exception as e:
-                logger.error(f"Error updating order statuses: {e}")
-        else:
-            logger.error(f"Unsupported API provider: {provider}")
+                logger.error(f"Error updating order {order_id}: {e}")
+    
+    async def cancel_all_orders(self, symbol: Optional[str] = None):
+        """Cancel all active orders, optionally for a specific symbol"""
+        for order_id, order in list(self.active_orders.items()):
+            if symbol is None or order["symbol"] == symbol:
+                self.client.cancel_order(order_id)
+                del self.active_orders[order_id]
+        logger.info(f"Cancelled all orders{' for ' + symbol if symbol else ''}")
     
     def get_active_orders(self, symbol: Optional[str] = None) -> List[dict]:
         """Get all active orders, optionally filtered by symbol"""
         if symbol:
-            return [
-                order for order_id, order in self.active_orders.items()
-                if order["symbol"] == symbol
-            ]
+            return [order for order in self.active_orders.values() if order["symbol"] == symbol]
         return list(self.active_orders.values())
-    
-    def has_active_orders(self, symbol: str) -> bool:
-        """Check if there are any active orders for a symbol"""
-        return any(order["symbol"] == symbol for order in self.active_orders.values())

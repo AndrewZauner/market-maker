@@ -1,0 +1,243 @@
+2025-03-14 19:17:10,116 - MarketDataSimulator - INFO - Status reporting interval set to 15 seconds
+2025-03-14 19:17:10,116 - MarketDataSimulator - INFO - Simulation speed set to 5.0x
+2025-03-14 19:17:10,117 - MarketDataSimulator - INFO - Trading simulation started
+2025-03-14 19:17:10,117 - MarketDataSimulator - INFO - Starting market data simulation with 8 symbols
+2025-03-14 19:17:10,117 - MarketDataSimulator - INFO - Initial AAPL price: 214.22 (bid: 214.16, ask: 214.27)
+2025-03-14 19:17:10,117 - MarketDataSimulator - INFO - Initial MSFT price: 419.21 (bid: 419.10, ask: 419.31)
+2025-03-14 19:17:10,118 - MarketDataSimulator - INFO - Initial GOOGL price: 175.62 (bid: 175.57, ask: 175.66)
+2025-03-14 19:17:10,118 - MarketDataSimulator - INFO - Initial AMZN price: 197.14 (bid: 197.09, ask: 197.19)
+2025-03-14 19:17:10,118 - MarketDataSimulator - INFO - Initial META price: 506.36 (bid: 506.23, ask: 506.48)
+2025-03-14 19:17:10,118 - MarketDataSimulator - INFO - Initial TSLA price: 176.76 (bid: 176.72, ask: 176.80)
+2025-03-14 19:17:10,118 - MarketDataSimulator - INFO - Initial NVDA price: 123.98 (bid: 123.95, ask: 124.01)
+2025-03-14 19:17:10,119 - MarketDataSimulator - INFO - Initial SPY price: 143.12 (bid: 143.09, ask: 143.16)
+2025-03-14 19:17:25,135 - MarketDataSimulator - INFO - ================================================================================
+2025-03-14 19:17:25,135 - MarketDataSimulator - INFO - PERIODIC TRADING REPORT - 2025-03-14 19:17:25
+2025-03-14 19:17:25,135 - MarketDataSimulator - INFO - ================================================================================
+2025-03-14 19:17:25,135 - MarketDataSimulator - INFO - Portfolio Value: $999953.58 (Cash: $1001368.01)
+2025-03-14 19:17:25,136 - MarketDataSimulator - INFO - P&L: $-2447.94 (Realized: $-112.63, Unrealized: $-2335.31)
+2025-03-14 19:17:25,136 - MarketDataSimulator - INFO - Total Commission: $13.45
+2025-03-14 19:17:25,136 - MarketDataSimulator - INFO - ================================================================================
+2025-03-14 19:17:25,136 - MarketDataSimulator - INFO - SECURITY DETAILS:
+2025-03-14 19:17:25,136 - MarketDataSimulator - INFO - Symbol   Position   Avg Price    Mkt Price    Value          R-PnL          U-PnL          Trades  
+2025-03-14 19:17:25,136 - MarketDataSimulator - INFO - --------------------------------------------------------------------------------
+2025-03-14 19:17:25,136 - MarketDataSimulator - INFO - MSFT     -10        $531.17     $425.96     $-4259.55     $0.00         $-1052.11     2       
+2025-03-14 19:17:25,136 - MarketDataSimulator - INFO - AAPL     15         $214.56     $211.53     $3172.88      $0.00         $-45.56       3       
+2025-03-14 19:17:25,136 - MarketDataSimulator - INFO - META     -4         $511.41     $511.54     $-2046.16     $0.00         $0.52         1       
+2025-03-14 19:17:25,137 - MarketDataSimulator - INFO - AMZN     7          $194.68     $194.95     $1364.65      $0.00         $1.87         3       
+2025-03-14 19:17:25,137 - MarketDataSimulator - INFO - TSLA     3          $590.50     $177.12     $531.38       $6.78         $-1240.12     9       
+2025-03-14 19:17:25,137 - MarketDataSimulator - INFO - GOOGL    -1         $177.52     $177.62     $-177.62      $2.48         $0.09         5       
+2025-03-14 19:17:25,137 - MarketDataSimulator - INFO - NVDA     0          $0.00       $126.02     $0.00         $-121.89      $0.00         9       
+2025-03-14 19:17:25,137 - MarketDataSimulator - INFO - ================================================================================
+2025-03-14 19:17:40,148 - MarketDataSimulator - INFO - ================================================================================
+2025-03-14 19:17:40,148 - MarketDataSimulator - INFO - PERIODIC TRADING REPORT - 2025-03-14 19:17:40
+2025-03-14 19:17:40,149 - MarketDataSimulator - INFO - ================================================================================
+2025-03-14 19:17:40,149 - MarketDataSimulator - INFO - Portfolio Value: $999840.10 (Cash: $1014504.34)
+2025-03-14 19:17:40,149 - MarketDataSimulator - INFO - P&L: $4418.77 (Realized: $1180.77, Unrealized: $3238.01)
+2025-03-14 19:17:40,149 - MarketDataSimulator - INFO - Total Commission: $41.32
+2025-03-14 19:17:40,149 - MarketDataSimulator - INFO - ================================================================================
+2025-03-14 19:17:40,149 - MarketDataSimulator - INFO - SECURITY DETAILS:
+2025-03-14 19:17:40,149 - MarketDataSimulator - INFO - Symbol   Position   Avg Price    Mkt Price    Value          R-PnL          U-PnL          Trades  
+2025-03-14 19:17:40,149 - MarketDataSimulator - INFO - --------------------------------------------------------------------------------
+2025-03-14 19:17:40,150 - MarketDataSimulator - INFO - MSFT     -27        $460.82     $430.24     $-11616.48    $0.00         $-825.56      7       
+2025-03-14 19:17:40,150 - MarketDataSimulator - INFO - TSLA     24         $197.99     $175.37     $4208.76      $-1229.32     $-542.88      25      
+2025-03-14 19:17:40,150 - MarketDataSimulator - INFO - META     -7         $309.26     $519.12     $-3633.84     $1014.67      $1469.02      7       
+2025-03-14 19:17:40,150 - MarketDataSimulator - INFO - NVDA     -17        $8.45       $126.65     $-2153.05     $1383.44      $2009.32      20      
+2025-03-14 19:17:40,150 - MarketDataSimulator - INFO - GOOGL    -8         $59.76      $179.46     $-1435.72     $0.81         $957.65       8       
+2025-03-14 19:17:40,150 - MarketDataSimulator - INFO - AAPL     -2         $30.87      $215.37     $-430.73      $2.37         $368.98       15      
+2025-03-14 19:17:40,150 - MarketDataSimulator - INFO - AMZN     2          $297.67     $198.41     $396.82       $2.78         $-198.53      11      
+2025-03-14 19:17:40,150 - MarketDataSimulator - INFO - SPY      0          $0.00       $142.38     $0.00         $6.02         $0.00         7       
+2025-03-14 19:17:40,150 - MarketDataSimulator - INFO - ================================================================================
+2025-03-14 19:17:55,161 - MarketDataSimulator - INFO - ================================================================================
+2025-03-14 19:17:55,161 - MarketDataSimulator - INFO - PERIODIC TRADING REPORT - 2025-03-14 19:17:55
+2025-03-14 19:17:55,162 - MarketDataSimulator - INFO - ================================================================================
+2025-03-14 19:17:55,162 - MarketDataSimulator - INFO - Portfolio Value: $999540.70 (Cash: $1011459.45)
+2025-03-14 19:17:55,162 - MarketDataSimulator - INFO - P&L: $687.26 (Realized: $414.53, Unrealized: $272.73)
+2025-03-14 19:17:55,162 - MarketDataSimulator - INFO - Total Commission: $66.37
+2025-03-14 19:17:55,162 - MarketDataSimulator - INFO - ================================================================================
+2025-03-14 19:17:55,162 - MarketDataSimulator - INFO - SECURITY DETAILS:
+2025-03-14 19:17:55,162 - MarketDataSimulator - INFO - Symbol   Position   Avg Price    Mkt Price    Value          R-PnL          U-PnL          Trades  
+2025-03-14 19:17:55,162 - MarketDataSimulator - INFO - --------------------------------------------------------------------------------
+2025-03-14 19:17:55,163 - MarketDataSimulator - INFO - MSFT     -40        $451.26     $433.67     $-17346.80    $0.00         $-703.68      13      
+2025-03-14 19:17:55,163 - MarketDataSimulator - INFO - TSLA     40         $181.07     $173.27     $6931.00      $-1517.61     $-311.99      36      
+2025-03-14 19:17:55,163 - MarketDataSimulator - INFO - META     -12        $419.14     $531.66     $-6379.98     $1014.67      $1350.34      10      
+2025-03-14 19:17:55,163 - MarketDataSimulator - INFO - AAPL     15         $287.09     $215.12     $3226.88      $-368.50      $-1079.43     25      
+2025-03-14 19:17:55,163 - MarketDataSimulator - INFO - SPY      20         $142.41     $142.32     $2846.50      $6.02         $-1.67        11      
+2025-03-14 19:17:55,163 - MarketDataSimulator - INFO - GOOGL    -8         $59.89      $179.81     $-1438.44     $90.55        $959.32       13      
+2025-03-14 19:17:55,163 - MarketDataSimulator - INFO - AMZN     7          $283.73     $198.45     $1389.15      $-194.51      $-596.94      18      
+2025-03-14 19:17:55,163 - MarketDataSimulator - INFO - NVDA     -9         $54.47      $127.45     $-1147.05     $1383.92      $656.78       35      
+2025-03-14 19:17:55,163 - MarketDataSimulator - INFO - ================================================================================
+2025-03-14 19:18:10,173 - MarketDataSimulator - INFO - ================================================================================
+2025-03-14 19:18:10,173 - MarketDataSimulator - INFO - PERIODIC TRADING REPORT - 2025-03-14 19:18:10
+2025-03-14 19:18:10,173 - MarketDataSimulator - INFO - ================================================================================
+2025-03-14 19:18:10,173 - MarketDataSimulator - INFO - Portfolio Value: $999078.90 (Cash: $1012191.59)
+2025-03-14 19:18:10,174 - MarketDataSimulator - INFO - P&L: $-3891.96 (Realized: $-2169.37, Unrealized: $-1722.59)
+2025-03-14 19:18:10,174 - MarketDataSimulator - INFO - Total Commission: $100.61
+2025-03-14 19:18:10,174 - MarketDataSimulator - INFO - ================================================================================
+2025-03-14 19:18:10,174 - MarketDataSimulator - INFO - SECURITY DETAILS:
+2025-03-14 19:18:10,174 - MarketDataSimulator - INFO - Symbol   Position   Avg Price    Mkt Price    Value          R-PnL          U-PnL          Trades  
+2025-03-14 19:18:10,174 - MarketDataSimulator - INFO - --------------------------------------------------------------------------------
+2025-03-14 19:18:10,174 - MarketDataSimulator - INFO - META     -16        $452.69     $565.50     $-9048.00     $1014.67      $1804.94      13      
+2025-03-14 19:18:10,174 - MarketDataSimulator - INFO - MSFT     -17        $681.00     $432.93     $-7359.81     $0.00         $-4217.12     23      
+2025-03-14 19:18:10,175 - MarketDataSimulator - INFO - NVDA     26         $136.46     $126.56     $3290.56      $725.51       $-257.52      46      
+2025-03-14 19:18:10,175 - MarketDataSimulator - INFO - AAPL     -14        $35.91      $216.01     $-3024.21     $-1442.07     $2521.49      34      
+2025-03-14 19:18:10,175 - MarketDataSimulator - INFO - TSLA     11         $174.68     $175.52     $1930.77      $-1771.71     $9.27         53      
+2025-03-14 19:18:10,175 - MarketDataSimulator - INFO - GOOGL    -8         $124.71     $180.12     $-1440.92     $90.55        $443.25       17      
+2025-03-14 19:18:10,175 - MarketDataSimulator - INFO - AMZN     7          $286.91     $200.09     $1400.63      $-787.57      $-607.72      26      
+2025-03-14 19:18:10,175 - MarketDataSimulator - INFO - SPY      8          $319.68     $142.28     $1138.28      $1.25         $-1419.18     17      
+2025-03-14 19:18:10,175 - MarketDataSimulator - INFO - ================================================================================
+2025-03-14 19:18:25,192 - MarketDataSimulator - INFO - ================================================================================
+2025-03-14 19:18:25,192 - MarketDataSimulator - INFO - PERIODIC TRADING REPORT - 2025-03-14 19:18:25
+2025-03-14 19:18:25,192 - MarketDataSimulator - INFO - ================================================================================
+2025-03-14 19:18:25,193 - MarketDataSimulator - INFO - Portfolio Value: $998314.34 (Cash: $1022872.67)
+2025-03-14 19:18:25,193 - MarketDataSimulator - INFO - P&L: $-20216.69 (Realized: $-8476.11, Unrealized: $-11740.58)
+2025-03-14 19:18:25,193 - MarketDataSimulator - INFO - Total Commission: $127.01
+2025-03-14 19:18:25,193 - MarketDataSimulator - INFO - ================================================================================
+2025-03-14 19:18:25,193 - MarketDataSimulator - INFO - SECURITY DETAILS:
+2025-03-14 19:18:25,193 - MarketDataSimulator - INFO - Symbol   Position   Avg Price    Mkt Price    Value          R-PnL          U-PnL          Trades  
+2025-03-14 19:18:25,193 - MarketDataSimulator - INFO - --------------------------------------------------------------------------------
+2025-03-14 19:18:25,194 - MarketDataSimulator - INFO - META     -20        $480.07     $601.76     $-12035.20    $1014.67      $2433.89      16      
+2025-03-14 19:18:25,194 - MarketDataSimulator - INFO - MSFT     -24        $1055.56    $434.12     $-10418.88    $0.00         $-14914.65    27      
+2025-03-14 19:18:25,194 - MarketDataSimulator - INFO - AAPL     -19        $52.03      $222.22     $-4222.09     $-2289.14     $3233.57      44      
+2025-03-14 19:18:25,194 - MarketDataSimulator - INFO - TSLA     16         $242.19     $175.84     $2813.52      $-3681.21     $-1061.49     69      
+2025-03-14 19:18:25,194 - MarketDataSimulator - INFO - GOOGL    4          $539.81     $179.83     $719.34       $90.55        $-1439.90     19      
+2025-03-14 19:18:25,194 - MarketDataSimulator - INFO - AMZN     -3         $199.21     $201.57     $-604.71      $-1401.24     $7.08         28      
+2025-03-14 19:18:25,194 - MarketDataSimulator - INFO - SPY      -3         $142.22     $142.32     $-426.97      $-1416.32     $0.31         22      
+2025-03-14 19:18:25,194 - MarketDataSimulator - INFO - NVDA     -3         $127.58     $127.78     $-383.34      $-793.42      $0.60         58      
+2025-03-14 19:18:25,194 - MarketDataSimulator - INFO - ================================================================================
+2025-03-14 19:18:40,202 - MarketDataSimulator - INFO - ================================================================================
+2025-03-14 19:18:40,202 - MarketDataSimulator - INFO - PERIODIC TRADING REPORT - 2025-03-14 19:18:40
+2025-03-14 19:18:40,202 - MarketDataSimulator - INFO - ================================================================================
+2025-03-14 19:18:40,202 - MarketDataSimulator - INFO - Portfolio Value: $997829.61 (Cash: $1021752.39)
+2025-03-14 19:18:40,202 - MarketDataSimulator - INFO - P&L: $-6255.89 (Realized: $-11579.34, Unrealized: $5323.45)
+2025-03-14 19:18:40,203 - MarketDataSimulator - INFO - Total Commission: $161.52
+2025-03-14 19:18:40,203 - MarketDataSimulator - INFO - ================================================================================
+2025-03-14 19:18:40,203 - MarketDataSimulator - INFO - SECURITY DETAILS:
+2025-03-14 19:18:40,203 - MarketDataSimulator - INFO - Symbol   Position   Avg Price    Mkt Price    Value          R-PnL          U-PnL          Trades  
+2025-03-14 19:18:40,203 - MarketDataSimulator - INFO - --------------------------------------------------------------------------------
+2025-03-14 19:18:40,203 - MarketDataSimulator - INFO - META     -27        $516.68     $623.50     $-16834.37    $1014.67      $2883.99      22      
+2025-03-14 19:18:40,203 - MarketDataSimulator - INFO - NVDA     -24        $87.63      $128.91     $-3093.84     $-794.20      $990.83       63      
+2025-03-14 19:18:40,203 - MarketDataSimulator - INFO - TSLA     -16        $38.24      $178.24     $-2851.76     $-4372.32     $2239.97      81      
+2025-03-14 19:18:40,203 - MarketDataSimulator - INFO - MSFT     -3         $434.06     $433.07     $-1299.21     $-0.03        $-2.97        36      
+2025-03-14 19:18:40,203 - MarketDataSimulator - INFO - SPY      8          $158.13     $142.81     $1142.44      $-1715.44     $-122.63      30      
+2025-03-14 19:18:40,204 - MarketDataSimulator - INFO - AAPL     -5         $64.95      $220.19     $-1100.92     $-2956.77     $776.16       55      
+2025-03-14 19:18:40,204 - MarketDataSimulator - INFO - GOOGL    4          $540.94     $180.18     $720.70       $-1349.49     $-1443.04     23      
+2025-03-14 19:18:40,204 - MarketDataSimulator - INFO - AMZN     -3         $201.56     $201.94     $-605.82      $-1405.76     $1.14         41      
+2025-03-14 19:18:40,204 - MarketDataSimulator - INFO - ================================================================================
+2025-03-14 19:18:55,210 - MarketDataSimulator - INFO - ================================================================================
+2025-03-14 19:18:55,211 - MarketDataSimulator - INFO - PERIODIC TRADING REPORT - 2025-03-14 19:18:55
+2025-03-14 19:18:55,211 - MarketDataSimulator - INFO - ================================================================================
+2025-03-14 19:18:55,211 - MarketDataSimulator - INFO - Portfolio Value: $997399.47 (Cash: $1019618.05)
+2025-03-14 19:18:55,211 - MarketDataSimulator - INFO - P&L: $-7848.86 (Realized: $-16003.68, Unrealized: $8154.82)
+2025-03-14 19:18:55,211 - MarketDataSimulator - INFO - Total Commission: $192.56
+2025-03-14 19:18:55,211 - MarketDataSimulator - INFO - ================================================================================
+2025-03-14 19:18:55,211 - MarketDataSimulator - INFO - SECURITY DETAILS:
+2025-03-14 19:18:55,212 - MarketDataSimulator - INFO - Symbol   Position   Avg Price    Mkt Price    Value          R-PnL          U-PnL          Trades  
+2025-03-14 19:18:55,212 - MarketDataSimulator - INFO - --------------------------------------------------------------------------------
+2025-03-14 19:18:55,212 - MarketDataSimulator - INFO - META     -30        $529.59     $638.13     $-19143.90    $1014.67      $3256.18      25      
+2025-03-14 19:18:55,212 - MarketDataSimulator - INFO - SPY      27         $147.27     $142.41     $3845.20      $-1715.44     $-131.03      34      
+2025-03-14 19:18:55,212 - MarketDataSimulator - INFO - AAPL     -17        $44.13      $220.31     $-3745.18     $-4055.64     $2995.00      63      
+2025-03-14 19:18:55,212 - MarketDataSimulator - INFO - AMZN     -9         $58.16      $203.36     $-1830.24     $-2010.37     $1306.79      49      
+2025-03-14 19:18:55,212 - MarketDataSimulator - INFO - GOOGL    -8         $90.35      $181.37     $-1450.92     $-2790.55     $728.15       27      
+2025-03-14 19:18:55,212 - MarketDataSimulator - INFO - TSLA     3          $179.12     $179.39     $538.18       $-4372.32     $0.82         96      
+2025-03-14 19:18:55,212 - MarketDataSimulator - INFO - MSFT     -1         $432.81     $431.73     $-431.73      $-1279.83     $-1.08        46      
+2025-03-14 19:18:55,212 - MarketDataSimulator - INFO - NVDA     0          $0.00       $128.81     $0.00         $-794.20      $0.00         71      
+2025-03-14 19:18:55,213 - MarketDataSimulator - INFO - ================================================================================
+2025-03-14 19:19:10,230 - MarketDataSimulator - INFO - ================================================================================
+2025-03-14 19:19:10,230 - MarketDataSimulator - INFO - PERIODIC TRADING REPORT - 2025-03-14 19:19:10
+2025-03-14 19:19:10,230 - MarketDataSimulator - INFO - ================================================================================
+2025-03-14 19:19:10,230 - MarketDataSimulator - INFO - Portfolio Value: $997151.74 (Cash: $1010690.68)
+2025-03-14 19:19:10,230 - MarketDataSimulator - INFO - P&L: $-11869.85 (Realized: $-17315.50, Unrealized: $5445.65)
+2025-03-14 19:19:10,230 - MarketDataSimulator - INFO - Total Commission: $225.06
+2025-03-14 19:19:10,231 - MarketDataSimulator - INFO - ================================================================================
+2025-03-14 19:19:10,231 - MarketDataSimulator - INFO - SECURITY DETAILS:
+2025-03-14 19:19:10,231 - MarketDataSimulator - INFO - Symbol   Position   Avg Price    Mkt Price    Value          R-PnL          U-PnL          Trades  
+2025-03-14 19:19:10,231 - MarketDataSimulator - INFO - --------------------------------------------------------------------------------
+2025-03-14 19:19:10,231 - MarketDataSimulator - INFO - META     -26        $540.55     $644.43     $-16755.18    $1014.67      $2700.85      28      
+2025-03-14 19:19:10,231 - MarketDataSimulator - INFO - TSLA     35         $229.29     $177.38     $6208.12      $-4372.73     $-1817.04     105     
+2025-03-14 19:19:10,231 - MarketDataSimulator - INFO - AAPL     -17        $14.72      $220.83     $-3754.19     $-4802.29     $3503.95      74      
+2025-03-14 19:19:10,231 - MarketDataSimulator - INFO - AMZN     -15        $125.11     $203.93     $-3058.95     $-2010.37     $1182.28      52      
+2025-03-14 19:19:10,231 - MarketDataSimulator - INFO - MSFT     7          $449.34     $429.51     $3006.57      $-1586.92     $-138.79      56      
+2025-03-14 19:19:10,232 - MarketDataSimulator - INFO - SPY      14         $145.40     $142.74     $1998.29      $-1801.09     $-37.34       42      
+2025-03-14 19:19:10,232 - MarketDataSimulator - INFO - GOOGL    -10        $22.83      $182.76     $-1827.65     $-2962.57     $1599.35      36      
+2025-03-14 19:19:10,232 - MarketDataSimulator - INFO - NVDA     5          $438.33     $128.81     $644.05       $-794.20      $-1547.61     76      
+2025-03-14 19:19:10,232 - MarketDataSimulator - INFO - ================================================================================
+2025-03-14 19:19:25,235 - MarketDataSimulator - INFO - ================================================================================
+2025-03-14 19:19:25,236 - MarketDataSimulator - INFO - PERIODIC TRADING REPORT - 2025-03-14 19:19:25
+2025-03-14 19:19:25,236 - MarketDataSimulator - INFO - ================================================================================
+2025-03-14 19:19:25,236 - MarketDataSimulator - INFO - Portfolio Value: $997105.93 (Cash: $1008140.15)
+2025-03-14 19:19:25,236 - MarketDataSimulator - INFO - P&L: $-14791.34 (Realized: $-17315.50, Unrealized: $2524.16)
+2025-03-14 19:19:25,236 - MarketDataSimulator - INFO - Total Commission: $227.35
+2025-03-14 19:19:25,236 - MarketDataSimulator - INFO - ================================================================================
+2025-03-14 19:19:25,236 - MarketDataSimulator - INFO - SECURITY DETAILS:
+2025-03-14 19:19:25,237 - MarketDataSimulator - INFO - Symbol   Position   Avg Price    Mkt Price    Value          R-PnL          U-PnL          Trades  
+2025-03-14 19:19:25,237 - MarketDataSimulator - INFO - --------------------------------------------------------------------------------
+2025-03-14 19:19:25,237 - MarketDataSimulator - INFO - META     -26        $540.55     $643.35     $-16727.10    $1014.67      $2672.77      28      
+2025-03-14 19:19:25,237 - MarketDataSimulator - INFO - TSLA     37         $226.48     $177.25     $6558.43      $-4372.73     $-1821.39     107     
+2025-03-14 19:19:25,237 - MarketDataSimulator - INFO - AMZN     -20        $147.11     $206.89     $-4137.80     $-2010.37     $1195.64      54      
+2025-03-14 19:19:25,237 - MarketDataSimulator - INFO - MSFT     7          $449.34     $426.50     $2985.47      $-1586.92     $-159.89      56      
+2025-03-14 19:19:25,237 - MarketDataSimulator - INFO - SPY      14         $145.40     $143.00     $2001.93      $-1801.09     $-33.70       42      
+2025-03-14 19:19:25,237 - MarketDataSimulator - INFO - GOOGL    -10        $22.83      $182.71     $-1827.15     $-2962.57     $1598.85      36      
+2025-03-14 19:19:25,237 - MarketDataSimulator - INFO - NVDA     6          $386.76     $129.05     $774.30       $-794.20      $-1546.25     77      
+2025-03-14 19:19:25,238 - MarketDataSimulator - INFO - AAPL     -3         $14.72      $220.76     $-662.29      $-4802.29     $618.13       78      
+2025-03-14 19:19:25,238 - MarketDataSimulator - INFO - ================================================================================
+2025-03-14 19:19:40,246 - MarketDataSimulator - INFO - ================================================================================
+2025-03-14 19:19:40,247 - MarketDataSimulator - INFO - PERIODIC TRADING REPORT - 2025-03-14 19:19:40
+2025-03-14 19:19:40,247 - MarketDataSimulator - INFO - ================================================================================
+2025-03-14 19:19:40,247 - MarketDataSimulator - INFO - Portfolio Value: $997179.05 (Cash: $1013164.49)
+2025-03-14 19:19:40,247 - MarketDataSimulator - INFO - P&L: $-15420.59 (Realized: $-19926.54, Unrealized: $4505.94)
+2025-03-14 19:19:40,247 - MarketDataSimulator - INFO - Total Commission: $230.05
+2025-03-14 19:19:40,248 - MarketDataSimulator - INFO - ================================================================================
+2025-03-14 19:19:40,248 - MarketDataSimulator - INFO - SECURITY DETAILS:
+2025-03-14 19:19:40,248 - MarketDataSimulator - INFO - Symbol   Position   Avg Price    Mkt Price    Value          R-PnL          U-PnL          Trades  
+2025-03-14 19:19:40,248 - MarketDataSimulator - INFO - --------------------------------------------------------------------------------
+2025-03-14 19:19:40,248 - MarketDataSimulator - INFO - META     -26        $540.55     $644.12     $-16747.12    $1014.67      $2692.79      28      
+2025-03-14 19:19:40,248 - MarketDataSimulator - INFO - AMZN     -20        $147.11     $205.52     $-4110.40     $-2010.37     $1168.24      54      
+2025-03-14 19:19:40,248 - MarketDataSimulator - INFO - MSFT     7          $449.34     $427.23     $2990.58      $-1586.92     $-154.78      56      
+2025-03-14 19:19:40,248 - MarketDataSimulator - INFO - TSLA     15         $226.48     $180.05     $2700.68      $-5438.66     $-696.55      110     
+2025-03-14 19:19:40,249 - MarketDataSimulator - INFO - SPY      14         $145.40     $142.72     $1998.15      $-1801.09     $-37.48       42      
+2025-03-14 19:19:40,249 - MarketDataSimulator - INFO - GOOGL    -9         $22.83      $181.96     $-1637.68     $-2962.57     $1432.21      37      
+2025-03-14 19:19:40,249 - MarketDataSimulator - INFO - AAPL     -3         $14.72      $220.34     $-661.03      $-4802.29     $616.88       78      
+2025-03-14 19:19:40,249 - MarketDataSimulator - INFO - NVDA     -4         $258.49     $129.65     $-518.60      $-2339.31     $-515.36      81      
+2025-03-14 19:19:40,249 - MarketDataSimulator - INFO - ================================================================================
+2025-03-14 19:19:42,208 - MarketDataSimulator - INFO - Shock of 2.00% injected for AMZN
+2025-03-14 19:19:42,208 - MarketDataSimulator - INFO - Injected market event: shock with params {'symbol': 'AMZN', 'magnitude': 0.02}
+2025-03-14 19:19:55,255 - MarketDataSimulator - INFO - ================================================================================
+2025-03-14 19:19:55,255 - MarketDataSimulator - INFO - PERIODIC TRADING REPORT - 2025-03-14 19:19:55
+2025-03-14 19:19:55,256 - MarketDataSimulator - INFO - ================================================================================
+2025-03-14 19:19:55,256 - MarketDataSimulator - INFO - Portfolio Value: $996959.47 (Cash: $1013164.49)
+2025-03-14 19:19:55,256 - MarketDataSimulator - INFO - P&L: $-15389.89 (Realized: $-19926.54, Unrealized: $4536.64)
+2025-03-14 19:19:55,256 - MarketDataSimulator - INFO - Total Commission: $230.05
+2025-03-14 19:19:55,256 - MarketDataSimulator - INFO - ================================================================================
+2025-03-14 19:19:55,256 - MarketDataSimulator - INFO - SECURITY DETAILS:
+2025-03-14 19:19:55,256 - MarketDataSimulator - INFO - Symbol   Position   Avg Price    Mkt Price    Value          R-PnL          U-PnL          Trades  
+2025-03-14 19:19:55,256 - MarketDataSimulator - INFO - --------------------------------------------------------------------------------
+2025-03-14 19:19:55,256 - MarketDataSimulator - INFO - META     -26        $540.55     $644.07     $-16745.82    $1014.67      $2691.49      28      
+2025-03-14 19:19:55,257 - MarketDataSimulator - INFO - AMZN     -20        $147.11     $211.45     $-4229.10     $-2010.37     $1286.94      54      
+2025-03-14 19:19:55,257 - MarketDataSimulator - INFO - MSFT     7          $449.34     $415.59     $2909.10      $-1586.92     $-236.26      56      
+2025-03-14 19:19:55,257 - MarketDataSimulator - INFO - TSLA     15         $226.48     $179.41     $2691.07      $-5438.66     $-706.15      110     
+2025-03-14 19:19:55,257 - MarketDataSimulator - INFO - SPY      14         $145.40     $142.49     $1994.79      $-1801.09     $-40.84       42      
+2025-03-14 19:19:55,257 - MarketDataSimulator - INFO - GOOGL    -9         $22.83      $182.81     $-1645.25     $-2962.57     $1439.78      37      
+2025-03-14 19:19:55,257 - MarketDataSimulator - INFO - AAPL     -3         $14.72      $220.64     $-661.93      $-4802.29     $617.77       78      
+2025-03-14 19:19:55,257 - MarketDataSimulator - INFO - NVDA     -4         $258.49     $129.47     $-517.88      $-2339.31     $-516.08      81      
+2025-03-14 19:19:55,257 - MarketDataSimulator - INFO - ================================================================================
+2025-03-14 19:20:10,270 - MarketDataSimulator - INFO - ================================================================================
+2025-03-14 19:20:10,270 - MarketDataSimulator - INFO - PERIODIC TRADING REPORT - 2025-03-14 19:20:10
+2025-03-14 19:20:10,270 - MarketDataSimulator - INFO - ================================================================================
+2025-03-14 19:20:10,270 - MarketDataSimulator - INFO - Portfolio Value: $996948.52 (Cash: $1011881.61)
+2025-03-14 19:20:10,271 - MarketDataSimulator - INFO - P&L: $-15553.36 (Realized: $-19926.54, Unrealized: $4373.18)
+2025-03-14 19:20:10,271 - MarketDataSimulator - INFO - Total Commission: $230.69
+2025-03-14 19:20:10,271 - MarketDataSimulator - INFO - ================================================================================
+2025-03-14 19:20:10,271 - MarketDataSimulator - INFO - SECURITY DETAILS:
+2025-03-14 19:20:10,271 - MarketDataSimulator - INFO - Symbol   Position   Avg Price    Mkt Price    Value          R-PnL          U-PnL          Trades  
+2025-03-14 19:20:10,271 - MarketDataSimulator - INFO - --------------------------------------------------------------------------------
+2025-03-14 19:20:10,271 - MarketDataSimulator - INFO - META     -24        $540.55     $643.18     $-15436.32    $1014.67      $2463.09      30      
+2025-03-14 19:20:10,271 - MarketDataSimulator - INFO - AMZN     -20        $147.11     $213.28     $-4265.70     $-2010.37     $1323.54      54      
+2025-03-14 19:20:10,271 - MarketDataSimulator - INFO - MSFT     7          $449.34     $418.77     $2931.42      $-1586.92     $-213.93      56      
+2025-03-14 19:20:10,272 - MarketDataSimulator - INFO - TSLA     15         $226.48     $179.16     $2687.32      $-5438.66     $-709.90      110     
+2025-03-14 19:20:10,272 - MarketDataSimulator - INFO - SPY      14         $145.40     $142.13     $1989.89      $-1801.09     $-45.74       42      
+2025-03-14 19:20:10,272 - MarketDataSimulator - INFO - GOOGL    -9         $22.83      $184.11     $-1656.95     $-2962.57     $1451.48      37      
+2025-03-14 19:20:10,272 - MarketDataSimulator - INFO - AAPL     -3         $14.72      $220.95     $-662.87      $-4802.29     $618.70       78      
+2025-03-14 19:20:10,272 - MarketDataSimulator - INFO - NVDA     -4         $258.49     $129.97     $-519.90      $-2339.31     $-514.06      81      
+2025-03-14 19:20:10,272 - MarketDataSimulator - INFO - ================================================================================
+2025-03-14 19:20:22,221 - MarketDataSimulator - INFO - Market-wide shock of 1.00% injected
+2025-03-14 19:20:22,221 - MarketDataSimulator - INFO - Injected market event: shock with params {'magnitude': 0.01}

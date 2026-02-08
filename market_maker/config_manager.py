@@ -1,88 +1,90 @@
 import logging
 import json
-from typing import List
+from typing import List, Dict, Any
+import os
 
-# Setup logging
-logging.basicConfig(
-    level=logging.INFO,
-    format='%(asctime)s - %(name)s - %(levelname)s - %(message)s',
-    handlers=[
-        logging.FileHandler("market_maker.log"),
-        logging.StreamHandler()
-    ]
-)
-logger = logging.getLogger("MarketMaker")
+logger = logging.getLogger("MarketMaker")  # Use existing logger
 
 class ConfigManager:
     """Handles configuration and parameters for the market maker"""
     
+    DEFAULT_CONFIG = {
+        "debug": False,
+        "symbols": ["AAPL", "MSFT", "GOOGL", "AMZN", "META", "TSLA", "NVDA", "BRK.B", "JPM", "JNJ"],
+        "api": {
+            "provider": "alpaca",
+            "key": "YOUR_API_KEY",
+            "secret": "YOUR_API_SECRET",
+            "paper_trading": True
+        },
+        "risk_parameters": {
+            "max_position_size": 1000,
+            "max_position_per_symbol": 100,
+            "max_daily_loss": 500,
+            "max_daily_profit": 1000,
+            "max_inventory_skew": 0.3
+        },
+        "market_making": {
+            "spread_factor": 0.1,
+            "order_size": 1,
+            "order_refresh_seconds": 30,
+            "min_spread_bps": 5,
+            "market_bias_threshold": 0.005,
+            "max_bias_adjustment": 0.2
+        }
+    }
+    
     def __init__(self, config_file: str = "config.json"):
         self.config_file = config_file
         self.config = self._load_config()
-        
-    def _load_config(self) -> dict:
-        """Load configuration from JSON file"""
-        try:
-            with open(self.config_file, 'r') as f:
-                config = json.load(f)
-            logger.info(f"Configuration loaded from {self.config_file}")
-            return config
-        except FileNotFoundError:
-            logger.warning(f"Config file {self.config_file} not found. Using default configuration.")
-            return self._create_default_config()
     
-    def _create_default_config(self) -> dict:
-        """Create default configuration"""
-        default_config = {
-            "symbols": ["AAPL", "MSFT", "GOOGL", "AMZN", "META", "TSLA", "NVDA", "BRK.B", "JPM", "JNJ"],
-            "api": {
-                "provider": "alpaca",
-                "key": "YOUR_API_KEY",
-                "secret": "YOUR_API_SECRET",
-                "paper_trading": True
-            },
-            "risk_parameters": {
-                "max_position_size": 1000,  # in dollars
-                "max_position_per_symbol": 100,  # in dollars
-                "max_daily_loss": 500,  # in dollars
-                "max_daily_profit": 1000,  # stop when reached
-                "max_inventory_skew": 0.3  # max allowed long/short bias (0-1)
-            },
-            "market_making": {
-                "spread_factor": 0.1,  # percentage of current spread to add
-                "order_size": 1,  # number of shares per order
-                "order_refresh_seconds": 30,
-                "min_spread_bps": 5,  # minimum spread in basis points
-                "market_bias_threshold": 0.005,  # SPY movement threshold to adjust bias
-                "max_bias_adjustment": 0.2  # maximum bias adjustment based on market
-            }
-        }
+    def _load_config(self) -> Dict[str, Any]:
+        """Load configuration from JSON file or environment variables"""
+        config = self.DEFAULT_CONFIG.copy()
+        try:
+            if os.path.exists(self.config_file):
+                with open(self.config_file, 'r') as f:
+                    file_config = json.load(f)
+                config.update(file_config)
+                logger.info(f"Configuration loaded from {self.config_file}")
+            else:
+                logger.warning(f"Config file {self.config_file} not found.")
+                self._save_config(config)
+        except Exception as e:
+            logger.error(f"Error loading config file: {e}. Using defaults.")
         
-        # Save default config
-        with open(self.config_file, 'w') as f:
-            json.dump(default_config, f, indent=4)
-        logger.info(f"Default configuration created at {self.config_file}")
-        return default_config
+        env_debug = os.getenv("MARKET_MAKER_DEBUG")
+        if env_debug is not None:
+            config["debug"] = env_debug.lower() == "true"
+            logger.info(f"Debug mode overridden by environment variable: {config['debug']}")
+        
+        return config
+    
+    def _save_config(self, config: Dict[str, Any]) -> None:
+        """Save configuration to file"""
+        try:
+            with open(self.config_file, 'w') as f:
+                json.dump(config, f, indent=4)
+            logger.info(f"Configuration saved to {self.config_file}")
+        except Exception as e:
+            logger.error(f"Error saving config: {e}")
     
     def get_symbols(self) -> List[str]:
-        """Get the list of symbols to trade"""
         return self.config["symbols"]
     
-    def get_api_config(self) -> dict:
-        """Get API configuration"""
+    def get_api_config(self) -> Dict[str, Any]:
         return self.config["api"]
     
-    def get_risk_parameters(self) -> dict:
-        """Get risk parameters"""
+    def get_risk_parameters(self) -> Dict[str, Any]:
         return self.config["risk_parameters"]
     
-    def get_market_making_params(self) -> dict:
-        """Get market making parameters"""
+    def get_market_making_params(self) -> Dict[str, Any]:
         return self.config["market_making"]
     
-    def update_config(self, new_config: dict) -> None:
-        """Update configuration"""
+    def get_debug_mode(self) -> bool:
+        return self.config["debug"]
+    
+    def update_config(self, new_config: Dict[str, Any]) -> None:
         self.config.update(new_config)
-        with open(self.config_file, 'w') as f:
-            json.dump(self.config, f, indent=4)
+        self._save_config(self.config)
         logger.info("Configuration updated")
