@@ -57,7 +57,16 @@ class ConfigManager:
         if env_debug is not None:
             config["debug"] = env_debug.lower() == "true"
             logger.info(f"Debug mode overridden by environment variable: {config['debug']}")
-        
+
+        env_key = os.getenv("MARKET_MAKER_API_KEY")
+        env_secret = os.getenv("MARKET_MAKER_API_SECRET")
+        if env_key:
+            config["api"]["key"] = env_key
+        if env_secret:
+            config["api"]["secret"] = env_secret
+        if env_key or env_secret:
+            logger.info("API credentials overridden by environment variables")
+
         return config
     
     def _save_config(self, config: Dict[str, Any]) -> None:

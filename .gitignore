@@ -1,0 +1,20 @@
+__pycache__/
+*.pyc
+
+# Logs
+*.log
+logs/*.log
+!logs/.gitkeep
+
+# Secrets / local config
+config.json
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Editor/OS cruft
+.vscode/
+.idea/
+.DS_Store

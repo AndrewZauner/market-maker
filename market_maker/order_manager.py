@@ -6,15 +6,7 @@ from abc import ABC, abstractmethod
 import asyncio
 import random
 
-# Setup logging
-logging.basicConfig(
-    level=logging.INFO,
-    format='%(asctime)s - %(name)s - %(levelname)s - %(message)s',
-    handlers=[
-        logging.FileHandler(r"C:\Users\andre\OneDrive\Documents\code\MarketMaker\logs\market_maker.log"),
-        logging.StreamHandler()
-    ]
-)
+# Logging is configured once in main.py; just use the shared logger here.
 logger = logging.getLogger("MarketMaker")
 
 # Abstract Trading Client Interface

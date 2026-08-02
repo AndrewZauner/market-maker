@@ -1,0 +1,112 @@
+# market-maker
+
+An asyncio-based market making bot for US equities, built on the [Alpaca](https://alpaca.markets/) paper/live trading API. It streams quotes, posts symmetric two-sided limit orders around the mid price, skews order sizes to manage inventory risk, and enforces daily P&L and position limits.
+
+This is a personal research/learning project, not a production trading system. Read [Limitations](#limitations--roadmap) before pointing it at real money.
+
+## How it works
+
+```
+main.py
+  └─ MarketMakingStrategy       (strategy.py)     — decides quote prices & sizes
+       ├─ MarketDataService     (market_data_service.py) — quotes via Alpaca WS, or simulated
+       ├─ OrderManager          (order_manager.py)        — places/cancels orders via Alpaca, or simulated
+       ├─ PositionManager       (position_manager.py)     — tracks positions, avg price, realized/unrealized P&L
+       ├─ RiskManager           (risk_manager.py)          — position limits, daily loss/profit stops, market-bias skew
+       └─ ConfigManager         (config_manager.py)        — loads config.json, env var overrides
+```
+
+On each quote refresh, the strategy:
+1. Takes the current bid/ask and computes a mid price and spread.
+2. Widens/narrows the quoted spread based on `spread_factor` and a configurable minimum (`min_spread_bps`).
+3. Skews buy/sell order sizes based on current inventory (larger orders on the side that reduces your position) and on broad market direction (via SPY).
+4. Runs the resulting order through `RiskManager` (per-symbol limits, total exposure limits, inventory skew limits), which can shrink or reject it.
+5. Cancels old orders for the symbol and places the new ones.
+
+Every component that talks to a broker (`MarketDataService`, `OrderManager`, `PositionManager`) has a simulated counterpart used automatically when `debug` mode is on, so the whole strategy can run with no API keys and no network access.
+
+## Setup
+
+```bash
+git clone <this repo>
+cd market-maker
+python -m venv .venv
+.venv\Scripts\activate        # on Windows; use `source .venv/bin/activate` on macOS/Linux
+pip install -r requirements.txt
+```
+
+### Configuration
+
+Copy the example config and fill in your own Alpaca paper-trading keys:
+
+```bash
+copy config.example.json config.json     # Windows
+# cp config.example.json config.json     # macOS/Linux
+```
+
+`config.json` is git-ignored — it will never be committed. You can also skip the file entirely and supply credentials via environment variables, which always take precedence:
+
+```bash
+set MARKET_MAKER_API_KEY=your-key         # Windows (PowerShell: $env:MARKET_MAKER_API_KEY="your-key")
+set MARKET_MAKER_API_SECRET=your-secret
+set MARKET_MAKER_DEBUG=true               # force simulated mode regardless of config.json
+```
+
+> **Security note:** a previous version of this repo committed a real-looking Alpaca key/secret in `config.json`. If you cloned it before this cleanup, rotate that key in your Alpaca dashboard — removing the file from the latest commit does not remove it from git history.
+
+## Example usage
+
+### Run against simulated data (no API keys needed)
+
+```bash
+python examples/simple_run.py
+```
+
+Wires up the real `market_maker` package end-to-end — `ConfigManager`, `PositionManager`, `MarketDataService`, `OrderManager`, `RiskManager`, `MarketMakingStrategy` — against simulated market data for 20 seconds, then prints final positions and P&L.
+
+### Run a richer standalone backtest
+
+```bash
+python examples/backtest.py
+```
+
+A self-contained simulator (random-walk prices with market correlation, partial fills, commissions, and injected price shocks) driving a simple inventory-aware quoting loop for about 90 seconds. Prints periodic portfolio reports to the console and to `logs/`. This one doesn't reuse `MarketMakingStrategy` — it's a faster, denser sandbox for testing quoting ideas.
+
+### Run the live bot
+
+```bash
+python main.py
+```
+
+Uses `config.json` (or environment variables). With `"debug": false` and real credentials this places real paper (or live, if `paper_trading: false`) orders through Alpaca — start with paper trading. With `"debug": true` it runs against simulated data/orders just like the examples above, on a continuous loop instead of a fixed window.
+
+### Run the tests
+
+```bash
+pytest
+```
+
+38 unit tests cover `ConfigManager`, `PositionManager`, `RiskManager`, `OrderManager`, `MarketDataService`, and the core quoting logic in `MarketMakingStrategy`, all against simulated/fake dependencies — no network access required.
+
+## Configuration reference
+
+| Section | Key | Meaning |
+|---|---|---|
+| `symbols` | | List of tickers to make markets in. `SPY` is always added automatically as a market-bias benchmark. |
+| `api` | `key`, `secret`, `paper_trading` | Alpaca credentials and paper vs. live flag. |
+| `risk_parameters` | `max_position_size` | Max total absolute position value across all symbols. |
+| | `max_position_per_symbol` | Max absolute position value per symbol. |
+| | `max_daily_loss` / `max_daily_profit` | Trading halts for the day once P&L crosses either bound. |
+| | `max_inventory_skew` | Max allowed (long − short) / (long + short) exposure ratio. |
+| `market_making` | `spread_factor` | Fraction of the observed bid/ask spread to capture (0–1); lower = tighter quotes. |
+| | `order_size` | Base order size before inventory/bias skewing. |
+| | `order_refresh_seconds` | Minimum time between requoting a symbol. |
+| | `min_spread_bps` | Floor on the quoted half-spread, in basis points of mid price. |
+| | `market_bias_threshold` / `max_bias_adjustment` | Sensitivity and cap for skewing quotes based on SPY movement. |
+
+## Limitations & roadmap
+
+- `strategies/` is an empty placeholder package — there's currently only one strategy (`MarketMakingStrategy` in `market_maker/strategy.py`), not a pluggable strategy interface. Treat the folder as a marker for future work, not working code.
+- No historical/replay backtesting against real market data — `examples/backtest.py` uses synthetic random-walk prices, not recorded ticks.
+- `RiskManager` and `PositionManager` are in-memory only; state doesn't persist across restarts, and on startup `PositionManager` trusts whatever Alpaca reports as the current account state.
+- No automated CI — tests must be run manually (`pytest`).
