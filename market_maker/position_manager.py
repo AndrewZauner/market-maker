@@ -56,57 +56,58 @@ class PositionManager:
             logger.error(f"Unsupported API provider: {provider}")
     
     def update_position(self, symbol: str, quantity: int, price: float):
+        """Apply a fill of `quantity` shares (positive = buy, negative = sell) at `price`.
+
+        Handles opening, adding to, reducing, closing and flipping (long -> short
+        or short -> long in a single fill) positions.
+        """
+        if quantity == 0:
+            return
+
         current_position = self.positions.get(symbol, 0)
         current_avg_price = self.avg_entry_prices.get(symbol, 0.0)
-        
         new_position = current_position + quantity
-        
-        # Remove old exposure
-        if current_position > 0:
-            self.long_exposure -= current_position * current_avg_price
-        elif current_position < 0:
-            self.short_exposure -= abs(current_position * current_avg_price)
-        
-        # Update average price and P&L
-        if new_position != 0:
-            if current_position == 0:  # First trade
-                new_avg_price = price
-            elif (current_position > 0 and quantity > 0) or (current_position < 0 and quantity < 0):  # Adding to position
-                total_cost = (current_position * current_avg_price) + (quantity * price)
-                new_avg_price = total_cost / new_position
-            elif current_position > 0 and quantity < 0:  # Selling long
-                realized_pnl = abs(quantity) * (price - current_avg_price)
-                self.realized_pnl += realized_pnl
-                new_avg_price = current_avg_price if new_position > 0 else 0.0
-            elif current_position < 0 and quantity > 0:  # Covering short
-                realized_pnl = abs(quantity) * (current_avg_price - price)
-                self.realized_pnl += realized_pnl
-                new_avg_price = current_avg_price if new_position < 0 else 0.0
-            self.avg_entry_prices[symbol] = new_avg_price
-        else:  # Position closed
-            if current_position > 0:
-                self.realized_pnl += current_position * (price - current_avg_price)
-            elif current_position < 0:
-                self.realized_pnl += abs(current_position) * (current_avg_price - price)
-            self.avg_entry_prices.pop(symbol, None)
-        
-        # Update cash
+
+        if current_position == 0 or (current_position > 0) == (quantity > 0):
+            # Opening or adding to a position: blend the average entry price.
+            total_cost = current_position * current_avg_price + quantity * price
+            new_avg_price = total_cost / new_position
+        else:
+            # Reducing, closing or flipping: realize P&L on the closed shares only.
+            closed_qty = min(abs(quantity), abs(current_position))
+            direction = 1 if current_position > 0 else -1
+            self.realized_pnl += closed_qty * (price - current_avg_price) * direction
+            if new_position == 0:
+                new_avg_price = 0.0
+            elif (new_position > 0) == (current_position > 0):
+                new_avg_price = current_avg_price  # partially reduced, same side
+            else:
+                new_avg_price = price  # flipped: remainder opened at the fill price
+
         self.current_cash -= quantity * price
-        
-        # Update position
+
         if new_position == 0:
             self.positions.pop(symbol, None)
+            self.avg_entry_prices.pop(symbol, None)
         else:
             self.positions[symbol] = new_position
-        
-        # Update new exposure
-        if new_position > 0:
-            self.long_exposure = new_position * self.avg_entry_prices.get(symbol, 0.0)
-        elif new_position < 0:
-            self.short_exposure = abs(new_position) * self.avg_entry_prices.get(symbol, 0.0)
-        
+            self.avg_entry_prices[symbol] = new_avg_price
+
+        self._recompute_exposure()
+
         logger.info(f"Position updated: {symbol}, {new_position} shares, avg price: ${self.avg_entry_prices.get(symbol, 0.0):.2f}, realized P&L: ${self.realized_pnl:.2f}, long/short exposure: ${self.long_exposure:.2f}/${self.short_exposure:.2f}")
-        
+
+    def _recompute_exposure(self):
+        """Recompute total long/short exposure (at entry prices) across all symbols."""
+        self.long_exposure = 0.0
+        self.short_exposure = 0.0
+        for sym, qty in self.positions.items():
+            value = abs(qty) * self.avg_entry_prices.get(sym, 0.0)
+            if qty > 0:
+                self.long_exposure += value
+            elif qty < 0:
+                self.short_exposure += value
+
     def get_position(self, symbol: str) -> int:
         return self.positions.get(symbol, 0)
     

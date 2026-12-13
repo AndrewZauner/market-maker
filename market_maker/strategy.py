@@ -41,6 +41,8 @@ class MarketMakingStrategy:
         """Handle market data updates"""
         if symbol not in self.symbols:
             return
+        if not getattr(self.risk_manager, "trading_allowed", True):
+            return  # halted by a risk limit; don't requote
         
         current_time = int(time.time() * 1000)  # Milliseconds
         refresh_seconds = self.market_making_params["order_refresh_seconds"]

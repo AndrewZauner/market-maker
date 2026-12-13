@@ -118,3 +118,13 @@ async def test_refresh_orders_skips_missing_market_data():
 
     assert order_manager.placed == []
     assert order_manager.cancelled == []
+
+
+async def test_market_data_update_does_not_requote_when_trading_halted():
+    strategy, order_manager = make_strategy()
+    strategy.risk_manager.trading_allowed = False
+
+    await strategy.on_market_data_update("AAPL", {"bid": 99.0, "ask": 101.0})
+
+    assert order_manager.placed == []
+    assert order_manager.cancelled == []

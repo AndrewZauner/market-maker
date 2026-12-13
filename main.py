@@ -37,56 +37,91 @@ def setup_logging(debug_mode):
 
 logger = logging.getLogger("MarketMaker")
 
+
+async def run_risk_checks(order_manager, risk_manager, market_data_service) -> bool:
+    """One pass of fill/risk bookkeeping. Returns whether trading is allowed.
+
+    If a risk limit has halted trading, every resting order is cancelled so
+    nothing keeps filling after the stop.
+    """
+    await order_manager.update_order_status()
+    risk_manager.check_daily_reset()
+    trading_allowed = risk_manager.update_pnl_limits(market_data_service)
+    risk_manager.update_market_bias(market_data_service)
+
+    if not trading_allowed and order_manager.get_active_orders():
+        logger.warning("Trading halted by risk limits: cancelling all open orders")
+        await order_manager.cancel_all_orders()
+    return trading_allowed
+
+
+async def shutdown(order_manager, market_data_service, market_data_task=None):
+    """Cancel every order the bot placed and stop market data."""
+    logger.info("Shutting down: cancelling all open orders")
+    try:
+        await order_manager.cancel_all_orders()
+    except Exception as e:
+        logger.error(f"Error cancelling orders during shutdown: {e}")
+    market_data_service.stop()
+    if market_data_task is not None:
+        market_data_task.cancel()
+
+
 async def main():
     config_manager = ConfigManager()
     debug = config_manager.get_debug_mode()
     setup_logging(debug)
-    
+
     api_config = config_manager.get_api_config()
     symbols = config_manager.get_symbols()
-    
+
     position_manager = PositionManager({**api_config, "debug": debug})
     order_manager = OrderManager(api_config, position_manager, debug=debug)
     market_data_service = MarketDataService(api_config, symbols, debug=debug)
-    if market_data_service is None:
-        logger.error("Failed to initialize MarketDataService")
-        return
-    
+
     risk_manager = RiskManager(config_manager, position_manager)
     strategy = MarketMakingStrategy(config_manager, market_data_service, position_manager, order_manager, risk_manager)
-    
+
     await strategy.initialize()
     market_data_task = asyncio.create_task(market_data_service.connect())
-    
+
     logger.info(f"Market maker started{' in debug mode' if debug else ''}")
     last_log_time = time()
     log_interval = 60
-    
-    while True:
-        try:
-            await order_manager.update_order_status()
-            trading_allowed = risk_manager.update_pnl_limits(market_data_service)  # Pass market_data_service here
-            risk_manager.check_daily_reset()
-            risk_manager.update_market_bias(market_data_service)  # Pass market_data_service here
-            
-            current_time = time()
-            if current_time - last_log_time >= log_interval:
-                positions = {symbol: position_manager.get_position(symbol) for symbol in symbols}
-                logger.info(f"Current Positions: {positions}")
-                active_orders = order_manager.get_active_orders()
-                buys = [o for o in active_orders if o["side"] == "buy"]
-                sells = [o for o in active_orders if o["side"] == "sell"]
-                logger.info(f"Recent Buys: {len(buys)} orders - {buys}")
-                logger.info(f"Recent Sells: {len(sells)} orders - {sells}")
-                pnl = position_manager.get_total_pnl(market_data_service)
-                logger.info(f"Current P&L: ${pnl:.2f}")
-                last_log_time = current_time
-            
-            await asyncio.sleep(1)
-        except Exception as e:
-            logger.error(f"Error in main loop: {e}")
-            await asyncio.sleep(5)
-            
+
+    try:
+        while True:
+            try:
+                await run_risk_checks(order_manager, risk_manager, market_data_service)
+
+                current_time = time()
+                if current_time - last_log_time >= log_interval:
+                    positions = {symbol: position_manager.get_position(symbol) for symbol in symbols}
+                    logger.info(f"Current Positions: {positions}")
+                    active_orders = order_manager.get_active_orders()
+                    buys = [o for o in active_orders if o["side"] == "buy"]
+                    sells = [o for o in active_orders if o["side"] == "sell"]
+                    logger.info(f"Recent Buys: {len(buys)} orders - {buys}")
+                    logger.info(f"Recent Sells: {len(sells)} orders - {sells}")
+                    pnl = position_manager.get_total_pnl(market_data_service)
+                    logger.info(f"Current P&L: ${pnl:.2f}")
+                    last_log_time = current_time
+
+                await asyncio.sleep(1)
+            except asyncio.CancelledError:
+                raise
+            except Exception as e:
+                logger.error(f"Error in main loop: {e}")
+                await asyncio.sleep(5)
+    finally:
+        # Runs on Ctrl+C (asyncio.run cancels this task) or any fatal error,
+        # so quotes are never left resting at the broker unattended.
+        await shutdown(order_manager, market_data_service, market_data_task)
+
+
 if __name__ == "__main__":
     os.makedirs("logs", exist_ok=True)
-    asyncio.run(main())
+    try:
+        asyncio.run(main())
+    except KeyboardInterrupt:
+        pass

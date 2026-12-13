@@ -21,7 +21,9 @@ On each quote refresh, the strategy:
 2. Widens/narrows the quoted spread based on `spread_factor` and a configurable minimum (`min_spread_bps`).
 3. Skews buy/sell order sizes based on current inventory (larger orders on the side that reduces your position) and on broad market direction (via SPY).
 4. Runs the resulting order through `RiskManager` (per-symbol limits, total exposure limits, inventory skew limits), which can shrink or reject it.
-5. Cancels old orders for the symbol and places the new ones.
+5. Cancels old orders for the symbol (applying any shares that filled before the cancel) and places the new ones as `day` limit orders.
+
+Fills are applied to `PositionManager` incrementally, so partially filled orders are counted exactly once. If a daily P&L limit halts trading, every resting order is cancelled and the strategy stops requoting until the next day's reset. Stopping the bot with Ctrl+C also cancels every order it placed before exiting.
 
 Every component that talks to a broker (`MarketDataService`, `OrderManager`, `PositionManager`) has a simulated counterpart used automatically when `debug` mode is on, so the whole strategy can run with no API keys and no network access.
 
@@ -44,7 +46,7 @@ copy config.example.json config.json     # Windows
 # cp config.example.json config.json     # macOS/Linux
 ```
 
-`config.json` is git-ignored — it will never be committed. You can also skip the file entirely and supply credentials via environment variables, which always take precedence:
+`config.json` is git-ignored — it will never be committed. It's deep-merged over the built-in defaults, so you only need to list the keys you want to change (e.g. just `risk_parameters.max_daily_loss`). You can also skip the file entirely and supply credentials via environment variables, which always take precedence:
 
 ```bash
 set MARKET_MAKER_API_KEY=your-key         # Windows (PowerShell: $env:MARKET_MAKER_API_KEY="your-key")
@@ -86,7 +88,7 @@ Uses `config.json` (or environment variables). With `"debug": false` and real cr
 pytest
 ```
 
-38 unit tests cover `ConfigManager`, `PositionManager`, `RiskManager`, `OrderManager`, `MarketDataService`, and the core quoting logic in `MarketMakingStrategy`, all against simulated/fake dependencies — no network access required.
+53 unit tests cover `ConfigManager`, `PositionManager`, `RiskManager`, `OrderManager` (including partial fills and the Alpaca request adapter), `MarketDataService`, the core quoting logic in `MarketMakingStrategy`, and the risk-halt/shutdown handling in `main.py`, all against simulated/fake dependencies — no network access required. GitHub Actions runs them on every push to `main` and every pull request (Python 3.11–3.13).
 
 ## Configuration reference
 
@@ -109,4 +111,4 @@ pytest
 - `strategies/` is an empty placeholder package — there's currently only one strategy (`MarketMakingStrategy` in `market_maker/strategy.py`), not a pluggable strategy interface. Treat the folder as a marker for future work, not working code.
 - No historical/replay backtesting against real market data — `examples/backtest.py` uses synthetic random-walk prices, not recorded ticks.
 - `RiskManager` and `PositionManager` are in-memory only; state doesn't persist across restarts, and on startup `PositionManager` trusts whatever Alpaca reports as the current account state.
-- No automated CI — tests must be run manually (`pytest`).
+- The simulated broker fills every order in full at its limit price (± a few cents) regardless of where the market is, so simulated P&L is optimistic.
