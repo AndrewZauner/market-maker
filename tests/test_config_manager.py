@@ -24,8 +24,12 @@ def test_config_file_values_override_defaults(tmp_path):
     manager = ConfigManager(config_file=str(config_file))
 
     assert manager.get_symbols() == ["AAPL"]
-    # Top-level keys are replaced wholesale, not deep-merged.
-    assert manager.get_risk_parameters() == {"max_position_size": 42}
+    # Nested sections are deep-merged: the overridden key changes, the rest keep defaults.
+    risk = manager.get_risk_parameters()
+    assert risk["max_position_size"] == 42
+    defaults = ConfigManager.DEFAULT_CONFIG["risk_parameters"]
+    assert risk["max_daily_loss"] == defaults["max_daily_loss"]
+    assert risk["max_inventory_skew"] == defaults["max_inventory_skew"]
 
 
 def test_debug_env_var_overrides_file(tmp_path, monkeypatch):
@@ -62,3 +66,22 @@ def test_update_config_persists_to_file(tmp_path):
     assert manager.get_symbols() == ["MSFT"]
     saved = json.loads(config_file.read_text())
     assert saved["symbols"] == ["MSFT"]
+
+
+def test_env_overrides_do_not_mutate_class_defaults(tmp_path, monkeypatch):
+    monkeypatch.setenv("MARKET_MAKER_API_KEY", "env-key")
+
+    ConfigManager(config_file=str(tmp_path / "config.json"))
+
+    assert ConfigManager.DEFAULT_CONFIG["api"]["key"] == "YOUR_API_KEY"
+
+
+def test_partial_api_section_keeps_default_provider(tmp_path):
+    config_file = tmp_path / "config.json"
+    config_file.write_text(json.dumps({"api": {"key": "k", "secret": "s"}}))
+
+    api_config = ConfigManager(config_file=str(config_file)).get_api_config()
+
+    assert api_config["provider"] == "alpaca"
+    assert api_config["paper_trading"] is True
+    assert api_config["key"] == "k"

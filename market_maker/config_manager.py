@@ -1,9 +1,26 @@
 import logging
 import json
 from typing import List, Dict, Any
+import copy
 import os
 
 logger = logging.getLogger("MarketMaker")  # Use existing logger
+
+
+def deep_merge(base: Dict[str, Any], override: Dict[str, Any]) -> Dict[str, Any]:
+    """Recursively merge `override` into a copy of `base`.
+
+    Nested dicts are merged key by key, so a config file that sets only
+    `risk_parameters.max_daily_loss` keeps every other default risk parameter.
+    Non-dict values (including lists such as `symbols`) are replaced.
+    """
+    result = copy.deepcopy(base)
+    for key, value in override.items():
+        if isinstance(value, dict) and isinstance(result.get(key), dict):
+            result[key] = deep_merge(result[key], value)
+        else:
+            result[key] = copy.deepcopy(value)
+    return result
 
 class ConfigManager:
     """Handles configuration and parameters for the market maker"""
@@ -40,12 +57,13 @@ class ConfigManager:
     
     def _load_config(self) -> Dict[str, Any]:
         """Load configuration from JSON file or environment variables"""
-        config = self.DEFAULT_CONFIG.copy()
+        # Deep copy so env-var overrides below never mutate the class-level defaults.
+        config = copy.deepcopy(self.DEFAULT_CONFIG)
         try:
             if os.path.exists(self.config_file):
                 with open(self.config_file, 'r') as f:
                     file_config = json.load(f)
-                config.update(file_config)
+                config = deep_merge(config, file_config)
                 logger.info(f"Configuration loaded from {self.config_file}")
             else:
                 logger.warning(f"Config file {self.config_file} not found.")
@@ -94,6 +112,6 @@ class ConfigManager:
         return self.config["debug"]
     
     def update_config(self, new_config: Dict[str, Any]) -> None:
-        self.config.update(new_config)
+        self.config = deep_merge(self.config, new_config)
         self._save_config(self.config)
         logger.info("Configuration updated")

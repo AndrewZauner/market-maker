@@ -94,3 +94,41 @@ def test_get_total_pnl_combines_realized_and_unrealized(position_manager):
     expected_realized = 5 * (120.0 - 100.0)
     expected_unrealized = 5 * (130.0 - 100.0)
     assert total_pnl == pytest.approx(expected_realized + expected_unrealized)
+
+
+def test_flipping_long_to_short_realizes_only_closed_shares(position_manager):
+    position_manager.update_position("AAPL", 5, 100.0)
+
+    position_manager.update_position("AAPL", -8, 110.0)
+
+    assert position_manager.get_position("AAPL") == -3
+    # Only the 5 long shares were closed; the extra 3 open a new short.
+    assert position_manager.realized_pnl == pytest.approx(5 * (110.0 - 100.0))
+    assert position_manager.avg_entry_prices["AAPL"] == pytest.approx(110.0)
+    assert position_manager.long_exposure == pytest.approx(0.0)
+    assert position_manager.short_exposure == pytest.approx(3 * 110.0)
+
+
+def test_flipping_short_to_long_realizes_only_closed_shares(position_manager):
+    position_manager.update_position("TSLA", -4, 200.0)
+
+    position_manager.update_position("TSLA", 10, 190.0)
+
+    assert position_manager.get_position("TSLA") == 6
+    assert position_manager.realized_pnl == pytest.approx(4 * (200.0 - 190.0))
+    assert position_manager.avg_entry_prices["TSLA"] == pytest.approx(190.0)
+
+
+def test_exposure_is_summed_across_symbols(position_manager):
+    position_manager.update_position("AAPL", 10, 100.0)
+    position_manager.update_position("MSFT", 5, 200.0)
+    position_manager.update_position("TSLA", -2, 250.0)
+    position_manager.update_position("NVDA", -4, 50.0)
+
+    assert position_manager.long_exposure == pytest.approx(10 * 100.0 + 5 * 200.0)
+    assert position_manager.short_exposure == pytest.approx(2 * 250.0 + 4 * 50.0)
+
+    position_manager.update_position("AAPL", -10, 105.0)  # close AAPL
+
+    assert position_manager.long_exposure == pytest.approx(5 * 200.0)
+    assert position_manager.short_exposure == pytest.approx(2 * 250.0 + 4 * 50.0)
