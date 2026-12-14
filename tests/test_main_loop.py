@@ -2,7 +2,7 @@
 
 import pytest
 
-from main import run_risk_checks, shutdown
+from main import cancel_stale_orders, run_risk_checks, shutdown
 from market_maker.order_manager import OrderManager, SimulatedTradingClient
 from market_maker.position_manager import PositionManager
 from market_maker.risk_manager import RiskManager
@@ -31,8 +31,13 @@ class _StubMarketData:
         self.prices = prices
         self.stopped = False
 
+        self.ages = {}
+
     def get_current_price(self, symbol):
         return self.prices.get(symbol)
+
+    def get_quote_age(self, symbol):
+        return self.ages.get(symbol)
 
     def stop(self):
         self.stopped = True
@@ -85,3 +90,36 @@ async def test_shutdown_cancels_orders_and_stops_market_data(setup):
 
     assert orders.get_active_orders() == []
     assert market_data.stopped is True
+
+
+async def test_stale_quotes_cancel_that_symbols_orders_only(setup):
+    orders, _, _ = setup
+    await _place_resting_order(orders, "AAPL", "buy", 1, 100.0)
+    msft_id = (await _place_resting_order(orders, "MSFT", "buy", 1, 50.0))["id"]
+    market_data = _StubMarketData({"AAPL": 100.0, "MSFT": 50.0})
+    market_data.ages = {"AAPL": 30.0, "MSFT": 2.0}
+
+    await cancel_stale_orders(orders, market_data, max_quote_age=15)
+
+    assert [o["id"] for o in orders.get_active_orders()] == [msft_id]
+
+
+async def test_orders_for_symbol_with_no_quotes_are_cancelled(setup):
+    orders, _, _ = setup
+    await _place_resting_order(orders, "AAPL", "buy", 1, 100.0)
+
+    await cancel_stale_orders(orders, _StubMarketData({}), max_quote_age=15)
+
+    assert orders.get_active_orders() == []
+
+
+async def test_risk_checks_run_stale_quote_guard(setup):
+    orders, _, risk = setup
+    await _place_resting_order(orders, "MSFT", "buy", 1, 50.0)
+    market_data = _StubMarketData({"MSFT": 50.0})
+    market_data.ages = {"MSFT": 60.0}
+
+    allowed = await run_risk_checks(orders, risk, market_data, max_quote_age=15)
+
+    assert allowed is True
+    assert orders.get_active_orders() == []

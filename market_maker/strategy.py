@@ -56,6 +56,14 @@ class MarketMakingStrategy:
         if not market_data:
             logger.warning(f"No market data available for {symbol}")
             return
+
+        max_age = self.market_making_params.get("max_quote_age_seconds")
+        get_age = getattr(self.market_data_service, "get_quote_age", None)
+        age = get_age(symbol) if get_age else None
+        if max_age is not None and age is not None and age > max_age:
+            logger.warning(f"Quote for {symbol} is {age:.0f}s old; not quoting")
+            await self.order_manager.cancel_all_orders(symbol)
+            return
         
         bid_price = market_data["bid"]
         ask_price = market_data["ask"]

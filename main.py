@@ -38,7 +38,22 @@ def setup_logging(debug_mode):
 logger = logging.getLogger("MarketMaker")
 
 
-async def run_risk_checks(order_manager, risk_manager, market_data_service) -> bool:
+async def cancel_stale_orders(order_manager, market_data_service, max_quote_age: float):
+    """Cancel resting orders for any symbol whose quotes have stopped arriving.
+
+    The strategy only requotes when a new quote comes in, so if the feed dies
+    (disconnect, halted symbol) orders would otherwise rest at old prices.
+    """
+    symbols = {o["symbol"] for o in order_manager.get_active_orders()}
+    for symbol in sorted(symbols):
+        age = market_data_service.get_quote_age(symbol)
+        if age is None or age > max_quote_age:
+            logger.warning(f"No fresh quote for {symbol} ({'never' if age is None else f'{age:.0f}s ago'}); cancelling its orders")
+            await order_manager.cancel_all_orders(symbol)
+
+
+async def run_risk_checks(order_manager, risk_manager, market_data_service,
+                          max_quote_age: float = None) -> bool:
     """One pass of fill/risk bookkeeping. Returns whether trading is allowed.
 
     If a risk limit has halted trading, every resting order is cancelled so
@@ -52,6 +67,8 @@ async def run_risk_checks(order_manager, risk_manager, market_data_service) -> b
     if not trading_allowed and order_manager.get_active_orders():
         logger.warning("Trading halted by risk limits: cancelling all open orders")
         await order_manager.cancel_all_orders()
+    elif max_quote_age is not None:
+        await cancel_stale_orders(order_manager, market_data_service, max_quote_age)
     return trading_allowed
 
 
@@ -89,11 +106,12 @@ async def main():
     logger.info(f"Market maker started{' in debug mode' if debug else ''}")
     last_log_time = time()
     log_interval = 60
+    max_quote_age = config_manager.get_market_making_params()["max_quote_age_seconds"]
 
     try:
         while True:
             try:
-                await run_risk_checks(order_manager, risk_manager, market_data_service)
+                await run_risk_checks(order_manager, risk_manager, market_data_service, max_quote_age)
 
                 current_time = time()
                 if current_time - last_log_time >= log_interval:

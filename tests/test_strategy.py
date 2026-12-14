@@ -128,3 +128,14 @@ async def test_market_data_update_does_not_requote_when_trading_halted():
 
     assert order_manager.placed == []
     assert order_manager.cancelled == []
+
+
+async def test_refresh_orders_does_not_quote_on_stale_data(monkeypatch):
+    monkeypatch.setitem(MM_PARAMS, "max_quote_age_seconds", 15)
+    strategy, order_manager = make_strategy()
+    strategy.market_data_service.get_quote_age = lambda symbol: 20.0
+
+    await strategy.refresh_orders("AAPL")
+
+    assert order_manager.placed == []
+    assert order_manager.cancelled == ["AAPL"]

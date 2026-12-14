@@ -35,8 +35,10 @@ class ConfigManager:
             "paper_trading": True
         },
         "risk_parameters": {
-            "max_position_size": 1000,
-            "max_position_per_symbol": 100,
+            # Dollar limits. Per-symbol must exceed one share's price or every
+            # order is rejected.
+            "max_position_size": 10000,
+            "max_position_per_symbol": 1000,
             "max_daily_loss": 500,
             "max_daily_profit": 1000,
             "max_inventory_skew": 0.3
@@ -47,7 +49,9 @@ class ConfigManager:
             "order_refresh_seconds": 30,
             "min_spread_bps": 5,
             "market_bias_threshold": 0.005,
-            "max_bias_adjustment": 0.2
+            "max_bias_adjustment": 0.2,
+            # Cancel a symbol's orders when no valid quote has arrived for this long.
+            "max_quote_age_seconds": 15
         }
     }
     
