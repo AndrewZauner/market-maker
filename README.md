@@ -25,7 +25,7 @@ On each quote refresh, the strategy:
 
 Fills are applied to `PositionManager` incrementally, so partially filled orders are counted exactly once. If a daily P&L limit halts trading, every resting order is cancelled and the strategy stops requoting until the next day's reset. Stopping the bot with Ctrl+C also cancels every order it placed before exiting.
 
-Every component that talks to a broker (`MarketDataService`, `OrderManager`, `PositionManager`) has a simulated counterpart used automatically when `debug` mode is on, so the whole strategy can run with no API keys and no network access.
+Every component that talks to a broker (`MarketDataService`, `OrderManager`, `PositionManager`) has a simulated counterpart used automatically when `debug` mode is on, so the whole strategy can run with no API keys and no network access. In debug mode orders fill only when the simulated market crosses their limit price, not on submission.
 
 ## Setup
 
@@ -111,4 +111,4 @@ pytest
 - `strategies/` is an empty placeholder package — there's currently only one strategy (`MarketMakingStrategy` in `market_maker/strategy.py`), not a pluggable strategy interface. Treat the folder as a marker for future work, not working code.
 - No historical/replay backtesting against real market data — `examples/backtest.py` uses synthetic random-walk prices, not recorded ticks.
 - `RiskManager` and `PositionManager` are in-memory only; state doesn't persist across restarts, and on startup `PositionManager` trusts whatever Alpaca reports as the current account state.
-- The simulated broker fills every order in full at its limit price (± a few cents) regardless of where the market is, so simulated P&L is optimistic.
+- The simulated broker (`SimulatedTradingClient`) is a simple touch-fill model: an order rests as `new` until the simulated quote crosses it (a buy fills when the ask drops to or below its limit, a sell when the bid reaches or exceeds it). Each quote fills at most its displayed size, so large orders go through `partially_filled`. A resting order that gets crossed fills at its limit; one that is marketable on arrival fills at the quote. There is no queue position, hidden liquidity or market impact, and the prices are a synthetic random walk, so simulated P&L is still only a rough guide. The simulated broker learns quotes from the `market_data` passed to `OrderManager`; without it, simulated orders never fill.

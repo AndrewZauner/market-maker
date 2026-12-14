@@ -89,18 +89,62 @@ class SimulatedOrder:
         self.status = "new"
         self.filled_qty = 0
         self.filled_avg_price = None
+        # Earliest time (time.monotonic()) the order is live on the simulated book.
+        self.active_at = 0.0
+        # Last quote this order was matched against, so one quote's displayed
+        # size is never consumed twice by the same order.
+        self.last_quote = None
 
 
 class SimulatedTradingClient(TradingClientInterface):
-    """Fills every order in full on submission at the limit price plus a little noise.
+    """Simulated broker whose limit orders fill only when the market crosses them.
+
+    Orders rest as ``new`` and are matched against quotes as they arrive:
+
+    * a buy fills when the ask drops to or below its limit,
+    * a sell fills when the bid rises to or above its limit.
+
+    Each quote can fill at most its displayed size on the opposite side
+    (``ask_size`` for buys, ``bid_size`` for sells), so large orders fill
+    across several quotes and pass through ``partially_filled`` like they do on
+    Alpaca. ``filled_qty``/``filled_avg_price`` are cumulative over all fills.
+
+    Fill price: an order that is already marketable when it arrives (or when its
+    ``fill_delay`` expires) takes the quote price, as a marketable limit order
+    would; an order that was resting and gets crossed later fills at its limit
+    price, as a passive order on the book would.
+
+    Quotes come from ``market_data`` (anything with ``get_market_data(symbol)``,
+    e.g. ``MarketDataService``). If it also has ``register_callback``, the client
+    subscribes to quote updates so crossings between status polls are not missed.
+    Quotes can also be pushed directly with :meth:`on_quote` (handy in tests).
+
+    ``fill_delay`` simulates order-entry latency: a number of seconds, or a
+    ``(min, max)`` range to draw from, before a new order can match. ``None``
+    makes orders live immediately, which keeps tests fast and deterministic.
 
     Orders are kept after they finish (like a real broker) so their final fill
     state can still be looked up after a cancel.
     """
 
-    def __init__(self, fill_delay=(0.1, 1.0)):
+    def __init__(self, market_data=None, fill_delay=(0.1, 1.0)):
         self.orders: Dict[str, SimulatedOrder] = {}
         self.fill_delay = fill_delay
+        self.market_data = market_data
+        if market_data is not None and hasattr(market_data, "register_callback"):
+            market_data.register_callback(self.on_quote)
+
+    def _delay(self) -> float:
+        if not self.fill_delay:
+            return 0.0
+        if isinstance(self.fill_delay, (tuple, list)):
+            return random.uniform(*self.fill_delay)
+        return float(self.fill_delay)
+
+    def _latest_quote(self, symbol) -> Optional[dict]:
+        if self.market_data is None:
+            return None
+        return self.market_data.get_market_data(symbol)
 
     async def submit_order(self, order_request: dict):
         order = SimulatedOrder(
@@ -111,14 +155,53 @@ class SimulatedTradingClient(TradingClientInterface):
             limit_price=order_request["limit_price"],
             time_in_force=order_request["time_in_force"],
         )
+        order.active_at = time.monotonic() + self._delay()
         self.orders[order.id] = order
-        order.status = "filled"
-        order.filled_qty = order.qty
-        order.filled_avg_price = order.limit_price + random.uniform(-0.05, 0.05)
-        if self.fill_delay:
-            await asyncio.sleep(random.uniform(*self.fill_delay))
-        logger.info(f"Simulated fill: {order.side} {order.qty} {order.symbol} @ ${order.filled_avg_price:.2f}")
+        # A marketable order fills right away against the current quote.
+        self._match(order, self._latest_quote(order.symbol), aggressive=True)
         return order
+
+    async def on_quote(self, symbol: str, quote: dict):
+        """Match every resting order for `symbol` against a new quote."""
+        for order in list(self.orders.values()):
+            if order.symbol == symbol:
+                self._match(order, quote)
+
+    def _match(self, order: SimulatedOrder, quote: Optional[dict], aggressive: bool = False) -> None:
+        if not quote or _status_str(order.status) in TERMINAL_STATUSES:
+            return
+        if time.monotonic() < order.active_at or quote is order.last_quote:
+            return
+
+        # The first quote an order sees once it is live finds it as an incoming
+        # (aggressive) order; any later crossing hits it while resting.
+        aggressive = aggressive or order.last_quote is None
+        order.last_quote = quote
+
+        if order.side == "buy":
+            side_name, market_price, size = "ask", quote.get("ask"), quote.get("ask_size")
+            crossed = market_price is not None and 0 < market_price <= order.limit_price
+        else:
+            side_name, market_price, size = "bid", quote.get("bid"), quote.get("bid_size")
+            crossed = market_price is not None and market_price >= order.limit_price > 0
+        if not crossed:
+            return
+
+        remaining = order.qty - order.filled_qty
+        fill_qty = min(remaining, int(size)) if size else remaining
+        if fill_qty <= 0:
+            return
+        fill_price = market_price if aggressive else order.limit_price
+
+        prior_notional = order.filled_qty * (order.filled_avg_price or 0.0)
+        order.filled_qty += fill_qty
+        order.filled_avg_price = (prior_notional + fill_qty * fill_price) / order.filled_qty
+        order.status = "filled" if order.filled_qty >= order.qty else "partially_filled"
+        logger.info(
+            f"Simulated fill: {order.side} {fill_qty} {order.symbol} @ ${fill_price:.2f} "
+            f"[{side_name} ${market_price:.2f} crossed limit ${order.limit_price:.2f}] "
+            f"({order.filled_qty}/{order.qty}, {order.status})"
+        )
 
     async def cancel_order(self, order_id):
         order = self.orders.get(order_id)
@@ -126,12 +209,16 @@ class SimulatedTradingClient(TradingClientInterface):
             order.status = "canceled"
 
     async def get_order(self, order_id):
-        return self.orders.get(order_id)
+        order = self.orders.get(order_id)
+        if order is not None:
+            # Catch up with the latest quote, e.g. once fill_delay has expired.
+            self._match(order, self._latest_quote(order.symbol))
+        return order
 
 
 class OrderManager:
     def __init__(self, api_config: dict, position_manager: PositionManager, debug: bool = False,
-                 client: Optional[TradingClientInterface] = None):
+                 client: Optional[TradingClientInterface] = None, market_data=None):
         self.api_config = api_config
         self.position_manager = position_manager
         self.active_orders: Dict[str, dict] = {}
@@ -140,7 +227,10 @@ class OrderManager:
         if client is not None:
             self.client = client
         elif debug:
-            self.client = SimulatedTradingClient()
+            # The simulated broker needs quotes to know when the market crosses an order.
+            if market_data is None:
+                logger.warning("Debug mode without market data: simulated orders will never fill")
+            self.client = SimulatedTradingClient(market_data=market_data)
         else:
             self.client = AlpacaTradingClient(api_config)
 

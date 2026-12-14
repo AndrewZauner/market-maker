@@ -76,8 +76,9 @@ async def main():
     symbols = config_manager.get_symbols()
 
     position_manager = PositionManager({**api_config, "debug": debug})
-    order_manager = OrderManager(api_config, position_manager, debug=debug)
     market_data_service = MarketDataService(api_config, symbols, debug=debug)
+    # In debug mode the simulated broker watches these quotes to decide when orders fill.
+    order_manager = OrderManager(api_config, position_manager, debug=debug, market_data=market_data_service)
 
     risk_manager = RiskManager(config_manager, position_manager)
     strategy = MarketMakingStrategy(config_manager, market_data_service, position_manager, order_manager, risk_manager)
