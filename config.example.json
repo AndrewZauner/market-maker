@@ -19,7 +19,8 @@
         "order_refresh_seconds": 10,
         "min_spread_bps": 5,
         "market_bias_threshold": 0.005,
-        "max_bias_adjustment": 0.2
+        "max_bias_adjustment": 0.2,
+        "max_quote_age_seconds": 15
     },
     "logging": {
         "level": "INFO",

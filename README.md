@@ -25,6 +25,8 @@ On each quote refresh, the strategy:
 
 Fills are applied to `PositionManager` incrementally, so partially filled orders are counted exactly once. If a daily P&L limit halts trading, every resting order is cancelled and the strategy stops requoting until the next day's reset. Stopping the bot with Ctrl+C also cancels every order it placed before exiting.
 
+The live quote stream reconnects automatically with exponential backoff (1s up to 60s) if the websocket drops, and stops retrying only if Alpaca rejects the credentials. One-sided or crossed quotes (e.g. a bid of 0, common on IEX) are ignored rather than used for pricing, and if a symbol's quotes stop arriving for `max_quote_age_seconds`, its orders are cancelled until data resumes.
+
 Every component that talks to a broker (`MarketDataService`, `OrderManager`, `PositionManager`) has a simulated counterpart used automatically when `debug` mode is on, so the whole strategy can run with no API keys and no network access. In debug mode orders fill only when the simulated market crosses their limit price, not on submission.
 
 ## Setup
@@ -88,7 +90,7 @@ Uses `config.json` (or environment variables). With `"debug": false` and real cr
 pytest
 ```
 
-53 unit tests cover `ConfigManager`, `PositionManager`, `RiskManager`, `OrderManager` (including partial fills and the Alpaca request adapter), `MarketDataService`, the core quoting logic in `MarketMakingStrategy`, and the risk-halt/shutdown handling in `main.py`, all against simulated/fake dependencies — no network access required. GitHub Actions runs them on every push to `main` and every pull request (Python 3.11–3.13).
+76 unit tests cover `ConfigManager`, `PositionManager`, `RiskManager`, `OrderManager` (including partial fills and the Alpaca request adapter), `MarketDataService` (including the Alpaca stream protocol, reconnects and quote validation, against a fake websocket), the core quoting logic in `MarketMakingStrategy`, and the risk-halt, stale-quote and shutdown handling in `main.py`, all against simulated/fake dependencies — no network access required. GitHub Actions runs them on every push to `main` and every pull request (Python 3.11–3.13).
 
 ## Configuration reference
 
@@ -105,6 +107,7 @@ pytest
 | | `order_refresh_seconds` | Minimum time between requoting a symbol. |
 | | `min_spread_bps` | Floor on the quoted half-spread, in basis points of mid price. |
 | | `market_bias_threshold` / `max_bias_adjustment` | Sensitivity and cap for skewing quotes based on SPY movement. |
+| | `max_quote_age_seconds` | If no valid quote for a symbol arrives for this long, its resting orders are cancelled and it isn't quoted until data resumes (default 15). |
 
 ## Limitations & roadmap
 
