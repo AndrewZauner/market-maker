@@ -39,12 +39,9 @@ class _StubMarketData:
 
 
 async def _place_resting_order(orders, symbol, side, qty, price):
-    """Place an order on the simulated broker but leave it unfilled."""
+    """Place an order on the simulated broker; with no quotes it rests unfilled."""
     details = await orders.place_limit_order(symbol, side, qty, price)
-    sim_order = orders.client.orders[details["id"]]
-    sim_order.status = "new"
-    sim_order.filled_qty = 0
-    sim_order.filled_avg_price = None
+    assert orders.client.orders[details["id"]].status == "new"
     return details
 
 

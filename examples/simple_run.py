@@ -8,6 +8,8 @@ No API keys or network access required. Run from the repo root:
 It wires up the same components main.py uses (ConfigManager, PositionManager,
 MarketDataService, OrderManager, RiskManager, MarketMakingStrategy), runs the
 strategy for a short, fixed window in debug mode, and prints a final summary.
+The simulated broker fills an order only when the simulated market crosses its
+limit price, so expect far fewer fills than orders placed.
 """
 
 import asyncio
@@ -42,8 +44,9 @@ async def main():
     symbols = config_manager.get_symbols()[:3]  # keep the demo output short
 
     position_manager = PositionManager(api_config)
-    order_manager = OrderManager(api_config, position_manager, debug=debug)
     market_data_service = MarketDataService(api_config, symbols, debug=debug)
+    # In debug mode the simulated broker watches these quotes to decide when orders fill.
+    order_manager = OrderManager(api_config, position_manager, debug=debug, market_data=market_data_service)
     risk_manager = RiskManager(config_manager, position_manager)
     strategy = MarketMakingStrategy(
         config_manager, market_data_service, position_manager, order_manager, risk_manager
@@ -71,6 +74,12 @@ async def main():
         print(f"{symbol}: position={position}, last price={price}")
     print(f"Total P&L: ${position_manager.get_total_pnl(market_data_service):.2f}")
     print(f"Open orders: {len(order_manager.get_active_orders())}")
+    # The simulated broker only fills an order once the market crosses its
+    # limit (ask <= buy limit, bid >= sell limit), so most quotes never fill.
+    sim_orders = list(order_manager.client.orders.values())
+    filled = [o for o in sim_orders if o.filled_qty > 0]
+    print(f"Orders placed: {len(sim_orders)}, orders with fills: {len(filled)} "
+          f"({sum(o.filled_qty < o.qty for o in filled)} only partially filled)")
 
 
 if __name__ == "__main__":
