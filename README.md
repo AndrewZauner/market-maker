@@ -68,6 +68,24 @@ python examples/simple_run.py
 
 Wires up the real `market_maker` package end-to-end — `ConfigManager`, `PositionManager`, `MarketDataService`, `OrderManager`, `RiskManager`, `MarketMakingStrategy` — against simulated market data for 20 seconds, then prints final positions and P&L.
 
+### Backtest the real strategy on recorded quotes
+
+Download historical quotes from Alpaca (needs API keys, via `config.json` or the env vars; the free IEX feed is the default):
+
+```bash
+python -m market_maker.download_quotes --symbols AAPL MSFT SPY --start 2026-12-01T14:30:00Z --end 2026-12-01T16:00:00Z --out data/quotes.csv
+```
+
+Then replay them:
+
+```bash
+python -m market_maker.backtest --quotes data/quotes.csv --equity-csv equity.csv --fills-csv fills.csv
+```
+
+This drives the same `MarketMakingStrategy`, `RiskManager`, `OrderManager` and `PositionManager` that `main.py` runs live, with the simulated broker filling orders against the recorded quotes. Time is simulated, so the refresh throttle, stale-quote guard, 1-second fill polling and daily P&L reset all happen at replayed times. A full day of quotes replays in seconds. It prints fills, realized/unrealized P&L, max drawdown and peak exposure, and can write the P&L curve and every fill to CSV. Useful options: `--config` (try different parameters), `--latency 0.05` (order-entry delay in seconds), `--fee-per-share 0.003`, `--symbols AAPL`, and `--verbose` (log every order and risk rejection). Every symbol in the file except SPY is traded by default; SPY only feeds the market-bias signal.
+
+Any CSV with the header `timestamp,symbol,bid,ask,bid_size,ask_size` works. Timestamps can be RFC 3339 or epoch seconds.
+
 ### Run a richer standalone backtest
 
 ```bash
@@ -90,7 +108,7 @@ Uses `config.json` (or environment variables). With `"debug": false` and real cr
 pytest
 ```
 
-76 unit tests cover `ConfigManager`, `PositionManager`, `RiskManager`, `OrderManager` (including partial fills and the Alpaca request adapter), `MarketDataService` (including the Alpaca stream protocol, reconnects and quote validation, against a fake websocket), the core quoting logic in `MarketMakingStrategy`, and the risk-halt, stale-quote and shutdown handling in `main.py`, all against simulated/fake dependencies — no network access required. GitHub Actions runs them on every push to `main` and every pull request (Python 3.11–3.13).
+90 unit tests cover `ConfigManager`, `PositionManager`, `RiskManager`, `OrderManager` (including partial fills and the Alpaca request adapter), `MarketDataService` (including the Alpaca stream protocol, reconnects and quote validation, against a fake websocket), the core quoting logic in `MarketMakingStrategy`, the risk-halt, stale-quote and shutdown handling, and the quote-replay backtester and downloader, all against simulated/fake dependencies — no network access required. GitHub Actions runs them on every push to `main` and every pull request (Python 3.11–3.13).
 
 ## Configuration reference
 
@@ -100,7 +118,7 @@ pytest
 | `api` | `key`, `secret`, `paper_trading` | Alpaca credentials and paper vs. live flag. |
 | `risk_parameters` | `max_position_size` | Max total absolute position value across all symbols. |
 | | `max_position_per_symbol` | Max absolute position value per symbol. |
-| | `max_daily_loss` / `max_daily_profit` | Trading halts for the day once P&L crosses either bound. |
+| | `max_daily_loss` / `max_daily_profit` | Trading halts for the rest of the day once that day's P&L (measured from the first check after the daily reset) crosses either bound. |
 | | `max_inventory_skew` | Max allowed (long − short) / (long + short) exposure ratio. |
 | `market_making` | `spread_factor` | Fraction of the observed bid/ask spread to capture (0–1); lower = tighter quotes. |
 | | `order_size` | Base order size before inventory/bias skewing. |
@@ -112,6 +130,6 @@ pytest
 ## Limitations & roadmap
 
 - `strategies/` is an empty placeholder package — there's currently only one strategy (`MarketMakingStrategy` in `market_maker/strategy.py`), not a pluggable strategy interface. Treat the folder as a marker for future work, not working code.
-- No historical/replay backtesting against real market data — `examples/backtest.py` uses synthetic random-walk prices, not recorded ticks.
+- The quote-replay backtester has no market impact: the bot's own orders never move the recorded quotes, and fills come from the touch-fill model below (no queue position), so treat its P&L as an estimate, not a forecast.
 - `RiskManager` and `PositionManager` are in-memory only; state doesn't persist across restarts, and on startup `PositionManager` trusts whatever Alpaca reports as the current account state.
-- The simulated broker (`SimulatedTradingClient`) is a simple touch-fill model: an order rests as `new` until the simulated quote crosses it (a buy fills when the ask drops to or below its limit, a sell when the bid reaches or exceeds it). Each quote fills at most its displayed size, so large orders go through `partially_filled`. A resting order that gets crossed fills at its limit; one that is marketable on arrival fills at the quote. There is no queue position, hidden liquidity or market impact, and the prices are a synthetic random walk, so simulated P&L is still only a rough guide. The simulated broker learns quotes from the `market_data` passed to `OrderManager`; without it, simulated orders never fill.
+- The simulated broker (`SimulatedTradingClient`) is a simple touch-fill model: an order rests as `new` until the simulated quote crosses it (a buy fills when the ask drops to or below its limit, a sell when the bid reaches or exceeds it). Each quote fills at most its displayed size, so large orders go through `partially_filled`. A resting order that gets crossed fills at its limit; one that is marketable on arrival fills at the quote. There is no queue position, hidden liquidity or market impact, and in `examples/simple_run.py` the prices are a synthetic random walk, so simulated P&L there is only a rough guide. The simulated broker learns quotes from the `market_data` passed to `OrderManager`; without it, simulated orders never fill.

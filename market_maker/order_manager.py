@@ -127,8 +127,11 @@ class SimulatedTradingClient(TradingClientInterface):
     state can still be looked up after a cancel.
     """
 
-    def __init__(self, market_data=None, fill_delay=(0.1, 1.0)):
+    def __init__(self, market_data=None, fill_delay=(0.1, 1.0), clock=None):
         self.orders: Dict[str, SimulatedOrder] = {}
+        # Zero-arg callable returning seconds; backtests pass a replay clock so
+        # fill_delay is measured in replayed time.
+        self._now = clock or (lambda: time.monotonic())
         self.fill_delay = fill_delay
         self.market_data = market_data
         if market_data is not None and hasattr(market_data, "register_callback"):
@@ -155,7 +158,7 @@ class SimulatedTradingClient(TradingClientInterface):
             limit_price=order_request["limit_price"],
             time_in_force=order_request["time_in_force"],
         )
-        order.active_at = time.monotonic() + self._delay()
+        order.active_at = self._now() + self._delay()
         self.orders[order.id] = order
         # A marketable order fills right away against the current quote.
         self._match(order, self._latest_quote(order.symbol), aggressive=True)
@@ -170,7 +173,7 @@ class SimulatedTradingClient(TradingClientInterface):
     def _match(self, order: SimulatedOrder, quote: Optional[dict], aggressive: bool = False) -> None:
         if not quote or _status_str(order.status) in TERMINAL_STATUSES:
             return
-        if time.monotonic() < order.active_at or quote is order.last_quote:
+        if self._now() < order.active_at or quote is order.last_quote:
             return
 
         # The first quote an order sees once it is live finds it as an incoming
@@ -218,8 +221,9 @@ class SimulatedTradingClient(TradingClientInterface):
 
 class OrderManager:
     def __init__(self, api_config: dict, position_manager: PositionManager, debug: bool = False,
-                 client: Optional[TradingClientInterface] = None, market_data=None):
+                 client: Optional[TradingClientInterface] = None, market_data=None, clock=None):
         self.api_config = api_config
+        self._now = clock or (lambda: time.time())
         self.position_manager = position_manager
         self.active_orders: Dict[str, dict] = {}
         self.debug = debug
@@ -254,7 +258,7 @@ class OrderManager:
                 "quantity": quantity,
                 "price": price,
                 "status": "submitted",
-                "submitted_at": time.time(),
+                "submitted_at": self._now(),
                 # Fill state already applied to PositionManager, so partial fills
                 # are counted exactly once.
                 "filled_quantity": 0,

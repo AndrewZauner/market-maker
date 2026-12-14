@@ -169,3 +169,27 @@ def test_update_market_bias_handles_missing_market_data_service():
     risk_manager.update_market_bias(None)  # should not raise
 
     assert risk_manager.get_market_bias() == 0.0
+
+
+def test_daily_loss_limit_is_measured_from_start_of_day():
+    from market_maker.risk_manager import RiskManager
+
+    now = [1_700_000_000.0]  # some afternoon, local time
+    config = _FakeConfigManager()
+    position_manager = PositionManager({"provider": "alpaca", "debug": True})
+    risk_manager = RiskManager(config, position_manager, clock=lambda: now[0])
+
+    # Day 1: lose $600, past the $500 limit -> halted.
+    position_manager.realized_pnl = -600.0
+    assert risk_manager.update_pnl_limits(_StubMarketData({})) is False
+
+    # Day 2: limits reset, and yesterday's loss no longer counts against today.
+    now[0] += 24 * 3600
+    risk_manager.check_daily_reset()
+    assert risk_manager.update_pnl_limits(_StubMarketData({})) is True
+
+    # Losing another $400 today is still within the limit; $501 is not.
+    position_manager.realized_pnl = -1000.0
+    assert risk_manager.update_pnl_limits(_StubMarketData({})) is True
+    position_manager.realized_pnl = -1101.0
+    assert risk_manager.update_pnl_limits(_StubMarketData({})) is False
