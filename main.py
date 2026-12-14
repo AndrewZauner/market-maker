@@ -7,6 +7,7 @@ from market_maker.market_data_service import MarketDataService
 from market_maker.order_manager import OrderManager
 from market_maker.risk_manager import RiskManager
 from market_maker.strategy import MarketMakingStrategy
+from market_maker.runtime import run_risk_checks, shutdown
 from time import time
 
 # Custom formatter to include mode
@@ -36,52 +37,6 @@ def setup_logging(debug_mode):
         handler.setFormatter(formatter)
 
 logger = logging.getLogger("MarketMaker")
-
-
-async def cancel_stale_orders(order_manager, market_data_service, max_quote_age: float):
-    """Cancel resting orders for any symbol whose quotes have stopped arriving.
-
-    The strategy only requotes when a new quote comes in, so if the feed dies
-    (disconnect, halted symbol) orders would otherwise rest at old prices.
-    """
-    symbols = {o["symbol"] for o in order_manager.get_active_orders()}
-    for symbol in sorted(symbols):
-        age = market_data_service.get_quote_age(symbol)
-        if age is None or age > max_quote_age:
-            logger.warning(f"No fresh quote for {symbol} ({'never' if age is None else f'{age:.0f}s ago'}); cancelling its orders")
-            await order_manager.cancel_all_orders(symbol)
-
-
-async def run_risk_checks(order_manager, risk_manager, market_data_service,
-                          max_quote_age: float = None) -> bool:
-    """One pass of fill/risk bookkeeping. Returns whether trading is allowed.
-
-    If a risk limit has halted trading, every resting order is cancelled so
-    nothing keeps filling after the stop.
-    """
-    await order_manager.update_order_status()
-    risk_manager.check_daily_reset()
-    trading_allowed = risk_manager.update_pnl_limits(market_data_service)
-    risk_manager.update_market_bias(market_data_service)
-
-    if not trading_allowed and order_manager.get_active_orders():
-        logger.warning("Trading halted by risk limits: cancelling all open orders")
-        await order_manager.cancel_all_orders()
-    elif max_quote_age is not None:
-        await cancel_stale_orders(order_manager, market_data_service, max_quote_age)
-    return trading_allowed
-
-
-async def shutdown(order_manager, market_data_service, market_data_task=None):
-    """Cancel every order the bot placed and stop market data."""
-    logger.info("Shutting down: cancelling all open orders")
-    try:
-        await order_manager.cancel_all_orders()
-    except Exception as e:
-        logger.error(f"Error cancelling orders during shutdown: {e}")
-    market_data_service.stop()
-    if market_data_task is not None:
-        market_data_task.cancel()
 
 
 async def main():

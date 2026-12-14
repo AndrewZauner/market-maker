@@ -1,6 +1,7 @@
 import logging
 from typing import Tuple, Optional
 from datetime import datetime
+import time
 from market_maker.config_manager import ConfigManager
 from market_maker.position_manager import PositionManager
 
@@ -9,15 +10,22 @@ logger = logging.getLogger("MarketMaker")
 class RiskManager:
     """Manages risk parameters and enforces trading limits"""
     
-    def __init__(self, config_manager: ConfigManager, position_manager: PositionManager):
+    def __init__(self, config_manager: ConfigManager, position_manager: PositionManager, clock=None):
         self.config_manager = config_manager
+        # Zero-arg callable returning epoch seconds; backtests pass a replay clock
+        # so the daily P&L reset follows replayed dates.
+        self._now = clock or (lambda: time.time())
         self.position_manager = position_manager
         self.risk_params = config_manager.get_risk_parameters()
         self.trading_allowed = True
         self.daily_high_pnl = float('-inf')
         self.daily_low_pnl = float('inf')
         self.market_bias_adjustment = 0.0
-        self.last_reset = datetime.now().date()
+        self.last_reset = self._today()
+        # Cumulative P&L at the start of the current day; the daily loss/profit
+        # limits apply to P&L since then, not since the bot started.
+        self.day_start_pnl = 0.0
+        self._needs_day_baseline = False
         self.last_spy_price = None  # For market bias tracking
     
     def check_position_limits(self, symbol: str, price: float, quantity: int, market_data_service=None) -> Tuple[bool, int]:
@@ -91,8 +99,13 @@ class RiskManager:
         """Update P&L tracking and check limits
         Returns whether trading should continue
         """
-        total_pnl = self.position_manager.get_total_pnl(market_data_service)
-        
+        cumulative_pnl = self.position_manager.get_total_pnl(market_data_service)
+        if self._needs_day_baseline:
+            # First check of a new day: today's P&L is measured from here.
+            self.day_start_pnl = cumulative_pnl
+            self._needs_day_baseline = False
+        total_pnl = cumulative_pnl - self.day_start_pnl
+
         # Update daily high/low
         self.daily_high_pnl = max(self.daily_high_pnl, total_pnl)
         self.daily_low_pnl = min(self.daily_low_pnl, total_pnl)
@@ -117,14 +130,18 @@ class RiskManager:
     
     def check_daily_reset(self):
         """Reset daily P&L limits if new day"""
-        current_date = datetime.now().date()
+        current_date = self._today()
         if current_date != self.last_reset:
             self.daily_high_pnl = float('-inf')
             self.daily_low_pnl = float('inf')
             self.trading_allowed = True
+            self._needs_day_baseline = True
             self.last_reset = current_date
             logger.info("Daily P&L limits reset")
     
+    def _today(self):
+        return datetime.fromtimestamp(self._now()).date()
+
     def update_market_bias(self, market_data_service):
         """Update market bias based on SPY movement"""
         if market_data_service is None:

@@ -19,8 +19,11 @@ class MarketMakingStrategy:
         market_data_service: MarketDataService,
         position_manager: PositionManager,
         order_manager: OrderManager,
-        risk_manager: RiskManager
+        risk_manager: RiskManager,
+        clock=None,
     ):
+        # Zero-arg callable returning epoch seconds; backtests pass a replay clock.
+        self._now = clock or (lambda: time.time())
         self.config_manager = config_manager
         self.market_data_service = market_data_service
         self.position_manager = position_manager
@@ -44,7 +47,7 @@ class MarketMakingStrategy:
         if not getattr(self.risk_manager, "trading_allowed", True):
             return  # halted by a risk limit; don't requote
         
-        current_time = int(time.time() * 1000)  # Milliseconds
+        current_time = int(self._now() * 1000)  # Milliseconds
         refresh_seconds = self.market_making_params["order_refresh_seconds"]
         
         if current_time - self.last_order_refresh.get(symbol, 0) > refresh_seconds * 1000:

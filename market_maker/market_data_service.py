@@ -173,8 +173,10 @@ class SimulatedMarketDataSource(MarketDataSource):
 class MarketDataService:
     """Handles real-time market data"""
     
-    def __init__(self, api_config: dict, symbols: List[str], debug: bool = False):
+    def __init__(self, api_config: dict, symbols: List[str], debug: bool = False, clock=None):
         self.api_config = api_config
+        # Zero-arg callable returning epoch seconds; backtests pass a replay clock.
+        self._now = clock or (lambda: time.time())
         self.symbols = symbols[:]
         self.market_data = {}
         self.last_received = {}  # symbol -> local time the last valid quote arrived
@@ -203,7 +205,7 @@ class MarketDataService:
     def get_quote_age(self, symbol: str) -> Optional[float]:
         """Seconds since the last valid quote for `symbol` arrived (local clock), or None."""
         received = self.last_received.get(symbol)
-        return None if received is None else time.time() - received
+        return None if received is None else self._now() - received
 
     async def _process_message(self, symbol: str, quote: dict):
         if not self.is_valid_quote(quote):
@@ -211,7 +213,7 @@ class MarketDataService:
             return
         try:
             self.market_data[symbol] = quote
-            self.last_received[symbol] = time.time()
+            self.last_received[symbol] = self._now()
             for callback in self.callbacks:
                 await callback(symbol, quote)
         except AttributeError as e:

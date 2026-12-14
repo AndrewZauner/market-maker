@@ -1,8 +1,8 @@
-"""Tests for the risk/shutdown helpers in main.py."""
+"""Tests for the risk/stale-quote/shutdown helpers in market_maker.runtime."""
 
 import pytest
 
-from main import cancel_stale_orders, run_risk_checks, shutdown
+from market_maker.runtime import cancel_stale_orders, run_risk_checks, shutdown
 from market_maker.order_manager import OrderManager, SimulatedTradingClient
 from market_maker.position_manager import PositionManager
 from market_maker.risk_manager import RiskManager
